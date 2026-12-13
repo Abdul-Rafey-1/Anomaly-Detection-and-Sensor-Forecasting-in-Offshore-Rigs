@@ -1,0 +1,43 @@
+horizon_s,sensor_set,channels,candidate_events,complete_events,complete_event_wells,all_variable_complete_events,split
+60,P-MON-CKP,1,12,12,3,12,test
+60,P-TPT,1,12,12,3,12,test
+60,P-TPT + P-MON-CKP,2,12,12,3,12,test
+60,P-TPT + T-TPT,2,12,11,2,11,test
+60,P-TPT + T-TPT + P-MON-CKP,3,12,11,2,11,test
+60,T-TPT,1,12,11,2,11,test
+60,T-TPT + P-MON-CKP,2,12,11,2,11,test
+300,P-MON-CKP,1,12,12,3,12,test
+300,P-TPT,1,12,12,3,12,test
+300,P-TPT + P-MON-CKP,2,12,12,3,12,test
+300,P-TPT + T-TPT,2,12,11,2,11,test
+300,P-TPT + T-TPT + P-MON-CKP,3,12,11,2,11,test
+300,T-TPT,1,12,11,2,11,test
+300,T-TPT + P-MON-CKP,2,12,11,2,11,test
+60,P-MON-CKP,1,55,40,12,40,train
+60,P-TPT,1,55,48,13,42,train
+60,P-TPT + P-MON-CKP,2,55,33,10,27,train
+60,P-TPT + T-TPT,2,55,47,12,37,train
+60,P-TPT + T-TPT + P-MON-CKP,3,55,32,9,23,train
+60,T-TPT,1,55,50,13,41,train
+60,T-TPT + P-MON-CKP,2,55,35,10,27,train
+300,P-MON-CKP,1,55,40,12,40,train
+300,P-TPT,1,55,48,13,38,train
+300,P-TPT + P-MON-CKP,2,55,33,10,24,train
+300,P-TPT + T-TPT,2,55,47,12,35,train
+300,P-TPT + T-TPT + P-MON-CKP,3,55,32,9,22,train
+300,T-TPT,1,55,50,13,41,train
+300,T-TPT + P-MON-CKP,2,55,35,10,27,train
+60,P-MON-CKP,1,5,5,4,5,validation
+60,P-TPT,1,5,4,3,3,validation
+60,P-TPT + P-MON-CKP,2,5,4,3,3,validation
+60,P-TPT + T-TPT,2,5,4,3,2,validation
+60,P-TPT + T-TPT + P-MON-CKP,3,5,4,3,2,validation
+60,T-TPT,1,5,5,4,3,validation
+60,T-TPT + P-MON-CKP,2,5,5,4,3,validation
+300,P-MON-CKP,1,5,5,4,5,validation
+300,P-TPT,1,5,4,3,3,validation
+300,P-TPT + P-MON-CKP,2,5,4,3,3,validation
+300,P-TPT + T-TPT,2,5,4,3,2,validation
+300,P-TPT + T-TPT + P-MON-CKP,3,5,4,3,2,validation
+300,T-TPT,1,5,5,4,3,validation
+300,T-TPT + P-MON-CKP,2,5,5,4,3,validation

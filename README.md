@@ -17,9 +17,14 @@ On a fresh checkout, first run `py -3.14 -m venv .venv`. In a notebook editor se
 
 ## Repository layout
 
+Phase 2 prepares the approved real recordings and assigns each well to one split.
+The [Phase 2 report](docs/PHASE_02_REPORT.md) includes the commands to regenerate and
+validate the processed files. Open the [preprocessing notebook](notebooks/02_data_preprocessing.ipynb)
+to inspect the results.
+
 - `src/` contains the selective loader, audit and chart code.
 - `outputs/tables/` holds the recording inventory, schema, sensor and label counts and forecasting eligibility. `outputs/figures/` holds presentation PNGs.
-- `data/processed/`, `models/` and `dashboard/` are reserved for approved later phases.
+- `data/processed/` contains the individual Phase 2 recordings. `models/` and `dashboard/` are reserved for later phases.
 - `docs/` contains findings, decisions and status.
 
 Data attribution: Petrobras 3W Dataset, distributed under CC BY 4.0. Keep the original dataset and its licence locally. [Petrobras 3W](https://github.com/petrobras/3W)

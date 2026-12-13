@@ -1,8 +1,8 @@
 # Project status
 
-**Phase 1 complete, awaiting approval.** The local 3W v2.0.0 audit covers 2,228 recordings, 76,587,318 observations and 40 observed real well IDs. A five-minute horizon with a one-minute input window is label-feasible for 107 real fault recordings across 31 wells.
+**Phase 2 complete.** Phase 1 was approved. The real-only baseline uses classes 0, 2, 7 and 8, the existing seed-42 well split, and native one-second processing. All 666 recordings are preserved individually. The binary model's shared channels are P-TPT and T-TPT. A 60-second input is complete for 62 events from 17 wells at both the 300-second and 60-second horizons.
 
-The environment, configuration, reusable loader, audit, validator, notebook, CSV summaries and seven figures are ready. Read the [Phase 1 report](PHASE_01_REPORT.md) for class-specific results and limitations. Reproduction commands are in the [README](../README.md).
+Training, validation and test contain 18, 4 and 4 distinct wells and 47, 4 and 11 eligible events. Validation lacks an eligible class-2 event and test lacks an eligible class-8 event. Later reporting must retain these denominators. The manifest identifies interval ownership and preserves event onsets.
 
-**Pending decisions:** candidate classes 2 and 7, optional class 8, class-dependent pressure and temperature channels, real-only baseline with optional simulated training comparison, native versus five-second sampling, and one- and five-minute primary horizons. Phase 2 starts only after project-owner approval. Future work includes checking input-window sensor completeness, recording overlap and feasible well-grouped splits.
+The [Phase 2 report](PHASE_02_REPORT.md) contains the selection evidence, overlap rule, sampling comparison, tests and reproduction commands. The [Phase 1 report](PHASE_01_REPORT.md) remains the record of the full audit. Phase 3, forecasting features, model fitting and advanced EDA have not started.
 

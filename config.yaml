@@ -4,4 +4,17 @@ figures: outputs/figures
 input_windows_seconds: [30, 60, 300]
 horizons_seconds: [60, 300, 600]
 frozen_run_seconds: 300
+phase2:
+  classes: [0, 2, 7, 8]
+  source: real
+  primary_candidates: [P-TPT, T-TPT]
+  additional_candidate: P-MON-CKP
+  input_seconds: 60
+  primary_horizon: 300
+  secondary_horizon: 60
+  native_seconds: 1
+  trial_seconds: 5
+  seed: 42
+  split_fractions: [0.70, 0.15, 0.15]
+  processed: data/processed
 
