@@ -1,0 +1,7 @@
+dataset: dataset
+tables: outputs/tables
+figures: outputs/figures
+input_windows_seconds: [30, 60, 300]
+horizons_seconds: [60, 300, 600]
+frozen_run_seconds: 300
+

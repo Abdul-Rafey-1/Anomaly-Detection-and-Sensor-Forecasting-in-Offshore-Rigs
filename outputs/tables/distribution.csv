@@ -1,0 +1,20 @@
+folder_class,class_name,source,instances,observations,real_wells
+0,Normal Operation,real,594,12158183,9
+1,Abrupt Increase of BSW,hand-drawn,10,547200,0
+1,Abrupt Increase of BSW,real,4,236794,3
+1,Abrupt Increase of BSW,simulated,114,8323113,0
+2,Spurious Closure of DHSV,real,22,277001,7
+2,Spurious Closure of DHSV,simulated,16,460784,0
+3,Severe Slugging,real,32,684352,2
+3,Severe Slugging,simulated,74,4264927,0
+4,Flow Instability,real,343,3689683,7
+5,Rapid Productivity Loss,real,11,439408,3
+5,Rapid Productivity Loss,simulated,439,12862269,0
+6,Quick Restriction in PCK,real,6,77477,2
+6,Quick Restriction in PCK,simulated,215,5804790,0
+7,Scaling in PCK,hand-drawn,10,2419210,0
+7,Scaling in PCK,real,36,7864945,6
+8,Hydrate in Production Line,real,14,4809035,9
+8,Hydrate in Production Line,simulated,81,2186920,0
+9,Hydrate in Service Line,real,57,2635372,15
+9,Hydrate in Service Line,simulated,150,6845855,0

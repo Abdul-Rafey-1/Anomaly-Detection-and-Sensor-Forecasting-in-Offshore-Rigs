@@ -1,0 +1,26 @@
+# Fault Forecasting and Anomaly Detection in Offshore Oil Wells
+
+A university time-series project using Petrobras 3W. Phase 1 inventories the local recordings, examines signal quality and measures how much labelled normal history precedes each fault. See [the Phase 1 report](docs/PHASE_01_REPORT.md), [status](docs/PROJECT_STATUS.md) and [project plan](docs/PROJECT_PLAN.md).
+
+## Run Phase 1
+
+From the repository root in PowerShell, with Python 3.14 and the original dataset under `dataset/<class>/*.parquet`:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m src.audit
+.\.venv\Scripts\python.exe -m src.figures
+.\.venv\Scripts\python.exe -m src.validate
+```
+
+On a fresh checkout, first run `py -3.14 -m venv .venv`. In a notebook editor select this environment as the kernel and open [the dataset walkthrough](notebooks/01_dataset_understanding.ipynb). It reads the saved tables by default. The configuration sets paths, candidate windows/horizons and the descriptive flatline threshold.
+
+## Repository layout
+
+- `src/` contains the selective loader, audit and chart code.
+- `outputs/tables/` holds the recording inventory, schema, sensor and label counts and forecasting eligibility. `outputs/figures/` holds presentation PNGs.
+- `data/processed/`, `models/` and `dashboard/` are reserved for approved later phases.
+- `docs/` contains findings, decisions and status.
+
+Data attribution: Petrobras 3W Dataset, distributed under CC BY 4.0. Keep the original dataset and its licence locally. [Petrobras 3W](https://github.com/petrobras/3W)
+

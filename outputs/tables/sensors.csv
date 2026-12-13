@@ -1,0 +1,28 @@
+sensor,files,observed,missing,unavailable_files,constant_files,flat_run_files,longest_flat_s,missing_pct,description,unit_or_codes
+ABER-CKGL,2228,8491513,68095805,1942,237,277,768313.0,88.91263825167503,Opening of the GLCK (gas lift choke) [%],%
+ABER-CKP,2228,12326458,64260860,1929,24,61,586200.0,83.90535362525686,Opening of the PCK (production choke) [%],%
+ESTADO-DHSV,2228,13865397,62721921,1758,0,0,0.0,81.8959622009482,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-M1,2228,17773205,58814113,1727,0,0,0.0,76.79354041357082,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-M2,2228,17688282,58899036,1724,0,0,0.0,76.90442430690679,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-PXO,2228,18176203,58411115,1696,0,0,0.0,76.26734624654176,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-SDV-GL,2228,17105271,59482047,1748,0,0,0.0,77.66566130439507,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-SDV-P,2228,24316107,52271211,1567,0,0,0.0,68.25047849305808,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-W1,2228,18938036,57649282,1670,0,0,0.0,75.27262150634391,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-W2,2228,18293462,58293856,1695,0,0,0.0,76.1142412638082,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+ESTADO-XO,2228,18538730,58048588,1695,0,0,0.0,75.793995031919,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+P-ANULAR,2228,25460515,51126803,1307,7,609,21558.0,66.7562258806347,Pressure in the well annulus [Pa],Pa
+P-JUS-BS,2228,0,76587318,2228,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+P-JUS-CKGL,2228,31896234,44691084,1389,31,394,62067.0,58.35311271769564,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+P-JUS-CKP,2228,22115960,54471358,1563,1,552,161537.0,71.12320867535797,Downstream pressure of the PCK (production choke) [Pa],Pa
+P-MON-CKGL,2228,308726,76278592,2226,0,2,30180.0,99.5968967081469,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+P-MON-CKP,2228,69507467,7079851,397,0,682,21630.0,9.244155801356042,Upstream pressure of the PCK (production choke) [Pa],Pa
+P-MON-SDV-P,2228,0,76587318,2228,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+P-PDG,2228,68671102,7916216,292,652,955,768313.0,10.336196914481324,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+P-TPT,2228,71205535,5381783,159,38,774,312388.0,7.02698976872385,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+PT-P,2228,0,76587318,2228,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+QBS,2228,0,76587318,2228,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+QGL,2228,24565960,52021358,1633,298,328,434669.0,67.92424563032746,Gas lift flow rate [m3/s],m3/s
+T-JUS-CKP,2228,60554418,16032900,557,2,134,28658.0,20.934144736599865,Downstream temperature of the PCK (production choke) [oC],oC
+T-MON-CKP,2228,23617605,52969713,1559,1,37,161537.0,69.16251199709069,Upstream temperature of the PCK (production choke) [oC],oC
+T-PDG,2228,20811272,55776046,1665,332,363,768313.0,72.82673875588645,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+T-TPT,2228,66325278,10262040,299,20,829,680419.0,13.399137439438734,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC

@@ -1,0 +1,514 @@
+folder_class,source,sensor,files,observed,missing,unavailable_files,constant_files,flat_run_files,longest_flat_s,missing_pct,description,unit_or_codes
+0,real,ABER-CKGL,594,1421486,10736697,499,93,93,21557.0,88.30840101682958,Opening of the GLCK (gas lift choke) [%],%
+0,real,ABER-CKP,594,1564717,10593466,498,3,10,25544.0,87.13033847245103,Opening of the PCK (production choke) [%],%
+0,real,ESTADO-DHSV,594,5850898,6307285,293,0,0,0.0,51.87687173321869,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-M1,594,5994129,6164054,292,0,0,0.0,50.698809188840144,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-M2,594,5994129,6164054,292,0,0,0.0,50.698809188840144,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-PXO,594,6551272,5606911,266,0,0,0.0,46.11635636673671,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-SDV-GL,594,4594243,7563940,385,0,0,0.0,62.212750046614694,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-SDV-P,594,6422103,5736080,278,0,0,0.0,47.178760181517255,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-W1,594,5994129,6164054,292,0,0,0.0,50.698809188840144,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-W2,594,6550857,5607326,266,0,0,0.0,46.11976970572001,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,ESTADO-XO,594,6551272,5606911,266,0,0,0.0,46.11635636673671,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+0,real,P-ANULAR,594,10775670,1382513,60,6,408,21558.0,11.371049440529067,Pressure in the well annulus [Pa],Pa
+0,real,P-JUS-BS,594,0,12158183,594,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+0,real,P-JUS-CKGL,594,7078743,5079440,247,30,165,21575.0,41.77795316948264,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+0,real,P-JUS-CKP,594,143231,12014952,593,0,0,166.0,98.82193745562145,Downstream pressure of the PCK (production choke) [Pa],Pa
+0,real,P-MON-CKGL,594,0,12158183,594,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+0,real,P-MON-CKP,594,6550817,5607366,266,0,6,19803.0,46.12009870224852,Upstream pressure of the PCK (production choke) [Pa],Pa
+0,real,P-MON-SDV-P,594,0,12158183,594,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+0,real,P-PDG,594,9669262,2488921,138,406,427,25057.0,20.471159218445717,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+0,real,P-TPT,594,10940473,1217710,57,11,414,21548.0,10.0155590683246,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+0,real,PT-P,594,0,12158183,594,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+0,real,QBS,594,0,12158183,594,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+0,real,QGL,594,5150971,7007212,359,230,233,25057.0,57.63371056349456,Gas lift flow rate [m3/s],m3/s
+0,real,T-JUS-CKP,594,5850928,6307255,293,2,16,14346.0,51.8766249858223,Downstream temperature of the PCK (production choke) [oC],oC
+0,real,T-MON-CKP,594,143231,12014952,593,0,1,300.0,98.82193745562145,Upstream temperature of the PCK (production choke) [oC],oC
+0,real,T-PDG,594,4722948,7435235,373,198,218,25057.0,61.15416259156488,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+0,real,T-TPT,594,10940460,1217723,57,3,393,21482.0,10.015665992196366,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+1,hand-drawn,ABER-CKGL,10,0,547200,10,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+1,hand-drawn,ABER-CKP,10,0,547200,10,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+1,hand-drawn,ESTADO-DHSV,10,0,547200,10,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-M1,10,0,547200,10,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-M2,10,0,547200,10,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-PXO,10,0,547200,10,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-SDV-GL,10,0,547200,10,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-SDV-P,10,0,547200,10,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-W1,10,0,547200,10,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-W2,10,0,547200,10,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,ESTADO-XO,10,0,547200,10,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,hand-drawn,P-ANULAR,10,0,547200,10,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+1,hand-drawn,P-JUS-BS,10,0,547200,10,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+1,hand-drawn,P-JUS-CKGL,10,0,547200,10,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,hand-drawn,P-JUS-CKP,10,0,547200,10,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+1,hand-drawn,P-MON-CKGL,10,0,547200,10,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,hand-drawn,P-MON-CKP,10,547200,0,0,0,9,5061.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+1,hand-drawn,P-MON-SDV-P,10,0,547200,10,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+1,hand-drawn,P-PDG,10,547200,0,0,0,10,5764.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+1,hand-drawn,P-TPT,10,547200,0,0,0,8,4147.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+1,hand-drawn,PT-P,10,0,547200,10,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+1,hand-drawn,QBS,10,0,547200,10,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+1,hand-drawn,QGL,10,0,547200,10,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+1,hand-drawn,T-JUS-CKP,10,547200,0,0,0,10,12935.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+1,hand-drawn,T-MON-CKP,10,0,547200,10,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+1,hand-drawn,T-PDG,10,0,547200,10,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+1,hand-drawn,T-TPT,10,547200,0,0,0,9,19262.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+1,real,ABER-CKGL,4,0,236794,4,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+1,real,ABER-CKP,4,0,236794,4,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+1,real,ESTADO-DHSV,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-M1,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-M2,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-PXO,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-SDV-GL,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-SDV-P,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-W1,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-W2,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,ESTADO-XO,4,218823,17971,1,0,0,0.0,7.58929702610708,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,real,P-ANULAR,4,236794,0,0,0,4,7201.0,0.0,Pressure in the well annulus [Pa],Pa
+1,real,P-JUS-BS,4,0,236794,4,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+1,real,P-JUS-CKGL,4,218823,17971,1,1,1,62067.0,7.58929702610708,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,real,P-JUS-CKP,4,0,236794,4,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+1,real,P-MON-CKGL,4,0,236794,4,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,real,P-MON-CKP,4,218823,17971,1,0,0,20.0,7.58929702610708,Upstream pressure of the PCK (production choke) [Pa],Pa
+1,real,P-MON-SDV-P,4,0,236794,4,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+1,real,P-PDG,4,236794,0,0,4,4,99330.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+1,real,P-TPT,4,236794,0,0,0,4,31200.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+1,real,PT-P,4,0,236794,4,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+1,real,QBS,4,0,236794,4,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+1,real,QGL,4,218823,17971,1,3,3,99330.0,7.58929702610708,Gas lift flow rate [m3/s],m3/s
+1,real,T-JUS-CKP,4,218823,17971,1,0,0,42.0,7.58929702610708,Downstream temperature of the PCK (production choke) [oC],oC
+1,real,T-MON-CKP,4,0,236794,4,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+1,real,T-PDG,4,218823,17971,1,3,3,99330.0,7.58929702610708,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+1,real,T-TPT,4,236794,0,0,0,4,7800.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+1,simulated,ABER-CKGL,114,0,8323113,114,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+1,simulated,ABER-CKP,114,0,8323113,114,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+1,simulated,ESTADO-DHSV,114,0,8323113,114,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-M1,114,0,8323113,114,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-M2,114,0,8323113,114,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-PXO,114,0,8323113,114,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-SDV-GL,114,0,8323113,114,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-SDV-P,114,0,8323113,114,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-W1,114,0,8323113,114,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-W2,114,0,8323113,114,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,ESTADO-XO,114,0,8323113,114,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+1,simulated,P-ANULAR,114,0,8323113,114,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+1,simulated,P-JUS-BS,114,0,8323113,114,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+1,simulated,P-JUS-CKGL,114,0,8323113,114,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,simulated,P-JUS-CKP,114,0,8323113,114,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+1,simulated,P-MON-CKGL,114,0,8323113,114,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+1,simulated,P-MON-CKP,114,8323113,0,0,0,108,20660.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+1,simulated,P-MON-SDV-P,114,0,8323113,114,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+1,simulated,P-PDG,114,8323113,0,0,0,37,14447.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+1,simulated,P-TPT,114,8323113,0,0,0,32,11729.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+1,simulated,PT-P,114,0,8323113,114,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+1,simulated,QBS,114,0,8323113,114,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+1,simulated,QGL,114,0,8323113,114,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+1,simulated,T-JUS-CKP,114,8323113,0,0,0,19,3336.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+1,simulated,T-MON-CKP,114,0,8323113,114,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+1,simulated,T-PDG,114,0,8323113,114,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+1,simulated,T-TPT,114,8323113,0,0,0,30,14707.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+2,real,ABER-CKGL,22,0,277001,22,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+2,real,ABER-CKP,22,21092,255909,20,0,0,3.0,92.3855870556424,Opening of the PCK (production choke) [%],%
+2,real,ESTADO-DHSV,22,10338,266663,21,0,0,0.0,96.26788350944581,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-M1,22,10338,266663,21,0,0,0.0,96.26788350944581,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-M2,22,45248,231753,18,0,0,0.0,83.66504092042989,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-PXO,22,91147,185854,15,0,0,0.0,67.09506463875582,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-SDV-GL,22,23747,253254,20,0,0,0.0,91.42710676134743,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-SDV-P,22,71448,205553,16,0,0,0.0,74.20659131194472,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-W1,22,31430,245571,19,0,0,0.0,88.65347056508821,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-W2,22,91142,185859,15,0,0,0.0,67.09686968639102,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,ESTADO-XO,22,91147,185854,15,0,0,0.0,67.09506463875582,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+2,real,P-ANULAR,22,261303,15698,1,0,9,5700.0,5.667127555496189,Pressure in the well annulus [Pa],Pa
+2,real,P-JUS-BS,22,0,277001,22,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+2,real,P-JUS-CKGL,22,23747,253254,20,0,0,22.0,91.42710676134743,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+2,real,P-JUS-CKP,22,0,277001,22,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+2,real,P-MON-CKGL,22,0,277001,22,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+2,real,P-MON-CKP,22,90738,186263,15,0,1,374.0,67.24271753531576,Upstream pressure of the PCK (production choke) [Pa],Pa
+2,real,P-MON-SDV-P,22,0,277001,22,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+2,real,P-PDG,22,263592,13409,1,5,6,23421.0,4.840776748098382,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+2,real,P-TPT,22,261303,15698,1,0,3,5400.0,5.667127555496189,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+2,real,PT-P,22,0,277001,22,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+2,real,QBS,22,0,277001,22,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+2,real,QGL,22,88860,188141,15,7,7,19289.0,67.92069342709954,Gas lift flow rate [m3/s],m3/s
+2,real,T-JUS-CKP,22,10338,266663,21,0,0,3.0,96.26788350944581,Downstream temperature of the PCK (production choke) [oC],oC
+2,real,T-MON-CKP,22,0,277001,22,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+2,real,T-PDG,22,216091,60910,4,4,6,20890.0,21.989090292092808,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+2,real,T-TPT,22,274711,2290,0,0,7,1200.0,0.8267118169248486,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+2,simulated,ABER-CKGL,16,0,460784,16,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+2,simulated,ABER-CKP,16,0,460784,16,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+2,simulated,ESTADO-DHSV,16,0,460784,16,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-M1,16,0,460784,16,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-M2,16,0,460784,16,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-PXO,16,0,460784,16,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-SDV-GL,16,0,460784,16,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-SDV-P,16,0,460784,16,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-W1,16,0,460784,16,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-W2,16,0,460784,16,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,ESTADO-XO,16,0,460784,16,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+2,simulated,P-ANULAR,16,0,460784,16,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+2,simulated,P-JUS-BS,16,0,460784,16,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+2,simulated,P-JUS-CKGL,16,0,460784,16,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+2,simulated,P-JUS-CKP,16,0,460784,16,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+2,simulated,P-MON-CKGL,16,0,460784,16,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+2,simulated,P-MON-CKP,16,460784,0,0,0,16,3717.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+2,simulated,P-MON-SDV-P,16,0,460784,16,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+2,simulated,P-PDG,16,460784,0,0,0,1,359.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+2,simulated,P-TPT,16,460784,0,0,0,7,2477.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+2,simulated,PT-P,16,0,460784,16,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+2,simulated,QBS,16,0,460784,16,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+2,simulated,QGL,16,0,460784,16,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+2,simulated,T-JUS-CKP,16,460784,0,0,0,1,593.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+2,simulated,T-MON-CKP,16,0,460784,16,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+2,simulated,T-PDG,16,0,460784,16,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+2,simulated,T-TPT,16,460784,0,0,0,8,3599.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+3,real,ABER-CKGL,32,661145,23207,1,6,27,21558.0,3.3910911343869823,Opening of the GLCK (gas lift choke) [%],%
+3,real,ABER-CKP,32,661163,23189,1,0,2,3775.0,3.3884609090058917,Opening of the PCK (production choke) [%],%
+3,real,ESTADO-DHSV,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-M1,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-M2,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-PXO,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-SDV-GL,32,682549,1803,0,0,0,0.0,0.2634609090058917,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-SDV-P,32,682604,1748,0,0,0,0.0,0.2554241092303376,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-W1,32,682739,1613,0,0,0,0.0,0.23569741887215936,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-W2,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,ESTADO-XO,32,21576,662776,31,0,0,0.0,96.84723650986626,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+3,real,P-ANULAR,32,682736,1616,0,0,1,2400.0,0.23613578976900776,Pressure in the well annulus [Pa],Pa
+3,real,P-JUS-BS,32,0,684352,32,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+3,real,P-JUS-CKGL,32,682545,1807,0,0,0,44.0,0.2640454035350229,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+3,real,P-JUS-CKP,32,0,684352,32,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+3,real,P-MON-CKGL,32,0,684352,32,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+3,real,P-MON-CKP,32,682597,1755,0,0,0,33.0,0.2564469746563172,Upstream pressure of the PCK (production choke) [Pa],Pa
+3,real,P-MON-SDV-P,32,0,684352,32,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+3,real,P-PDG,32,682736,1616,0,1,1,21575.0,0.23613578976900776,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+3,real,P-TPT,32,682736,1616,0,0,0,10.0,0.23613578976900776,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+3,real,PT-P,32,0,684352,32,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+3,real,QBS,32,0,684352,32,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+3,real,QGL,32,682756,1596,0,1,4,21575.0,0.23321331712335172,Gas lift flow rate [m3/s],m3/s
+3,real,T-JUS-CKP,32,682739,1613,0,0,1,1886.0,0.23569741887215936,Downstream temperature of the PCK (production choke) [oC],oC
+3,real,T-MON-CKP,32,0,684352,32,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+3,real,T-PDG,32,682736,1616,0,1,1,21575.0,0.23613578976900776,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+3,real,T-TPT,32,682736,1616,0,0,0,239.0,0.23613578976900776,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+3,simulated,ABER-CKGL,74,0,4264927,74,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+3,simulated,ABER-CKP,74,0,4264927,74,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+3,simulated,ESTADO-DHSV,74,0,4264927,74,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-M1,74,0,4264927,74,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-M2,74,0,4264927,74,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-PXO,74,0,4264927,74,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-SDV-GL,74,0,4264927,74,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-SDV-P,74,0,4264927,74,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-W1,74,0,4264927,74,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-W2,74,0,4264927,74,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,ESTADO-XO,74,0,4264927,74,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+3,simulated,P-ANULAR,74,0,4264927,74,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+3,simulated,P-JUS-BS,74,0,4264927,74,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+3,simulated,P-JUS-CKGL,74,0,4264927,74,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+3,simulated,P-JUS-CKP,74,0,4264927,74,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+3,simulated,P-MON-CKGL,74,0,4264927,74,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+3,simulated,P-MON-CKP,74,4264927,0,0,0,1,539.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+3,simulated,P-MON-SDV-P,74,0,4264927,74,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+3,simulated,P-PDG,74,4264927,0,0,0,0,46.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+3,simulated,P-TPT,74,4264927,0,0,0,0,26.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+3,simulated,PT-P,74,0,4264927,74,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+3,simulated,QBS,74,0,4264927,74,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+3,simulated,QGL,74,0,4264927,74,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+3,simulated,T-JUS-CKP,74,4264927,0,0,0,0,24.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+3,simulated,T-MON-CKP,74,0,4264927,74,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+3,simulated,T-PDG,74,0,4264927,74,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+3,simulated,T-TPT,74,4264927,0,0,0,0,61.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+4,real,ABER-CKGL,343,1202935,2486748,231,107,111,10792.0,67.39733467617678,Opening of the GLCK (gas lift choke) [%],%
+4,real,ABER-CKP,343,1202607,2487076,231,0,4,7378.0,67.4062243287567,Opening of the PCK (production choke) [%],%
+4,real,ESTADO-DHSV,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-M1,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-M2,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-PXO,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-SDV-GL,343,1614419,2075264,193,0,0,0.0,56.24504869388508,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-SDV-P,343,2215673,1474010,137,0,0,0.0,39.94950243693022,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-W1,343,1594612,2095071,195,0,0,0.0,56.78186987879447,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-W2,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,ESTADO-XO,343,1369481,2320202,216,0,0,0.0,62.88350516833018,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+4,real,P-ANULAR,343,2689696,999987,93,1,147,10728.0,27.10224699520257,Pressure in the well annulus [Pa],Pa
+4,real,P-JUS-BS,343,0,3689683,343,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+4,real,P-JUS-CKGL,343,2022739,1666944,155,0,34,10124.0,45.178515335870316,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+4,real,P-JUS-CKP,343,0,3689683,343,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+4,real,P-MON-CKGL,343,0,3689683,343,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+4,real,P-MON-CKP,343,2485348,1204335,112,0,0,132.0,32.6406089628838,Upstream pressure of the PCK (production choke) [Pa],Pa
+4,real,P-MON-SDV-P,343,0,3689683,343,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+4,real,P-PDG,343,2389525,1300158,121,188,189,14137.0,35.23766133838598,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+4,real,P-TPT,343,2797419,892264,83,2,46,10785.0,24.182673687685366,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+4,real,PT-P,343,0,3689683,343,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+4,real,QBS,343,0,3689683,343,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+4,real,QGL,343,723857,2965826,276,46,46,14137.0,80.3815937575125,Gas lift flow rate [m3/s],m3/s
+4,real,T-JUS-CKP,343,1593676,2096007,195,0,6,713.0,56.80723791176641,Downstream temperature of the PCK (production choke) [oC],oC
+4,real,T-MON-CKP,343,0,3689683,343,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+4,real,T-PDG,343,2076473,1613210,150,78,79,14137.0,43.72218426352616,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+4,real,T-TPT,343,3688428,1255,0,6,148,10784.0,0.034013762157887276,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+5,real,ABER-CKGL,11,59987,379421,6,3,5,15573.0,86.34822306375851,Opening of the GLCK (gas lift choke) [%],%
+5,real,ABER-CKP,11,59987,379421,6,1,4,6508.0,86.34822306375851,Opening of the PCK (production choke) [%],%
+5,real,ESTADO-DHSV,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-M1,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-M2,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-PXO,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-SDV-GL,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-SDV-P,11,430737,8671,1,0,0,0.0,1.973336853220697,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-W1,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-W2,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,ESTADO-XO,11,438274,1134,0,0,0,0.0,0.2580745002366821,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+5,real,P-ANULAR,11,438284,1124,0,0,6,7201.0,0.25579871099297236,Pressure in the well annulus [Pa],Pa
+5,real,P-JUS-BS,11,0,439408,11,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+5,real,P-JUS-CKGL,11,438276,1132,0,0,0,252.0,0.25761934238794015,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+5,real,P-JUS-CKP,11,0,439408,11,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+5,real,P-MON-CKGL,11,0,439408,11,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+5,real,P-MON-CKP,11,438275,1133,0,0,0,59.0,0.25784692131231113,Upstream pressure of the PCK (production choke) [Pa],Pa
+5,real,P-MON-SDV-P,11,0,439408,11,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+5,real,P-PDG,11,438280,1128,0,6,6,148448.0,0.25670902669045625,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+5,real,P-TPT,11,438280,1128,0,1,6,24867.0,0.25670902669045625,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+5,real,PT-P,11,0,439408,11,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+5,real,QBS,11,0,439408,11,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+5,real,QGL,11,438273,1135,0,6,8,148451.0,0.2583020791610531,Gas lift flow rate [m3/s],m3/s
+5,real,T-JUS-CKP,11,438276,1132,0,0,1,368.0,0.25761934238794015,Downstream temperature of the PCK (production choke) [oC],oC
+5,real,T-MON-CKP,11,0,439408,11,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+5,real,T-PDG,11,438284,1124,0,6,6,148452.0,0.25579871099297236,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+5,real,T-TPT,11,438284,1124,0,0,0,119.0,0.25579871099297236,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+5,simulated,ABER-CKGL,439,0,12862269,439,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+5,simulated,ABER-CKP,439,0,12862269,439,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+5,simulated,ESTADO-DHSV,439,0,12862269,439,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-M1,439,0,12862269,439,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-M2,439,0,12862269,439,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-PXO,439,0,12862269,439,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-SDV-GL,439,0,12862269,439,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-SDV-P,439,0,12862269,439,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-W1,439,0,12862269,439,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-W2,439,0,12862269,439,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,ESTADO-XO,439,0,12862269,439,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+5,simulated,P-ANULAR,439,0,12862269,439,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+5,simulated,P-JUS-BS,439,0,12862269,439,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+5,simulated,P-JUS-CKGL,439,0,12862269,439,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+5,simulated,P-JUS-CKP,439,12862269,0,0,0,343,20609.0,0.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+5,simulated,P-MON-CKGL,439,0,12862269,439,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+5,simulated,P-MON-CKP,439,12862269,0,0,0,312,17226.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+5,simulated,P-MON-SDV-P,439,0,12862269,439,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+5,simulated,P-PDG,439,12862269,0,0,0,103,18576.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+5,simulated,P-TPT,439,12862269,0,0,0,77,21772.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+5,simulated,PT-P,439,0,12862269,439,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+5,simulated,QBS,439,0,12862269,439,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+5,simulated,QGL,439,0,12862269,439,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+5,simulated,T-JUS-CKP,439,12862269,0,0,0,20,3397.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+5,simulated,T-MON-CKP,439,12862269,0,0,0,25,3018.0,0.0,Upstream temperature of the PCK (production choke) [oC],oC
+5,simulated,T-PDG,439,0,12862269,439,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+5,simulated,T-TPT,439,12862269,0,0,0,127,8373.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+6,real,ABER-CKGL,6,18808,58669,3,3,3,7185.0,75.72440853414562,Opening of the GLCK (gas lift choke) [%],%
+6,real,ABER-CKP,6,18808,58669,3,0,0,32.0,75.72440853414562,Opening of the PCK (production choke) [%],%
+6,real,ESTADO-DHSV,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-M1,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-M2,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-PXO,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-SDV-GL,6,0,77477,6,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-SDV-P,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-W1,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-W2,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,ESTADO-XO,6,18808,58669,3,0,0,0.0,75.72440853414562,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+6,real,P-ANULAR,6,77477,0,0,0,3,17391.0,0.0,Pressure in the well annulus [Pa],Pa
+6,real,P-JUS-BS,6,0,77477,6,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+6,real,P-JUS-CKGL,6,0,77477,6,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+6,real,P-JUS-CKP,6,0,77477,6,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+6,real,P-MON-CKGL,6,0,77477,6,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+6,real,P-MON-CKP,6,18808,58669,3,0,0,99.0,75.72440853414562,Upstream pressure of the PCK (production choke) [Pa],Pa
+6,real,P-MON-SDV-P,6,0,77477,6,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+6,real,P-PDG,6,77477,0,0,6,6,27969.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+6,real,P-TPT,6,77477,0,0,0,3,5400.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+6,real,PT-P,6,0,77477,6,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+6,real,QBS,6,0,77477,6,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+6,real,QGL,6,0,77477,6,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+6,real,T-JUS-CKP,6,18808,58669,3,0,0,1.0,75.72440853414562,Downstream temperature of the PCK (production choke) [oC],oC
+6,real,T-MON-CKP,6,0,77477,6,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+6,real,T-PDG,6,18808,58669,3,3,3,7185.0,75.72440853414562,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+6,real,T-TPT,6,77477,0,0,0,3,2399.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+6,simulated,ABER-CKGL,215,0,5804790,215,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+6,simulated,ABER-CKP,215,0,5804790,215,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+6,simulated,ESTADO-DHSV,215,0,5804790,215,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-M1,215,0,5804790,215,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-M2,215,0,5804790,215,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-PXO,215,0,5804790,215,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-SDV-GL,215,0,5804790,215,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-SDV-P,215,0,5804790,215,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-W1,215,0,5804790,215,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-W2,215,0,5804790,215,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,ESTADO-XO,215,0,5804790,215,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+6,simulated,P-ANULAR,215,0,5804790,215,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+6,simulated,P-JUS-BS,215,0,5804790,215,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+6,simulated,P-JUS-CKGL,215,0,5804790,215,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+6,simulated,P-JUS-CKP,215,5804790,0,0,0,203,12948.0,0.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+6,simulated,P-MON-CKGL,215,0,5804790,215,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+6,simulated,P-MON-CKP,215,5804790,0,0,0,105,7756.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+6,simulated,P-MON-SDV-P,215,0,5804790,215,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+6,simulated,P-PDG,215,5804790,0,0,0,79,14584.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+6,simulated,P-TPT,215,5804790,0,0,0,72,16409.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+6,simulated,PT-P,215,0,5804790,215,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+6,simulated,QBS,215,0,5804790,215,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+6,simulated,QGL,215,0,5804790,215,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+6,simulated,T-JUS-CKP,215,5804790,0,0,0,0,257.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+6,simulated,T-MON-CKP,215,5804790,0,0,0,1,334.0,0.0,Upstream temperature of the PCK (production choke) [oC],oC
+6,simulated,T-PDG,215,0,5804790,215,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+6,simulated,T-TPT,215,0,5804790,215,0,0,0.0,100.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+7,hand-drawn,ABER-CKGL,10,0,2419210,10,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+7,hand-drawn,ABER-CKP,10,0,2419210,10,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+7,hand-drawn,ESTADO-DHSV,10,0,2419210,10,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-M1,10,0,2419210,10,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-M2,10,0,2419210,10,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-PXO,10,0,2419210,10,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-SDV-GL,10,0,2419210,10,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-SDV-P,10,0,2419210,10,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-W1,10,0,2419210,10,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-W2,10,0,2419210,10,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,ESTADO-XO,10,0,2419210,10,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+7,hand-drawn,P-ANULAR,10,0,2419210,10,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+7,hand-drawn,P-JUS-BS,10,0,2419210,10,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+7,hand-drawn,P-JUS-CKGL,10,0,2419210,10,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+7,hand-drawn,P-JUS-CKP,10,0,2419210,10,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+7,hand-drawn,P-MON-CKGL,10,0,2419210,10,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+7,hand-drawn,P-MON-CKP,10,2419210,0,0,0,10,14621.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+7,hand-drawn,P-MON-SDV-P,10,0,2419210,10,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+7,hand-drawn,P-PDG,10,2419210,0,0,0,10,27276.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+7,hand-drawn,P-TPT,10,2419210,0,0,0,10,19964.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+7,hand-drawn,PT-P,10,0,2419210,10,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+7,hand-drawn,QBS,10,0,2419210,10,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+7,hand-drawn,QGL,10,0,2419210,10,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+7,hand-drawn,T-JUS-CKP,10,2419210,0,0,0,10,10685.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+7,hand-drawn,T-MON-CKP,10,0,2419210,10,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+7,hand-drawn,T-PDG,10,0,2419210,10,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+7,hand-drawn,T-TPT,10,2419210,0,0,0,10,13215.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+7,real,ABER-CKGL,36,3103153,4761792,28,8,8,768313.0,60.54450476131747,Opening of the GLCK (gas lift choke) [%],%
+7,real,ABER-CKP,36,3103142,4761803,28,0,3,28846.0,60.54464462243538,Opening of the PCK (production choke) [%],%
+7,real,ESTADO-DHSV,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-M1,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-M2,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-PXO,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-SDV-GL,36,3140556,4724389,12,0,0,0.0,60.06893881648251,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-SDV-P,36,7863224,1721,0,0,0,0.0,0.02188190762936041,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-W1,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-W2,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,ESTADO-XO,36,3428033,4436912,25,0,0,0.0,56.413770217083524,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+7,real,P-ANULAR,36,6148217,1716728,5,0,20,11400.0,21.82759065702303,Pressure in the well annulus [Pa],Pa
+7,real,P-JUS-BS,36,0,7864945,36,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+7,real,P-JUS-CKGL,36,7863876,1069,0,0,32,6592.0,0.013591957731427238,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+7,real,P-JUS-CKP,36,0,7864945,36,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+7,real,P-MON-CKGL,36,0,7864945,36,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+7,real,P-MON-CKP,36,7863884,1061,0,0,1,6587.0,0.01349024055476548,Upstream pressure of the PCK (production choke) [Pa],Pa
+7,real,P-MON-SDV-P,36,0,7864945,36,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+7,real,P-PDG,36,5723977,2140968,5,31,31,768313.0,27.22165253539599,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+7,real,P-TPT,36,6303062,1561883,4,1,22,154800.0,19.858791129499316,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+7,real,PT-P,36,0,7864945,36,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+7,real,QBS,36,0,7864945,36,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+7,real,QGL,36,3199147,4665798,12,5,5,116847.0,59.32397492925888,Gas lift flow rate [m3/s],m3/s
+7,real,T-JUS-CKP,36,6303055,1561890,4,0,23,6594.0,19.858880132028894,Downstream temperature of the PCK (production choke) [oC],oC
+7,real,T-MON-CKP,36,0,7864945,36,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+7,real,T-PDG,36,6724804,1140141,2,34,34,768313.0,14.496490439538992,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+7,real,T-TPT,36,7303889,561056,1,3,25,486516.0,7.13362903364232,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+8,real,ABER-CKGL,14,308725,4500310,12,0,2,103642.0,93.58031289021602,Opening of the GLCK (gas lift choke) [%],%
+8,real,ABER-CKP,14,3979659,829376,2,6,12,586200.0,17.246204280068664,Opening of the PCK (production choke) [%],%
+8,real,ESTADO-DHSV,14,2298923,2510112,8,0,0,0.0,52.19575237027803,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-M1,14,4680959,128076,0,0,0,0.0,2.663237011167521,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-M2,14,4561126,247909,0,0,0,0.0,5.155067492750625,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-PXO,14,4446005,363030,1,0,0,0.0,7.548915738812465,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-SDV-GL,14,4444828,364207,1,0,0,0.0,7.573390503500183,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-SDV-P,14,4444833,364202,1,0,0,0.0,7.573286532537193,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-W1,14,4808490,545,0,0,0,0.0,0.011332834965850738,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-W2,14,4563684,245351,0,0,0,0.0,5.101875948085219,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,ESTADO-XO,14,4808532,503,0,0,0,0.0,0.010459478876739304,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+8,real,P-ANULAR,14,2650144,2158891,7,0,2,2220.0,44.89239525185406,Pressure in the well annulus [Pa],Pa
+8,real,P-JUS-BS,14,0,4809035,14,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+8,real,P-JUS-CKGL,14,4086402,722633,1,0,8,25769.0,15.026569779591956,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+8,real,P-JUS-CKP,14,3305670,1503365,4,1,6,161537.0,31.261261354928795,Downstream pressure of the PCK (production choke) [Pa],Pa
+8,real,P-MON-CKGL,14,308726,4500309,12,0,2,30180.0,93.58029209602343,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+8,real,P-MON-CKP,14,4807869,1166,0,0,10,21630.0,0.02424602856914121,Upstream pressure of the PCK (production choke) [Pa],Pa
+8,real,P-MON-SDV-P,14,0,4809035,14,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+8,real,P-PDG,14,3764452,1044583,2,2,6,207459.0,21.721260086483046,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+8,real,P-TPT,14,3511937,1297098,3,2,7,312388.0,26.97210563033956,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+8,real,PT-P,14,0,4809035,14,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+8,real,QBS,14,0,4809035,14,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+8,real,QGL,14,4807324,1711,0,0,9,434669.0,0.03557886353499195,Gas lift flow rate [m3/s],m3/s
+8,real,T-JUS-CKP,14,0,4809035,14,0,0,0.0,100.0,Downstream temperature of the PCK (production choke) [oC],oC
+8,real,T-MON-CKP,14,4807315,1720,0,1,10,161537.0,0.03576601126837297,Upstream temperature of the PCK (production choke) [oC],oC
+8,real,T-PDG,14,3764451,1044584,2,2,9,207459.0,21.721280880675646,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+8,real,T-TPT,14,2824367,1984668,5,2,7,680419.0,41.26956863487165,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+8,simulated,ABER-CKGL,81,0,2186920,81,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+8,simulated,ABER-CKP,81,0,2186920,81,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+8,simulated,ESTADO-DHSV,81,0,2186920,81,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-M1,81,0,2186920,81,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-M2,81,0,2186920,81,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-PXO,81,0,2186920,81,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-SDV-GL,81,0,2186920,81,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-SDV-P,81,0,2186920,81,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-W1,81,0,2186920,81,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-W2,81,0,2186920,81,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,ESTADO-XO,81,0,2186920,81,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+8,simulated,P-ANULAR,81,0,2186920,81,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+8,simulated,P-JUS-BS,81,0,2186920,81,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+8,simulated,P-JUS-CKGL,81,0,2186920,81,0,0,0.0,100.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+8,simulated,P-JUS-CKP,81,0,2186920,81,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+8,simulated,P-MON-CKGL,81,0,2186920,81,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+8,simulated,P-MON-CKP,81,2186920,0,0,0,75,2373.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+8,simulated,P-MON-SDV-P,81,0,2186920,81,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+8,simulated,P-PDG,81,2186920,0,0,0,14,909.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+8,simulated,P-TPT,81,2186920,0,0,0,30,1799.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+8,simulated,PT-P,81,0,2186920,81,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+8,simulated,QBS,81,0,2186920,81,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+8,simulated,QGL,81,0,2186920,81,0,0,0.0,100.0,Gas lift flow rate [m3/s],m3/s
+8,simulated,T-JUS-CKP,81,2186920,0,0,0,12,780.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+8,simulated,T-MON-CKP,81,0,2186920,81,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+8,simulated,T-PDG,81,0,2186920,81,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+8,simulated,T-TPT,81,2186920,0,0,0,44,1906.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+9,real,ABER-CKGL,57,1715274,920098,27,17,28,184905.0,34.91340122001751,Opening of the GLCK (gas lift choke) [%],%
+9,real,ABER-CKP,57,1715283,920089,27,14,26,184905.0,34.913059712253144,Opening of the PCK (production choke) [%],%
+9,real,ESTADO-DHSV,57,210243,2425129,51,0,0,0.0,92.02226478842455,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-M1,57,1592784,1042588,29,0,0,0.0,39.5613218930762,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-M2,57,1592784,1042588,29,0,0,0.0,39.5613218930762,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-PXO,57,1592784,1042588,29,0,0,0.0,39.5613218930762,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-SDV-GL,57,1947832,687540,21,0,0,0.0,26.088916479343332,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-SDV-P,57,1947854,687518,21,0,0,0.0,26.088081682585987,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-W1,57,1722698,912674,26,0,0,0.0,34.63169525972045,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-W2,57,1592784,1042588,29,0,0,0.0,39.5613218930762,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,ESTADO-XO,57,1592784,1042588,29,0,0,0.0,39.5613218930762,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+9,real,P-ANULAR,57,1500194,1135178,32,0,9,11635.0,43.07467788228759,Pressure in the well annulus [Pa],Pa
+9,real,P-JUS-BS,57,0,2635372,57,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+9,real,P-JUS-CKGL,57,2635228,144,0,0,5,2188.0,0.005464124229899991,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+9,real,P-JUS-CKP,57,0,2635372,57,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+9,real,P-MON-CKGL,57,0,2635372,57,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+9,real,P-MON-CKP,57,2635240,132,0,0,9,8923.0,0.005008780544074992,Upstream pressure of the PCK (production choke) [Pa],Pa
+9,real,P-MON-SDV-P,57,0,2635372,57,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+9,real,P-PDG,57,1709939,925433,25,3,4,49917.0,35.11583943367388,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+9,real,P-TPT,57,2240986,394386,11,21,29,117739.0,14.965097906481514,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+9,real,PT-P,57,0,2635372,57,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+9,real,QBS,57,0,2635372,57,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+9,real,QGL,57,2410094,225278,5,0,7,1699.0,8.548242904607015,Gas lift flow rate [m3/s],m3/s
+9,real,T-JUS-CKP,57,1722707,912665,26,0,11,28658.0,34.631353751956084,Downstream temperature of the PCK (production choke) [oC],oC
+9,real,T-MON-CKP,57,0,2635372,57,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+9,real,T-PDG,57,1947854,687518,21,3,4,49917.0,26.088081682585987,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+9,real,T-TPT,57,1947854,687518,21,6,12,49917.0,26.088081682585987,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC
+9,simulated,ABER-CKGL,150,0,6845855,150,0,0,0.0,100.0,Opening of the GLCK (gas lift choke) [%],%
+9,simulated,ABER-CKP,150,0,6845855,150,0,0,0.0,100.0,Opening of the PCK (production choke) [%],%
+9,simulated,ESTADO-DHSV,150,0,6845855,150,0,0,0.0,100.0,"State of the DHSV (downhole safety valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-M1,150,0,6845855,150,0,0,0.0,100.0,"State of the PMV (production master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-M2,150,0,6845855,150,0,0,0.0,100.0,"State of the AMV (annulus master valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-PXO,150,0,6845855,150,0,0,0.0,100.0,"State of the PXO (pig-crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-SDV-GL,150,0,6845855,150,0,0,0.0,100.0,"State of the gas lift SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-SDV-P,150,0,6845855,150,0,0,0.0,100.0,"State of the production SDV (shutdown valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-W1,150,0,6845855,150,0,0,0.0,100.0,"State of the PWV (production wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-W2,150,0,6845855,150,0,0,0.0,100.0,"State of the AWV (annulus wing valve) [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,ESTADO-XO,150,0,6845855,150,0,0,0.0,100.0,"State of the XO (crossover) valve [0, 0.5, or 1]","0, 0.5, or 1"
+9,simulated,P-ANULAR,150,0,6845855,150,0,0,0.0,100.0,Pressure in the well annulus [Pa],Pa
+9,simulated,P-JUS-BS,150,0,6845855,150,0,0,0.0,100.0,Downstream pressure of the SP (service pump) [Pa],Pa
+9,simulated,P-JUS-CKGL,150,6845855,0,0,0,149,12267.0,0.0,Downstream pressure of the GLCK (gas lift choke) [Pa],Pa
+9,simulated,P-JUS-CKP,150,0,6845855,150,0,0,0.0,100.0,Downstream pressure of the PCK (production choke) [Pa],Pa
+9,simulated,P-MON-CKGL,150,0,6845855,150,0,0,0.0,100.0,Upstream pressure of the GLCK (gas lift choke) [Pa],Pa
+9,simulated,P-MON-CKP,150,6845855,0,0,0,19,1558.0,0.0,Upstream pressure of the PCK (production choke) [Pa],Pa
+9,simulated,P-MON-SDV-P,150,0,6845855,150,0,0,0.0,100.0,Upstream pressure of the production SDV (shutdown valve) [Pa],Pa
+9,simulated,P-PDG,150,6845855,0,0,0,21,851.0,0.0,Downhole pressure at the PDG (permanent downhole gauge) [Pa],Pa
+9,simulated,P-TPT,150,6845855,0,0,0,4,813.0,0.0,Subsea Xmas-tree pressure at the TPT (temperature and pressure transducer) [Pa],Pa
+9,simulated,PT-P,150,0,6845855,150,0,0,0.0,100.0,Subsea Xmas-tree pressure downstream of the PWV (production wing valve) in the production line [Pa],Pa
+9,simulated,QBS,150,0,6845855,150,0,0,0.0,100.0,Flow rate at the SP (service pump) [m3/s],m3/s
+9,simulated,QGL,150,6845855,0,0,0,6,18436.0,0.0,Gas lift flow rate [m3/s],m3/s
+9,simulated,T-JUS-CKP,150,6845855,0,0,0,4,393.0,0.0,Downstream temperature of the PCK (production choke) [oC],oC
+9,simulated,T-MON-CKP,150,0,6845855,150,0,0,0.0,100.0,Upstream temperature of the PCK (production choke) [oC],oC
+9,simulated,T-PDG,150,0,6845855,150,0,0,0.0,100.0,Downhole temperature at the PDG (permanent downhole gauge) [oC],oC
+9,simulated,T-TPT,150,6845855,0,0,0,2,345.0,0.0,Subsea Xmas-tree temperature at the TPT (temperature and pressure transducer) [oC],oC

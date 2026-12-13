@@ -22,6 +22,8 @@ data/processed/
 # Trained model binaries
 *.pkl
 *.joblib
+models/*
+!models/.gitkeep
 
 # Environment variables
 .env
