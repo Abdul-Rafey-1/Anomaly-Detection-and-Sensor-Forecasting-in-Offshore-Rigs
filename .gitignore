@@ -1,0 +1,34 @@
+
+# Original dataset
+dataset/
+
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated datasets
+data/interim/
+data/processed/
+*.parquet
+
+# Trained model binaries
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
