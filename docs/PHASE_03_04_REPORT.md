@@ -66,7 +66,25 @@ The periodogram used a Hann window after removing a linear trend. Within the 5�
 | B · Fault forecasting | Retain the single binary RF with P-TPT/T-TPT. Candidate summaries over the approved 60-second history are last value, trailing mean, SD, net change and maximum absolute one-second rate. Compare levels versus changes in later training experiments. | Pre-onset net changes were often small. SD and rates describe activity hidden by cancelling changes. No fixed intersensor lag or future fault class is needed. Post-onset changes may help detection but cannot enter a pre-onset feature. |
 | C · Anomaly detection | Compare rolling Z-score departures from local normal level, sustained ARIMA residual excursions and joint pressure/temperature departures for Isolation Forest. Track duration and the existing flat flags alongside alerts. | Direction differed by fault class. Near-zero rolling SD and existing flat runs need explicit handling. Review spikes in context, fit thresholds on training history and score each event once. Detection and warning performance remain unmeasured. |
 
+## Visual review before Phase 6
+
+For a direct comparison, the [pressure line graphs and correlograms](../outputs/figures/selected_acf_P-TPT.png) and [temperature line graphs and correlograms](../outputs/figures/selected_acf_T-TPT.png) pair the original readings with their raw-level ACF through 180 seconds. Each row uses one previously analysed training segment. The normal and transient stages are labelled explicitly. A slowly decaying ACF can arise from either persistence or trend; read these figures alongside the segment-specific stationarity tests.
+
+The notebooks now place an interpretation immediately below each figure. The existing stage plots cover normal, transient and developed observations for classes 2, 7 and 8. The original pressure and temperature diagnostic panels already show native levels, first differences, ACF/PACF and detrended periodograms.
+
+![Native pressure and temperature, trailing trend and original diagnostic interval on three training wells](../outputs/figures/eda_long_normal_trends.png)
+
+Each row extends one original normal diagnostic interval to its surrounding uninterrupted, jointly observed run in the same operational state. These runs span about 4 h 58 min each. WELL-00002 shows a dip and rise in both channels. WELL-00005 pressure stays within a narrow band while temperature shifts late in the recording. The 15-minute trailing median describes local trend and responds slowly to turns. The shaded 20 minutes can understate longer variation. No common repeating interval is evident across these examples, and five hours cannot resolve a daily cycle. Retain nonseasonal models as the starting point.
+
+![Temperature and its trailing standard deviation before three labelled training events](../outputs/figures/eda_temperature_rolling.png)
+
+The maximum trailing temperature SD in the ten-minute pre-onset windows was 0.0231 °C for the closure example, 0.00055 °C for scaling and 0.0284 °C for hydrate. These specific events illustrate different amounts of local activity. Compare trailing variability with level and net change during later evaluation. A window near onset must still respect the chosen warning horizon.
+
+![Pressure–temperature cross-correlation in levels and first differences over lags from minus to plus 30 seconds](../outputs/figures/eda_pressure_temperature_lags.png)
+
+Four of six level curves peak in absolute magnitude at +30 seconds, the search boundary. The differenced curves show weaker or differently located peaks across wells. Shared trends can dominate level correlation. There is insufficient evidence to give the model a universal pressure-to-temperature delay. The zero-lag coefficients and signed peaks were checked against the existing correlation table.
+
 ## Reproduction and scope
 
-Use the existing environment with the pinned SciPy and statsmodels dependencies. Run [notebook 03](../notebooks/03_exploratory_data_analysis.ipynb) for EDA and correlations, then [notebook 04](../notebooks/04_statistical_time_series_analysis.ipynb) for statistical diagnostics. The notebooks regenerate the tables and figures. Split membership, processed Parquets and native timestamps are preserved. No forecasting, classification or anomaly model was trained.
+Use the existing environment with the pinned SciPy and statsmodels dependencies. [Notebook 03](../notebooks/03_exploratory_data_analysis.ipynb) and [notebook 04](../notebooks/04_statistical_time_series_analysis.ipynb) display the saved results by default. Their setup cells identify the original analysis functions. To regenerate only the three supplemental figures, run `python -m src.visual_review` from the repository root. The review used the existing training examples and segment boundaries.
 
