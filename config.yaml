@@ -17,4 +17,20 @@ phase2:
   seed: 42
   split_fractions: [0.70, 0.15, 0.15]
   processed: data/processed
+module_a:
+  sensors: [P-TPT, T-TPT]
+  segment_samples: 1200
+  fit_samples: 600
+  stride_seconds: 15
+  horizons_seconds: [5, 30]
+  holdout_wells_per_split: 2
+  arima_orders:
+    P-TPT: [[1, 0, 0], [2, 0, 0], [0, 1, 0], [1, 1, 0]]
+    T-TPT: [[0, 1, 0], [1, 1, 0], [2, 1, 0]]
+  compare_random_walk_with_drift: true
+  # Validation-selected orders for local initialization in later modules.
+  selected_orders:
+    P-TPT: [1, 1, 0]
+    T-TPT: [0, 1, 0]
+  selected_family: {P-TPT: ARIMA, T-TPT: Naive}
 

@@ -1,6 +1,6 @@
 # Project status
 
-**Visual review complete; Phase 6 pending.** Both Phase 3–4 notebooks include figure-by-figure interpretations. New training-only figures cover timestamped, multi-hour pressure and temperature trends, pre-onset temperature rolling statistics and pressure–temperature lag curves. The review supports the existing nonseasonal starting point. It found no consistent sensor lead across the six diagnostic segments.
+**Module A refinement complete.** Validation selected ARIMA(1,1,0) for pressure and persistence for temperature. Holt improved five-second MAE on the two previously examined test episodes and increased 30-second MAE for both sensors. The [Module A report](PHASE_06_REPORT.md) and [executed notebook](../notebooks/06_sensor_forecasting.ipynb) include full forecast paths, regime comparisons, residual diagnostics and limitations. Test results are supplementary. Phases 7–8 remain pending.
 
 **Phases 3 and 4 complete.** Phases 1 and 2 were approved. EDA used all 453 training recordings. Statistical diagnostics used six independent 20-minute training segments. Five of 12 native series supported level stationarity under both tests and one additional series did so after differencing. No tested series supported recurring 5–150 s seasonality. The [analysis report](PHASE_03_04_REPORT.md) documents the results and preliminary model candidates.
 
@@ -8,5 +8,5 @@ The real-only baseline uses classes 0, 2, 7 and 8, the existing seed-42 well spl
 
 Training, validation and test contain 18, 4 and 4 distinct wells and 47, 4 and 11 eligible events. Validation lacks an eligible class-2 event and test lacks an eligible class-8 event. Later reporting must retain these denominators. The manifest identifies interval ownership and preserves event onsets.
 
-The [Phase 2 report](PHASE_02_REPORT.md) contains the selection evidence, overlap rule, sampling comparison and tests. The [Phase 1 report](PHASE_01_REPORT.md) records the full audit. Both analysis notebooks have executed. Model fitting, evaluation and supervised feature generation remain pending.
+The [Phase 2 report](PHASE_02_REPORT.md) contains the selection evidence, overlap rule, sampling comparison and tests. The [Phase 1 report](PHASE_01_REPORT.md) records the full audit. Phases 3 and 4 were approved before Module A began.
 
