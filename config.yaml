@@ -33,4 +33,11 @@ module_a:
     P-TPT: [1, 1, 0]
     T-TPT: [0, 1, 0]
   selected_family: {P-TPT: ARIMA, T-TPT: Naive}
+module_b:
+  stride_seconds: 15
+  training_negative_fraction: 0.05
+  trees: 64
+  max_depth_candidates: [4, 8]
+  min_samples_leaf: 4
+  feature_cache: data/interim/module_b
 
