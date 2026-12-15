@@ -1,5 +1,7 @@
 # Project status
 
+The supplementary [Phase 6 validation comparison](PHASE_06_REPORT.md#validation-by-forecast-horizon) selects ARIMA(1,1,0) for pressure and Naive for temperature at both 5 and 30 seconds. At 30 seconds, pressure persistence has lower MAE, while the established MASE criterion favors ARIMA.
+
 **Module A refinement complete.** Validation selected ARIMA(1,1,0) for pressure and persistence for temperature. Holt improved five-second MAE on the two previously examined test episodes and increased 30-second MAE for both sensors. The [Module A report](PHASE_06_REPORT.md) and [executed notebook](../notebooks/06_sensor_forecasting.ipynb) include full forecast paths, regime comparisons, residual diagnostics and limitations. Test results are supplementary. Phases 7–8 remain pending.
 
 **Phases 3 and 4 complete.** Phases 1 and 2 were approved. EDA used all 453 training recordings. Statistical diagnostics used six independent 20-minute training segments. Five of 12 native series supported level stationarity under both tests and one additional series did so after differencing. No tested series supported recurring 5–150 s seasonality. The [analysis report](PHASE_03_04_REPORT.md) documents the results and preliminary model candidates.

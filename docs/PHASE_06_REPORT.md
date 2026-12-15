@@ -31,6 +31,35 @@ This evaluates **local initialization on unseen wells**. The globally reused cho
 
 The selection criterion remained mean validation MASE across both horizons; ties favor simpler families. No test errors entered that calculation. Pressure ARIMA(1,1,0) scored 18.534 versus 21.501 for Naive/SES, 25.082 for Holt, 29.152 for the original ARIMA(1,0,0) and 29.738 for the random walk with drift. For temperature, Naive, SES and drift-free ARIMA(0,1,0) tied at 4.321, followed by the drift variant at 5.161 and Holt at 8.000. All 91 model/recording evaluations completed without recorded fit warnings or failures, including the reused baseline fits. [ARIMA candidates](../outputs/tables/arima_model_comparison.csv) · [Validation family selection](../outputs/tables/forecast_validation_selection.csv) · [Fitted parameters and timings](../outputs/tables/sensor_forecasting_fits.csv)
 
+### Validation by forecast horizon
+
+Each column pair covers the same 78 validation forecasts (39 per well). Select the lowest MASE within each sensor and horizon, using the simpler model for an exact tie. MAE gives the error in sensor units. Models sharing a row had identical scores at full precision. [Validation metrics](../outputs/tables/sensor_forecasting_metrics.csv) · [All ARIMA candidates](../outputs/tables/arima_model_comparison.csv)
+
+**P-TPT pressure**
+
+| Model | 5 s MASE | 5 s MAE (Pa) | 30 s MASE | 30 s MAE (Pa) |
+|---|---:|---:|---:|---:|
+| ARIMA(1,1,0) | **3.562** | 882.66 | **33.505** | 8,840.32 |
+| Holt’s linear | 4.415 | 1,246.64 | 45.749 | 13,772.18 |
+| Naive / SES / ARIMA(0,1,0) | 6.213 | 1,423.85 | 36.789 | 8,724.49 |
+| ARIMA(1,0,0) | 8.379 | 2,318.48 | 49.924 | 14,152.95 |
+| ARIMA(0,1,0) with drift | 8.457 | 1,492.69 | 51.020 | 9,161.15 |
+| ARIMA(2,0,0) | 13.583 | 5,021.48 | 170.958 | 65,406.90 |
+
+**T-TPT temperature**
+
+| Model | 5 s MASE | 5 s MAE (°C) | 30 s MASE | 30 s MAE (°C) |
+|---|---:|---:|---:|---:|
+| Naive / SES / ARIMA(0,1,0) | **1.331** | 0.008137 | **7.312** | 0.044709 |
+| ARIMA(2,1,0) | 1.442 | 0.008820 | 8.501 | 0.051980 |
+| ARIMA(1,1,0) | 1.460 | 0.008928 | 8.670 | 0.053012 |
+| ARIMA(0,1,0) with drift | 1.587 | 0.008657 | 8.736 | 0.047129 |
+| Holt’s linear | 1.749 | 0.010692 | 14.251 | 0.087142 |
+
+**Decision.** ARIMA(1,1,0) wins pressure at both horizons. Naive wins the temperature simplicity tie at both horizons because SES with fitted alpha = 1 and drift-free ARIMA(0,1,0) issued the same forecasts. Holt improved five-second test MAE over Naive for both sensors, but its five-second validation MASE exceeded the selected model’s score for each. This horizon-specific reading of saved validation scores is supplementary because the test results had already been examined.
+
+**Why the rankings differ.** At 30 seconds, pressure ARIMA has higher pooled MAE than Naive (8,840.32 versus 8,724.49 Pa) and lower MASE (33.505 versus 36.789). On WELL-00006, ARIMA reduced MAE by 236 Pa, equivalent to a 7.70-point MASE improvement relative to that well’s small fitting-period changes. On WELL-00030, it added 468 Pa but only 1.13 MASE points. MAE gives every pascal the same weight; MASE scales errors by each well’s own mean absolute one-second change before pooling. The same weighting explains how temperature’s drift variant can have lower MAE than ARIMA(2,1,0) while ranking behind it on MASE.
+
 ## Historical observations and future trajectories
 
 Each panel starts at a single common forecast origin. The blue trace is observed history. Each forecast begins at the last observed reading and extends for every future second without updates. The dashed vertical marks issuance, and the black dotted curve shows subsequent observations for comparison. The 5-second panels zoom to 10 seconds of history; the 30-second panels show 60 seconds. The individual panels separate models visually while preserving coincident values. A separate walk-forward figure plots only horizon endpoints from successive origins. [Per-second example paths](../outputs/tables/forecast_example_paths.csv) · [Walk-forward endpoints](../outputs/figures/forecast_actual_predicted.png)
