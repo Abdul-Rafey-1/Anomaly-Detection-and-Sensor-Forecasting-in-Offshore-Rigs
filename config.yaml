@@ -40,4 +40,11 @@ module_b:
   max_depth_candidates: [4, 8]
   min_samples_leaf: 4
   feature_cache: data/interim/module_b
+stage_7b:
+  directory: data/interim/stage_7b
+  windows_seconds: [60, 120, 300]
+  ewma_half_life_seconds: 15
+  lag_seconds: [15, 30]
+  autocorrelation_seconds: [1, 15]
+  cross_lag_seconds: 5
 

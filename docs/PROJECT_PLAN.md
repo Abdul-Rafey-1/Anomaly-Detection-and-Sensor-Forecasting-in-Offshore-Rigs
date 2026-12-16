@@ -7,5 +7,11 @@
 5. **Module C — anomaly detection.** Compare rolling Z-score, ARIMA residuals and Isolation Forest. Calibrate thresholds on training/validation data and evaluate real events and false alerts.
 6. **Dashboard.** Use Streamlit to replay one recording with forecasts, anomaly scores and alert times.
 
-Phase 1 produces descriptive results only. Choices for phases 2–6 require approval.
+## Module B supplementary work
+
+The two-sensor Random Forest in [Phases 7–8](PHASE_07_08_REPORT.md) remains the reference experiment. Its test results have already been examined. Further comparisons using those wells are supplementary.
+
+**Stage 7A** screens all 27 raw channels on training wells, compares exact pre-onset windows with earlier normal controls, and measures coverage of four-, five- and six-channel configurations under different completeness rules. [Results and limitations](PHASE_07A_REPORT.md)
+
+The next approval decision concerns the candidate channels and missing-data policy. A later comparison should report results on common eligible origins as well as on the additional coverage each policy provides. Preserve well separation and freeze choices before any further held-out scoring.
 
