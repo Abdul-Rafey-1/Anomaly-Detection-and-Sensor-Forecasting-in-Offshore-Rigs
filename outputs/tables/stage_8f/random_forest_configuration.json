@@ -1,0 +1,87 @@
+{
+  "parameters": {
+    "n_estimators": 64,
+    "max_depth": 6,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "negative_fraction": 0.05,
+  "persistence": [
+    1,
+    1
+  ],
+  "persistence_reason": "predefined common rule; no model-specific tuning",
+  "feature_counts": {
+    "RF-A": 23,
+    "RF-B": 43,
+    "RF-C": 55
+  },
+  "groups": {
+    "temporal": [
+      "P-TPT_mean",
+      "P-TPT_sd",
+      "P-TPT_slope",
+      "P-TPT_recent",
+      "T-TPT_mean",
+      "T-TPT_sd",
+      "T-TPT_slope",
+      "T-TPT_recent",
+      "P-ANULAR_mean",
+      "P-ANULAR_sd",
+      "P-ANULAR_slope",
+      "P-ANULAR_recent",
+      "P-MON-CKP_mean",
+      "P-MON-CKP_sd",
+      "P-MON-CKP_slope",
+      "P-MON-CKP_recent",
+      "P-JUS-CKGL_mean",
+      "P-JUS-CKGL_sd",
+      "P-JUS-CKGL_slope",
+      "P-JUS-CKGL_recent",
+      "pressure_drop",
+      "pressure_corr",
+      "pt_corr"
+    ],
+    "residual": [
+      "P-TPT_bias",
+      "P-TPT_sd",
+      "P-TPT_positive",
+      "P-TPT_negative",
+      "T-TPT_bias",
+      "T-TPT_sd",
+      "T-TPT_positive",
+      "T-TPT_negative",
+      "P-ANULAR_bias",
+      "P-ANULAR_sd",
+      "P-ANULAR_positive",
+      "P-ANULAR_negative",
+      "P-MON-CKP_bias",
+      "P-MON-CKP_sd",
+      "P-MON-CKP_positive",
+      "P-MON-CKP_negative",
+      "P-JUS-CKGL_bias",
+      "P-JUS-CKGL_sd",
+      "P-JUS-CKGL_positive",
+      "P-JUS-CKGL_negative"
+    ],
+    "missingness": [
+      "P-TPT_missing_fraction",
+      "P-TPT_incomplete",
+      "T-TPT_missing_fraction",
+      "T-TPT_incomplete",
+      "P-ANULAR_missing_fraction",
+      "P-ANULAR_incomplete",
+      "P-MON-CKP_missing_fraction",
+      "P-MON-CKP_incomplete",
+      "P-JUS-CKGL_missing_fraction",
+      "P-JUS-CKGL_incomplete",
+      "available_temporal",
+      "available_residual"
+    ]
+  },
+  "preprocessing": "native NaNs; no learned imputation, scaling or feature selection",
+  "outer_manifest": "outputs/tables/stage_8f/stage8f_outer_folds.csv",
+  "training_population": "common RF-B-eligible origins across all variants; identical draws and weights"
+}
