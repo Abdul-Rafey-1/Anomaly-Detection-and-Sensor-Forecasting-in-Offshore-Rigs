@@ -1,5 +1,7 @@
 # Project status
 
+**Stage 9B complete.** The [preprocessing report](PHASE_09B_REPORT.md) and [executed notebook](../notebooks/09B_anomaly_preprocessing.ipynb) prepare 28 core features at one-second resolution. The primary 60-second S5 any-two rule retains 319 training and 95 validation event recordings. Fixed local commissioning reduces these to 75 and 12. The primary training-normal S5 sample contains 41,291 windows on 29 wells. All six reserved wells remain sealed. Await approval before fitting any anomaly detector or selecting thresholds.
+
 **Module B concluded.** Repeated development and supplementary comparisons demonstrated limited advance-warning performance. Pending Stage 8E and independent Module B test evaluations remain unperformed. Existing code, models and results are retained.
 
 **Stage 9A complete.** The [anomaly eligibility report](PHASE_09A_REPORT.md) and [executed notebook](../notebooks/09A_anomaly_eda.ipynb) cover 1,119 real recordings on 40 wells using native development labels and sealed inventory metadata. Development has 414 owned event recordings, including 91 observable and 323 left-censored onsets. The training S5 any-two rule supports 319 pointwise events across all nine classes. Recommend native one-second sampling, a 60-second primary context and separate pointwise and delay populations. Six unassigned wells are proposed for training-side normal-reference audit. All six reserved wells remain sealed. No detector, threshold or new forecast model was fitted. Await approval after Stage 9A.

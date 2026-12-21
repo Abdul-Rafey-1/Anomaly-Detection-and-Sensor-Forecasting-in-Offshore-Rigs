@@ -16,3 +16,18 @@ configs:
   S5: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL]
   S6: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL, QGL]
 
+stage_09b:
+  data: data/interim/phase_09/9b
+  primary_context_seconds: 60
+  endpoint: inclusive
+  fit_sample_stride_seconds: 15
+  fit_sample_cap_per_recording: 256
+  fit_sample_cap_per_well: 4096
+  local_reference_seconds: 300
+  local_reference_policy: first contiguous 300 owned seconds certified normal within the first clock run
+  strict_reference_control: first 300 owned seconds only
+  robust_scale: IQR divided by 1.349
+  relative_scale_floor: 1.0e-8
+  imputation: none
+  forecaster_fits: none
+
