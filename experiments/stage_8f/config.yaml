@@ -22,3 +22,19 @@ data: data/interim/stage_8f
 tables: outputs/tables/stage_8f
 figures: outputs/figures/stage_8f
 
+stage_8fb:
+  preferred_reference: trailing
+  sensitivity_reference: fixed
+  configuration: main
+  stride_min: 1
+  reference_minutes: 30
+  reference_min_complete: 30
+  fixed: first consecutive complete block per well and channel in a single verified recording
+  trailing: consecutive local block immediately before the input, reset on gaps
+  ddof: 1
+  relative_floor: 1.0e-8
+  recent_min: 5
+  diagnostics: {alternative_recent_min: 10, ewma_half_life_min: 5, abs_spearman: 0.95, min_rows: 100, min_wells: 3}
+  calibration: none
+  seed: 42
+
