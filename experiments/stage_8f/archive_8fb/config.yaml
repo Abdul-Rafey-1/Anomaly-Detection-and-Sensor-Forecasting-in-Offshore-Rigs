@@ -1,0 +1,40 @@
+stage: 8F-A
+seed: 42
+manifest: outputs/tables/stage8d_split_manifest.csv
+development: [train, validation]
+classes: [0, 6, 7, 8, 9]
+sensors: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL]
+sample_seconds: 1
+bin_seconds: 60
+bin: "(t - 60 seconds, t] with all 60 finite readings required"
+clock: "native file clock, stride aligned to multiples of 60 or 300 epoch seconds"
+min_complete: 2
+configurations:
+  main: {history_min: 30, horizon_min: 15}
+  secondary: {history_min: 60, horizon_min: 30}
+strides_min: [1, 5]
+loss_trigger: 0.3333333333333333
+shorter_screen_min: [10, 15, 20]
+baseline_minutes: [15, 30, 60, 120, 240]
+calibration_hours: [1, 4, 8, 24, 48, 100]
+budget: {false_episodes_per_hour: 0.25, normal_flag_fraction: 0.01}
+data: data/interim/stage_8f
+tables: outputs/tables/stage_8f
+figures: outputs/figures/stage_8f
+
+stage_8fb:
+  preferred_reference: trailing
+  sensitivity_reference: fixed
+  configuration: main
+  stride_min: 1
+  reference_minutes: 30
+  reference_min_complete: 30
+  fixed: first consecutive complete block per well and channel in a single verified recording
+  trailing: consecutive local block immediately before the input, reset on gaps
+  ddof: 1
+  relative_floor: 1.0e-8
+  recent_min: 5
+  diagnostics: {alternative_recent_min: 10, ewma_half_life_min: 5, abs_spearman: 0.95, min_rows: 100, min_wells: 3}
+  calibration: none
+  seed: 42
+

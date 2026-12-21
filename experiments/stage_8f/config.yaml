@@ -38,3 +38,18 @@ stage_8fb:
   calibration: none
   seed: 42
 
+stage_8fc:
+  seed: 42
+  configuration: main
+  stride_min: 1
+  local_fit_minutes: 30
+  residual_reference_minutes: 30
+  methods: [Naive, SES, Holt, AR100, AR110]
+  orders: {AR100: [1, 0, 0], AR110: [1, 1, 0]}
+  selection: leave-one-development-well-out, class 0 only, equal wells
+  near_tie_fraction: 0.01
+  diagnostic_lag: 10
+  cusum_allowance_sd: 0.5
+  pairing_offset_minutes: 60
+  calibration: none
+
