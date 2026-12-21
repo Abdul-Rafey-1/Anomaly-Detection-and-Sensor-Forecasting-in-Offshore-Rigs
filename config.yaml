@@ -47,4 +47,12 @@ stage_7b:
   lag_seconds: [15, 30]
   autocorrelation_seconds: [1, 15]
   cross_lag_seconds: 5
-
+stage_8a:
+  directory: data/interim/stage_8a
+  folds:
+    - [24, 9, 25, 5, 4, 7]
+    - [11, 1, 26, 27, 31, 13]
+    - [2, 12, 21, 19, 29, 23]
+  false_episodes_per_hour: 0.25
+  max_negative_flag_fraction: 0.01
+  negative_fraction: 0.05
