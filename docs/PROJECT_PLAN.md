@@ -13,5 +13,9 @@ The two-sensor Random Forest in [Phases 7–8](PHASE_07_08_REPORT.md) remains th
 
 **Stage 7A** screens all 27 raw channels on training wells, compares exact pre-onset windows with earlier normal controls, and measures coverage of four-, five- and six-channel configurations under different completeness rules. [Results and limitations](PHASE_07A_REPORT.md)
 
-The next approval decision concerns the candidate channels and missing-data policy. A later comparison should report results on common eligible origins as well as on the additional coverage each policy provides. Preserve well separation and freeze choices before any further held-out scoring.
+**Stages 7B through 8C** established the [temporal features](PHASE_07B_REPORT.md), [grouped model comparison](PHASE_08A_REPORT.md), [supplementary evaluation](PHASE_08B_REPORT.md) and [all-class eligibility assessment](PHASE_08C_REPORT.md). These experiments remain separate from the expansion.
+
+**Stage 8D** adds eligible real recordings in classes 1, 5, 6 and 9 in a separate experiment. Preserve the original well assignments, allocate new wells as groups, compare original versus expanded training on shared development opportunities and evaluate Random Forest, XGBoost and LightGBM. The [development report](PHASE_08D_REPORT.md) documents two frozen research forests and the comparison controls.
+
+**Approval boundary.** Neither test population has been scored in Stage 8D. A separately approved Stage 8E would need to preserve the exact manifests and cutoffs and distinguish previously examined test wells from new wells. Phase 9 remains pending.
 
