@@ -1,0 +1,13 @@
+{
+  "stage": "8F-F",
+  "seed": 42,
+  "bootstrap_replicates": 2000,
+  "cluster_unit": "whole real well",
+  "cluster_population": "all 28 development wells, including wells without monitored predictions",
+  "interval": "percentile 2.5% to 97.5%; undefined replicates counted and excluded from quantiles",
+  "paired_draws": "identical multinomial well multiplicities across all methods and scopes",
+  "shared_state": "preserve saved flags and episode starts, never regenerate after filtering",
+  "thresholds": "frozen; primary budget 0.25 episodes/hour and 1% flags",
+  "statistical_reference": "Zup by largest published Stage 8F-D event-warning count, without asserting budget compliance",
+  "secondary_recommendation": "Proceed only for explicitly identified research reasons; assess eligibility and calibration jointly before implementation"
+}
