@@ -1,0 +1,18 @@
+stage: 9A
+seed: 42
+source: real
+inventory: outputs/tables/all_class_inventory.csv
+split_manifest: outputs/tables/stage8d_split_manifest.csv
+tables: outputs/tables/phase_09
+figures: outputs/figures/phase_09
+unassigned_well_proposal: train_audit_only_until_label_eligibility
+native_seconds: 1
+resolutions_seconds: [1, 5, 15, 60]
+contexts_seconds: [60, 120, 300]
+reference_seconds: [60, 120, 300, 600, 3600]
+frozen_seconds: 300
+configs:
+  S2: [P-TPT, T-TPT]
+  S5: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL]
+  S6: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL, QGL]
+

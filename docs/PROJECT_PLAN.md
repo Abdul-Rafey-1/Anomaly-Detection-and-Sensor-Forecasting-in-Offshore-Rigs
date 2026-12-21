@@ -19,3 +19,9 @@ The two-sensor Random Forest in [Phases 7–8](PHASE_07_08_REPORT.md) remains th
 
 **Approval boundary.** Neither test population has been scored in Stage 8D. A separately approved Stage 8E would need to preserve the exact manifests and cutoffs and distinguish previously examined test wells from new wells. Phase 9 remains pending.
 
+## Module B conclusion and Module C
+
+Module B is concluded with limited demonstrated advance-warning performance. Stage 8A/8B supplementary results and the Stage 8D and 8F research experiments remain archived. Pending Stage 8E and independent Module B test work remain unperformed.
+
+Phase 9 begins with the Stage 9A eligibility and exploratory audit across all ten real recording folders. Separate pointwise evaluation from detection delay. Compare native and causal aggregated inputs using training wells, preserve the Stage 8D assignments and keep the six reserved wells sealed. Approve the evaluation population and initialization design before implementing statistical detectors, forecast-residual methods or Isolation Forest.
+
