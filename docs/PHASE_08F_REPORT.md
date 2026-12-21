@@ -1,5 +1,7 @@
 # Consolidated Stage 8F academic report
 
+**Secondary experiment update.** [Stage 8F-G](PHASE_08FG_REPORT.md) is complete in separate directories. The 60-minute/30-minute design retained 53 native-eligible events on 19 wells, with residual-forest evaluation on 23 events and 761.70 normal hours. RF-B warned on five events at .368 false episodes/hour and 7.39% normal flags; every RF-B warning remained within 15 minutes. The matched class-8 temperature-variability analysis did not strengthen at a 30-minute lead. Wide well-cluster intervals and concentrated successes do not establish a reliable improvement. Prefer the main configuration for any later frozen independent research comparison, while retaining the conclusion that neither design is operationally validated. The sections below preserve the main-design synthesis and original secondary recommendation as historical context. All six reserved wells remain sealed.
+
 The long-context experiment reduced operating-level differences between wells and identified a few reproducible measurement changes. It did not establish reliable advance fault forecasting. Statistical drift alarms remained competitive with Random Forest. Forecast-residual integration did not demonstrate useful warning improvement, and local calibration limits did not transfer to later operation.
 
 These are development findings from pooled earlier training and validation wells. All six reserved wells stayed sealed. Original test wells had been examined in prior project stages, and Stage 8F provides no new independent test confirmation.

@@ -1,0 +1,41 @@
+stage: 8F-G
+seed: 42
+population: pooled Stage 8D development wells
+outer_manifest: outputs/tables/stage_8f/stage8f_outer_folds.csv
+classes: [0, 6, 7, 8, 9]
+sensors: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL]
+sampling_seconds: 60
+history_minutes: 60
+horizon_minutes: 30
+stride_minutes: 1
+min_complete_sensors: 2
+require_every_native_second: true
+normalization_reference_minutes: 30
+local_fit_minutes: 30
+residual_reference_minutes: 30
+residual_initialization_minutes: 120
+recent_contrast_minutes: 5
+ewma_alpha: 0.2
+cusum_allowance: 0.5
+residual_features: [bias, sd, positive_peak, negative_peak]
+diagnostic_residual_features: [mean_absolute, slope, sum]
+calibration_monitoring_hours: 4
+maturity_gap_minutes: 31
+fresh_initialization_minutes: 120
+statistical_persistence: reuse frozen main per-well settings; predefined 1/1 if absent
+rf_persistence: [1, 1]
+refractory_minutes: 0
+budgets: [0.05, 0.10, 0.25, 0.50, 1.00]
+normal_flag_limit: 0.01
+rf: {n_estimators: 64, max_depth: 6, min_samples_leaf: 5, max_features: 0.5, random_state: 42}
+negative_fraction: 0.05
+weighting: equal classes and wells, equal events within positive wells
+feature_counts: {RF-A: 23, RF-B: 43, RF-C: 55}
+bootstrap: {replicates: 2000, seed: 42, cluster: entire well, population: all 28 development wells}
+data: data/interim/stage_8f/8fg
+models: models/stage_8f/8fg
+tables: outputs/tables/stage_8f/secondary
+figures: outputs/figures/stage_8f/secondary
+matched_controls_minutes: 120
+research_question: whether class-8 temperature variability persists at a 30-minute lead
+
