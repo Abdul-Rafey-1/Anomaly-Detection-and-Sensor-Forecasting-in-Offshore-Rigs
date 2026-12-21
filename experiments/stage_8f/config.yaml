@@ -53,3 +53,35 @@ stage_8fc:
   pairing_offset_minutes: 60
   calibration: none
 
+
+stage_8fd:
+  seed: 42
+  history_min: 30
+  horizon_min: 15
+  stride_min: 1
+  calibration_monitoring_hours: 4
+  calibration_rule: first available origins with jointly complete detector scores, stop
+    at first uncertified block
+  restart_after_last_calibration_origin_min: 16
+  fresh_initialization_min: 90
+  ewma_alpha: 0.2
+  cusum_allowance: 0.5
+  persistence:
+  - - 1
+    - 1
+  - - 2
+    - 3
+  - - 3
+    - 5
+  refractory_min: 0
+  budgets:
+  - 0.05
+  - 0.1
+  - 0.25
+  - 0.5
+  - 1.0
+  normal_flag_limit: 0.01
+  outer_folds: leave one development well out
+  fixed_persistence_methods:
+  - Missingness
+  - ResidualSelected
