@@ -1,5 +1,9 @@
 # Project status
 
+**Stage 9D complete.** The [report](PHASE_09D_REPORT.md) and [executed notebook](../notebooks/09D_forecast_residual_anomaly_detection.ipynb) compare four classical forecast families with frozen training thresholds. The primary instantaneous Naive residual detector found 28/319 grouped training events and 1/95 validation events. Validation AP was .379 against .310 prevalence, with .00145 false episodes per normal hour and one physical delay of 22,249 seconds. A single-channel P-JUS-CKGL control detected 13/95, but only flagged 1.42% of abnormal seconds. Evidence for reliable detection remains limited. All six reserved wells stayed sealed. Stop here pending approval.
+
+**Stages 9C and 9E skipped by the project owner.** Standalone Z-score, EWMA, CUSUM and Isolation Forest are outside the remaining deliverables.
+
 **Stage 9B complete.** The [preprocessing report](PHASE_09B_REPORT.md) and [executed notebook](../notebooks/09B_anomaly_preprocessing.ipynb) prepare 28 core features at one-second resolution. The primary 60-second S5 any-two rule retains 319 training and 95 validation event recordings. Fixed local commissioning reduces these to 75 and 12. The primary training-normal S5 sample contains 41,291 windows on 29 wells. All six reserved wells remain sealed. Await approval before fitting any anomaly detector or selecting thresholds.
 
 **Module B concluded.** Repeated development and supplementary comparisons demonstrated limited advance-warning performance. Pending Stage 8E and independent Module B test evaluations remain unperformed. Existing code, models and results are retained.

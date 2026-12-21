@@ -1,0 +1,33 @@
+stage: 9A
+seed: 42
+source: real
+inventory: outputs/tables/all_class_inventory.csv
+split_manifest: outputs/tables/stage8d_split_manifest.csv
+tables: outputs/tables/phase_09
+figures: outputs/figures/phase_09
+unassigned_well_proposal: train_audit_only_until_label_eligibility
+native_seconds: 1
+resolutions_seconds: [1, 5, 15, 60]
+contexts_seconds: [60, 120, 300]
+reference_seconds: [60, 120, 300, 600, 3600]
+frozen_seconds: 300
+configs:
+  S2: [P-TPT, T-TPT]
+  S5: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL]
+  S6: [P-TPT, T-TPT, P-ANULAR, P-MON-CKP, P-JUS-CKGL, QGL]
+
+stage_09b:
+  data: data/interim/phase_09/9b
+  primary_context_seconds: 60
+  endpoint: inclusive
+  fit_sample_stride_seconds: 15
+  fit_sample_cap_per_recording: 256
+  fit_sample_cap_per_well: 4096
+  local_reference_seconds: 300
+  local_reference_policy: first contiguous 300 owned seconds certified normal within the first clock run
+  strict_reference_control: first 300 owned seconds only
+  robust_scale: IQR divided by 1.349
+  relative_scale_floor: 1.0e-8
+  imputation: none
+  forecaster_fits: none
+

@@ -4,7 +4,7 @@
 2. **Preprocessing and time-series analysis, after approval.** Agree on real-well splits, exclusions, causal missing-data handling and a sampling grid. Examine trend, seasonality, periodogram, ADF, KPSS, ACF/PACF and cross-correlation on individual training series. Apply STL or MSTL only when supported by recurring cycles.
 3. **Module A — sensor forecasting.** Compare naive forecasting, simple exponential smoothing and ARIMA. Add SARIMA only with evidence of seasonality. Examine residuals.
 4. **Module B — fault forecasting.** Train a Random Forest classifier from historical sensor features and future first-abnormal-onset targets. Evaluate real held-out wells, lead time, event recall and false alerts per monitored hour.
-5. **Module C — anomaly detection.** Compare rolling Z-score, ARIMA residuals and Isolation Forest. Calibrate thresholds on training/validation data and evaluate real events and false alerts.
+5. **Module C — forecast-residual anomaly detection.** Compare Naive, SES, Holt and low-order ARIMA residuals. Calibrate thresholds on grouped training wells and evaluate frozen configurations on validation wells.
 6. **Dashboard.** Use Streamlit to replay one recording with forecasts, anomaly scores and alert times.
 
 ## Module B supplementary work
@@ -23,5 +23,5 @@ The two-sensor Random Forest in [Phases 7–8](PHASE_07_08_REPORT.md) remains th
 
 Module B is concluded with limited demonstrated advance-warning performance. Stage 8A/8B supplementary results and the Stage 8D and 8F research experiments remain archived. Pending Stage 8E and independent Module B test work remain unperformed.
 
-Phase 9 begins with the Stage 9A eligibility and exploratory audit across all ten real recording folders. Separate pointwise evaluation from detection delay. Compare native and causal aggregated inputs using training wells, preserve the Stage 8D assignments and keep the six reserved wells sealed. Approve the evaluation population and initialization design before implementing statistical detectors, forecast-residual methods or Isolation Forest.
+Stages 9A and 9B established native-resolution eligibility, causal preprocessing and normal references. Stage 9D compares forecast-residual detectors, with separate pointwise and detection-delay populations. The six reserved wells stay sealed. Stage 9C (standalone statistical detectors) and Stage 9E (Isolation Forest) were skipped by the project owner.
 

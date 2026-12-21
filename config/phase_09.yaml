@@ -31,3 +31,22 @@ stage_09b:
   imputation: none
   forecaster_fits: none
 
+stage_09d:
+  data: data/interim/phase_09/9d
+  folds: 3
+  warmup_seconds: 60
+  fit_block_seconds: 600
+  error_block_seconds: 600
+  normal_blocks_per_sensor_well: 2
+  horizons_seconds: [1, 5, 30]
+  primary_context_seconds: 60
+  local_state_seconds: 150
+  local_scale_seconds: 150
+  quantiles: [0.95, 0.99, 0.995, 0.999]
+  budget_tail_quantiles: [0.9999, 0.99999]
+  persistence: [[1, 1], [3, 5], [5, 10]]
+  max_false_episodes_per_hour: 0.25
+  max_normal_flag_fraction: 0.01
+  bootstrap_replicates: 2000
+  skipped_stages: [9C, 9E]
+
