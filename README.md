@@ -1,5 +1,13 @@
 # Fault Forecasting and Anomaly Detection in Offshore Oil Wells
 
+## Final project documents
+
+- [Detailed final project report](docs/FINAL_PROJECT_REPORT.pdf) ([Word](docs/FINAL_PROJECT_REPORT.docx), [Markdown source](docs/FINAL_PROJECT_REPORT.md)). The report includes the Air University title page, separate relevant plots, methods, results and limitations.
+- [Time series concepts explained](docs/TIME_SERIES_CONCEPTS.docx).
+- Module A: [sensor forecasting](docs/MODULE_A_SUMMARY.md). Module B: [fault forecasting conclusion](docs/PHASE_08F_REPORT.md). Module C: [final anomaly detector comparison](docs/FINAL_MODULE_C_COMPARISON.md).
+
+The report distinguishes the earlier supplementary test results from repeatedly examined validation results. Module C's six reserved test wells were not evaluated.
+
 A university time-series project using Petrobras 3W. Phase 1 inventories the local recordings, examines signal quality and measures how much labelled normal history precedes each fault. See [the Phase 1 report](docs/PHASE_01_REPORT.md), [status](docs/PROJECT_STATUS.md) and [project plan](docs/PROJECT_PLAN.md).
 
 ## Run Phase 1
