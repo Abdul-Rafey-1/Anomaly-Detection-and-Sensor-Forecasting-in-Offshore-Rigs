@@ -1,0 +1,46 @@
+window,candidate,retained,rho,n,wells,near_duplicate,reason
+60,P-TPT_mean,P-TPT_latest,0.999840126742,37963,26,True,avoid duplicated level family
+60,P-TPT_net,P-TPT_slope,0.814713612815,37963,26,False,retain whole-window direction rather than two endpoints
+60,P-TPT_diff_sd,P-TPT_max_rate,0.957325121552,37963,26,True,retain single-step extremes; keep rolling SD as spread control
+60,T-TPT_mean,T-TPT_latest,0.999971577813,34658,23,True,avoid duplicated level family
+60,T-TPT_net,T-TPT_slope,0.871043353512,34658,23,False,retain whole-window direction rather than two endpoints
+60,T-TPT_diff_sd,T-TPT_max_rate,0.9421854232,34658,23,False,retain single-step extremes; keep rolling SD as spread control
+60,P-ANULAR_mean,P-ANULAR_latest,0.999786083391,30863,18,True,avoid duplicated level family
+60,P-ANULAR_net,P-ANULAR_slope,0.824027102821,30863,18,False,retain whole-window direction rather than two endpoints
+60,P-ANULAR_diff_sd,P-ANULAR_max_rate,0.958288010362,30863,18,True,retain single-step extremes; keep rolling SD as spread control
+60,P-MON-CKP_mean,P-MON-CKP_latest,0.991946356707,34576,26,True,avoid duplicated level family
+60,P-MON-CKP_net,P-MON-CKP_slope,0.757983717846,34576,26,False,retain whole-window direction rather than two endpoints
+60,P-MON-CKP_diff_sd,P-MON-CKP_max_rate,0.949378946586,34576,26,False,retain single-step extremes; keep rolling SD as spread control
+60,P-JUS-CKGL_mean,P-JUS-CKGL_latest,0.999937358733,30379,23,True,avoid duplicated level family
+60,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.925728664061,30379,23,False,retain whole-window direction rather than two endpoints
+60,P-JUS-CKGL_diff_sd,P-JUS-CKGL_max_rate,0.925995552415,30379,23,False,retain single-step extremes; keep rolling SD as spread control
+120,P-TPT_mean,P-TPT_latest,0.999752750793,37880,26,True,avoid duplicated level family
+120,P-TPT_net,P-TPT_slope,0.801898451547,37880,26,False,retain whole-window direction rather than two endpoints
+120,P-TPT_diff_sd,P-TPT_max_rate,0.971670347268,37880,26,True,retain single-step extremes; keep rolling SD as spread control
+120,T-TPT_mean,T-TPT_latest,0.99996110857,34579,23,True,avoid duplicated level family
+120,T-TPT_net,T-TPT_slope,0.830189537043,34579,23,False,retain whole-window direction rather than two endpoints
+120,T-TPT_diff_sd,T-TPT_max_rate,0.97109172435,34579,23,True,retain single-step extremes; keep rolling SD as spread control
+120,P-ANULAR_mean,P-ANULAR_latest,0.999737924468,30786,18,True,avoid duplicated level family
+120,P-ANULAR_net,P-ANULAR_slope,0.751770961992,30786,18,False,retain whole-window direction rather than two endpoints
+120,P-ANULAR_diff_sd,P-ANULAR_max_rate,0.973218404891,30786,18,True,retain single-step extremes; keep rolling SD as spread control
+120,P-MON-CKP_mean,P-MON-CKP_latest,0.990115147744,34545,26,True,avoid duplicated level family
+120,P-MON-CKP_net,P-MON-CKP_slope,0.66234866885,34545,26,False,retain whole-window direction rather than two endpoints
+120,P-MON-CKP_diff_sd,P-MON-CKP_max_rate,0.980575043494,34545,26,True,retain single-step extremes; keep rolling SD as spread control
+120,P-JUS-CKGL_mean,P-JUS-CKGL_latest,0.999884313309,30361,23,True,avoid duplicated level family
+120,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.851365649021,30361,23,False,retain whole-window direction rather than two endpoints
+120,P-JUS-CKGL_diff_sd,P-JUS-CKGL_max_rate,0.956892279194,30361,23,True,retain single-step extremes; keep rolling SD as spread control
+300,P-TPT_mean,P-TPT_latest,0.999511903808,37633,26,True,avoid duplicated level family
+300,P-TPT_net,P-TPT_slope,0.750329711742,37633,26,False,retain whole-window direction rather than two endpoints
+300,P-TPT_diff_sd,P-TPT_max_rate,0.97964986111,37633,26,True,retain single-step extremes; keep rolling SD as spread control
+300,T-TPT_mean,T-TPT_latest,0.999919324683,34344,23,True,avoid duplicated level family
+300,T-TPT_net,T-TPT_slope,0.758785469877,34344,23,False,retain whole-window direction rather than two endpoints
+300,T-TPT_diff_sd,T-TPT_max_rate,0.984416897242,34344,23,True,retain single-step extremes; keep rolling SD as spread control
+300,P-ANULAR_mean,P-ANULAR_latest,0.999688587997,30560,18,True,avoid duplicated level family
+300,P-ANULAR_net,P-ANULAR_slope,0.681702931944,30560,18,False,retain whole-window direction rather than two endpoints
+300,P-ANULAR_diff_sd,P-ANULAR_max_rate,0.981296412367,30560,18,True,retain single-step extremes; keep rolling SD as spread control
+300,P-MON-CKP_mean,P-MON-CKP_latest,0.988556714266,34455,26,True,avoid duplicated level family
+300,P-MON-CKP_net,P-MON-CKP_slope,0.494448410041,34455,26,False,retain whole-window direction rather than two endpoints
+300,P-MON-CKP_diff_sd,P-MON-CKP_max_rate,0.985579112917,34455,26,True,retain single-step extremes; keep rolling SD as spread control
+300,P-JUS-CKGL_mean,P-JUS-CKGL_latest,0.999703450268,30308,23,True,avoid duplicated level family
+300,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.761865549022,30308,23,False,retain whole-window direction rather than two endpoints
+300,P-JUS-CKGL_diff_sd,P-JUS-CKGL_max_rate,0.973898668833,30308,23,True,retain single-step extremes; keep rolling SD as spread control

@@ -1,0 +1,2 @@
+version,allow_nan,score_input_finite_check,model_fitted,policy
+1.10.0,True,False,False,leave native NaN; no imputation

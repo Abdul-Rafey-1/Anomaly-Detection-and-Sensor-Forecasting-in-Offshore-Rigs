@@ -1,0 +1,39 @@
+feature,group,definition
+P-TPT_latest,core,current native level
+P-TPT_sd,core,sample SD across complete history
+P-TPT_slope,core,OLS slope per second
+P-TPT_recent,core,last 11 readings mean minus full history mean
+P-TPT_max_rate,core,largest absolute one-second difference
+P-TPT_missing_fraction,diagnostic,unavailable fraction over existing native input
+P-TPT_complete,diagnostic,all required readings finite
+T-TPT_latest,core,current native level
+T-TPT_sd,core,sample SD across complete history
+T-TPT_slope,core,OLS slope per second
+T-TPT_recent,core,last 11 readings mean minus full history mean
+T-TPT_max_rate,core,largest absolute one-second difference
+T-TPT_missing_fraction,diagnostic,unavailable fraction over existing native input
+T-TPT_complete,diagnostic,all required readings finite
+P-ANULAR_latest,core,current native level
+P-ANULAR_sd,core,sample SD across complete history
+P-ANULAR_slope,core,OLS slope per second
+P-ANULAR_recent,core,last 11 readings mean minus full history mean
+P-ANULAR_max_rate,core,largest absolute one-second difference
+P-ANULAR_missing_fraction,diagnostic,unavailable fraction over existing native input
+P-ANULAR_complete,diagnostic,all required readings finite
+P-MON-CKP_latest,core,current native level
+P-MON-CKP_sd,core,sample SD across complete history
+P-MON-CKP_slope,core,OLS slope per second
+P-MON-CKP_recent,core,last 11 readings mean minus full history mean
+P-MON-CKP_max_rate,core,largest absolute one-second difference
+P-MON-CKP_missing_fraction,diagnostic,unavailable fraction over existing native input
+P-MON-CKP_complete,diagnostic,all required readings finite
+P-JUS-CKGL_latest,core,current native level
+P-JUS-CKGL_sd,core,sample SD across complete history
+P-JUS-CKGL_slope,core,OLS slope per second
+P-JUS-CKGL_recent,core,last 11 readings mean minus full history mean
+P-JUS-CKGL_max_rate,core,largest absolute one-second difference
+P-JUS-CKGL_missing_fraction,diagnostic,unavailable fraction over existing native input
+P-JUS-CKGL_complete,diagnostic,all required readings finite
+pressure_difference,core,"current P-TPT minus P-MON-CKP, Pa"
+pressure_corr,core,P-TPT and P-MON-CKP Pearson correlation
+temperature_pressure_corr,core,P-TPT and T-TPT Pearson correlation
