@@ -1,0 +1,72 @@
+{
+  "settings": {
+    "stage": "9C",
+    "seed": 42,
+    "sample_seconds": 1,
+    "history_seconds": 60,
+    "sensitivity_seconds": [
+      120,
+      300
+    ],
+    "commissioning_seconds": 300,
+    "ewma_alpha": 0.05,
+    "cusum_allowance": 0.5,
+    "max_false_episodes_per_hour": 0.25,
+    "max_normal_flag_fraction": 0.01,
+    "quantiles": [
+      0.99,
+      0.999,
+      0.9999,
+      0.99999,
+      1.0
+    ],
+    "persistence": [
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "bootstrap_replicates": 2000
+  },
+  "seed": 42,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0"
+  },
+  "sha256": {
+    "docs/PROJECT_PLAN.md": "06263b605b7ea1edf6c67ca329b15014525ec6ab1f212d907cb7d9d09ebabe36",
+    "docs/PROJECT_STATUS.md": "411ed4941b330b3c2c35fa543c61274518091733ec608af227099ae897e37d0d",
+    "docs/PHASE_09C_REPORT.md": "f381bd5abd4c88af895e52f691df5136dd467f6e0dd535508a8138f1783a98ef",
+    "config/phase_09c.yaml": "cac7d56aed20e8d8666781f478615e7b0f6dd03cc17e827fdbbc1500980cf524",
+    "src/module_c/statistical_09c.py": "48191b7d584e32521870faba232c62512780d26698a1f687f14338c14f00b49e",
+    "src/module_c/statistical_evaluation_09c.py": "093fff058642bee156a4852641d1100c50683e3646866e7cac94fd73dfeb9696",
+    "src/module_c/statistical_artifacts_09c.py": "af4699e019fc33ba4987f1c749b94ad8cfca839ceacc11ed7e5f671da4dd61c9",
+    "notebooks/09C_statistical_anomaly_detection.ipynb": "87bff9a078794dbc290eefc0adaca5f73b6a369c81a14276b2b5541240429018",
+    "data/interim/phase_09/9b/normal_candidates_60s.parquet": "cd1a9b988ec306a9dbc3d87731e252f76243a79505087ed573de41a93b8aba27",
+    "outputs/tables/phase_09/9c/class_performance.csv": "fcc529923bfcafe2508641886d1493a613bfc7affd428322403b50cd9de9c213",
+    "outputs/tables/phase_09/9c/cluster_intervals.csv": "c4c335b326473100f3b28af6a617685fdf31f509a148f9e98ac846481fae36b3",
+    "outputs/tables/phase_09/9c/event_evaluation.csv": "819e684ce8794201661fdb2f89ded2695c6b160d8f424d7fb6998f72fe9a581d",
+    "outputs/tables/phase_09/9c/performance.csv": "a0fce2efc617ab09a8f770f74b54d826fcc3e398699ea8f969af308703ef6fd0",
+    "outputs/tables/phase_09/9c/reference_scales.csv": "d028aa2dbaa8ae64754ff5efeb25f2691cd0b1e173f0291c9cbad62ffc3be672",
+    "outputs/tables/phase_09/9c/shared_performance.csv": "c5781b344ad5499d850c4ece2b4b3d122cfbc8b647e01689c68e8396c5f27703",
+    "outputs/tables/phase_09/9c/training_threshold_grid.csv": "b19fbb3ca9d9c5dbda728475114f0d0ae52016b8b53c2afc07cf45abb8b2b758",
+    "outputs/tables/phase_09/9c/validation_tradeoffs.csv": "834c372c769f2c52bbe836aa4424d90bc30ad2daaa83dbb72f670e98135111ef",
+    "outputs/tables/phase_09/9c/verification.csv": "b16ab27068032c1c343bcb768f0d90f044d93c894114fe391a5892cc2485dd76",
+    "outputs/tables/phase_09/9c/well_performance.csv": "47dd0f891b76f51e2cf7cda0d828d5ea53750a8b83cc0b5e0f2f3b3a1fcc7f3c",
+    "outputs/tables/phase_09/9c/references.json": "83ea8ed05868f1d6a3dd4f0528f733e0e456ead98d737534101685520e475c18",
+    "outputs/tables/phase_09/9c/frozen_detector.json": "96243e350e9b1ec6df369307179d5a9c5bf4c3c3ca4ca8d52578d7121ab5ea34",
+    "outputs/tables/phase_09/9c/validation_receipt.json": "2b1b4b60ccdfee0db8d2ef3079915f58305f8aceb3c6146a87a47dbadc67d848",
+    "outputs/figures/phase_09/9c/class_detection.png": "1b128e8a85aba1acd5c934dcd675b9939327187d58213fb2cfccd87170f1621e",
+    "outputs/figures/phase_09/9c/detected_example.png": "f53209fd24db9eda226ad2d2e384e749259c457404ce625d5da756d6a12fb381",
+    "outputs/figures/phase_09/9c/missed_example.png": "830680d361ff700b5654ea874c5aef26f1ea5cb26c96e9ce093f31c1b5cf33cf",
+    "outputs/figures/phase_09/9c/ranking_and_tradeoffs.png": "d2b49c22787af014247560bbd8fc474596937283c62d07d4cd45923817e88da8",
+    "outputs/figures/phase_09/9c/validation_comparison.png": "5ce1f4309f715fc492d08eb58b9c3eb454153e632898d5fdca662b47956b6186"
+  }
+}

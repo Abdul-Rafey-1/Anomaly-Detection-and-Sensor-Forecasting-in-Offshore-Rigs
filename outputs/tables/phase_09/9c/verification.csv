@@ -1,0 +1,9 @@
+check,status,evidence
+"Causality, future perturbation, truncated replay",PASS,All statistical scores match on the unchanged prefix.
+"Clock reset, missing channels and persistence",PASS,Synthetic gaps and recording boundaries reset history and episodes.
+Label isolation,PASS,"The scoring API receives readings, training references and earlier commissioning offsets only."
+Threshold reconstruction,PASS,Exact higher quantile recovered from saved held-out training scores.
+Event counting and delays,PASS,95 unique validation events per method. Censored onsets carry no physical delay.
+Shared population,PASS,Identical normal and abnormal exposure and event counts within each comparison.
+Well separation and reserved wells,PASS,29 training and 5 validation partitions match archive metadata. Six held-out wells sealed.
+Preservation and legacy replay,PASS,Earlier fingerprints match. Frozen 9D and 9F validation metrics reproduce.

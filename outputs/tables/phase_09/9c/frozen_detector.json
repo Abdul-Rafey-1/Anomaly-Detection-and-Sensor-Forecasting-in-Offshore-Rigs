@@ -1,0 +1,147 @@
+{
+  "primary": "robust_z",
+  "settings": {
+    "robust_z": {
+      "threshold": 48.352970123291016,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "context_120": {
+      "threshold": 9.184194564819336,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "rolling_z": {
+      "threshold": 10.312629699707031,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99999
+    },
+    "rolling_sd": {
+      "threshold": 100.76495361328125,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.999
+    },
+    "rolling_variance": {
+      "threshold": 10153.576171875,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.999
+    },
+    "context_300": {
+      "threshold": 11.960597038269043,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "local_adaptive": {
+      "threshold": 35.313236236572266,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.999
+    },
+    "s5_mean": {
+      "threshold": 3.082320213317871,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "P-TPT": {
+      "threshold": 8.247003555297852,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "fixed_local": {
+      "threshold": 778.2454833984375,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99
+    },
+    "s5_agreement": {
+      "threshold": 3.8877298831939697,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "s2": {
+      "threshold": 10.087531089782715,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99999
+    },
+    "P-JUS-CKGL": {
+      "threshold": 4.956907272338867,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "P-MON-CKP": {
+      "threshold": 4.65074348449707,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999
+    },
+    "cusum": {
+      "threshold": 57912136.0,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99
+    },
+    "P-ANULAR": {
+      "threshold": 8.252543449401855,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99999
+    },
+    "T-TPT": {
+      "threshold": 8.890327453613281,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99999
+    },
+    "fixed_global": {
+      "threshold": 1060.1749267578125,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99
+    },
+    "ewma": {
+      "threshold": 1060.1749267578125,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99
+    },
+    "missingness": {
+      "threshold": 3.0,
+      "k": 1,
+      "n": 1,
+      "quantile": 0.99
+    },
+    "stage9d": {
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999,
+      "threshold": 168114.359375,
+      "training_budget_met": true
+    },
+    "stage9f": {
+      "k": 1,
+      "n": 1,
+      "quantile": 0.9999,
+      "threshold": 394.8714294433594
+    },
+    "constant": {
+      "threshold": null,
+      "k": 1,
+      "n": 1,
+      "quantile": null
+    }
+  },
+  "references_hash": "83ea8ed05868f1d6a3dd4f0528f733e0e456ead98d737534101685520e475c18",
+  "config_hash": "cac7d56aed20e8d8666781f478615e7b0f6dd03cc17e827fdbbc1500980cf524",
+  "selection": "Training budget first, then well-macro coverage-adjusted event recall, abnormal observation recall and lower alarm burden."
+}
