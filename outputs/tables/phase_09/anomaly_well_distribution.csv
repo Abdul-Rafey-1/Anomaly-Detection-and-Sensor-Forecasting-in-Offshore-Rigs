@@ -1,0 +1,64 @@
+well,existing_split,split,assignment,folder,recordings,events,owned_rows,normal_rows_lower,normal_rows_upper
+WELL-00001,train,train,Stage 8D retained,0,93,0,1704779,1665374,1665374
+WELL-00001,train,train,Stage 8D retained,1,1,1,62068,44016,44016
+WELL-00001,train,train,Stage 8D retained,3,1,1,21576,0,0
+WELL-00001,train,train,Stage 8D retained,4,36,36,276952,0,0
+WELL-00001,train,train,Stage 8D retained,7,1,1,76633,33750,33750
+WELL-00002,train,train,Stage 8D retained,0,209,0,3696728,3641154,3641154
+WELL-00002,train,train,Stage 8D retained,1,1,1,17971,4754,4754
+WELL-00002,train,train,Stage 8D retained,2,1,1,12721,3755,3755
+WELL-00002,train,train,Stage 8D retained,4,112,112,827848,0,0
+WELL-00002,train,train,Stage 8D retained,6,3,3,58669,30495,30495
+WELL-00003,test,test,Stage 8D retained,0,26,0,485345,391745,463543
+WELL-00003,test,test,Stage 8D retained,2,3,3,45899,16030,16030
+WELL-00004,train,train,Stage 8D retained,0,12,0,86400,85505,85505
+WELL-00004,train,train,Stage 8D retained,4,43,43,316769,0,0
+WELL-00004,train,train,Stage 8D retained,6,3,3,11628,5528,5528
+WELL-00005,train,train,Stage 8D retained,0,81,0,1010731,979609,979609
+WELL-00005,train,train,Stage 8D retained,4,38,38,291380,0,0
+WELL-00006,validation,validation,Stage 8D retained,0,113,0,2051836,2022466,2022466
+WELL-00006,validation,validation,Stage 8D retained,1,2,2,156755,98501,98501
+WELL-00006,validation,validation,Stage 8D retained,7,2,2,246816,17906,17906
+WELL-00007,train,train,Stage 8D retained,0,2,0,17985,14370,14370
+WELL-00007,train,train,Stage 8D retained,4,10,10,75589,0,0
+WELL-00008,test,test,Stage 8D retained,0,57,0,1042413,837213,1008122
+WELL-00009,train,train,Stage 8D retained,2,1,1,10338,3522,3522
+WELL-00010,validation,validation,Stage 8D retained,2,1,1,13409,5904,5904
+WELL-00010,validation,validation,Stage 8D retained,4,83,83,604680,0,0
+WELL-00010,validation,validation,Stage 8D retained,9,5,0,225134,207134,207134
+WELL-00011,train,train,Stage 8D retained,2,13,13,159724,43575,43575
+WELL-00012,train,train,Stage 8D retained,2,2,2,21092,11014,11014
+WELL-00013,train,train,Stage 8D retained,2,1,1,13818,3636,3636
+WELL-00014,test,test,Stage 8D retained,3,31,31,575641,0,0
+WELL-00014,test,test,Stage 8D retained,4,21,21,165462,0,0
+WELL-00014,test,test,Stage 8D retained,9,3,3,129914,49748,49748
+WELL-00015,test,test,Stage 8D retained,5,1,1,24868,11427,11427
+WELL-00015,test,test,Stage 8D retained,9,1,0,12542,8942,8942
+WELL-00016,validation,validation,Stage 8D retained,5,4,4,31942,3986,3986
+WELL-00016,validation,validation,Stage 8D retained,9,3,1,75037,55919,55919
+WELL-00019,train,train,Stage 8D retained,0,1,0,143231,139631,139631
+WELL-00019,train,train,Stage 8D retained,8,4,4,980144,247408,247408
+WELL-00020,train,train,Stage 8D retained,5,6,6,377118,50518,50518
+WELL-00020,train,train,Stage 8D retained,9,1,1,7424,3642,3642
+WELL-00021,train,train,Stage 8D retained,7,2,2,94988,44266,44266
+WELL-00022,test,test,Stage 8D retained,7,8,8,3103175,430158,430158
+WELL-00023,train,train,Stage 8D retained,7,4,4,1560830,183884,183884
+WELL-00024,train,train,Stage 8D retained,7,19,19,2779475,324460,324460
+WELL-00025,train,train,Stage 8D retained,8,1,1,722192,85756,85756
+WELL-00026,train,train,Stage 8D retained,8,3,3,1295403,385738,385738
+WELL-00027,train,train,Stage 8D retained,8,1,1,680420,49062,49062
+WELL-00028,test,test,Stage 8D retained,8,1,1,325379,43670,43670
+WELL-00029,train,train,Stage 8D retained,8,1,1,147226,57204,57204
+WELL-00030,validation,validation,Stage 8D retained,8,1,1,161538,31334,31334
+WELL-00031,train,train,Stage 8D retained,8,1,1,362531,25962,25962
+WELL-00032,validation,validation,Stage 8D retained,8,1,1,134202,36163,36163
+WELL-00033,unassigned,train,proposed,9,6,0,168881,147521,147521
+WELL-00034,unassigned,train,proposed,9,6,0,207938,186338,186338
+WELL-00035,unassigned,train,proposed,9,6,0,281781,260181,260181
+WELL-00036,unassigned,train,proposed,9,3,0,28547,17747,17747
+WELL-00037,train,train,Stage 8D retained,9,4,2,91214,65572,65572
+WELL-00038,unassigned,train,proposed,9,2,0,127711,120511,120511
+WELL-00039,unassigned,train,proposed,9,2,0,66210,59010,59010
+WELL-00040,train,train,Stage 8D retained,9,1,1,34417,17805,17805
+WELL-00041,train,train,Stage 8D retained,9,9,1,1009185,967375,967375
+WELL-00042,train,train,Stage 8D retained,9,5,5,159383,49531,49531

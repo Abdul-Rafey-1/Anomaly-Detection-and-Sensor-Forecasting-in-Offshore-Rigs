@@ -1,0 +1,18 @@
+folder,instance,criterion,onset_status
+1,1/WELL-00001_20140124083303.parquet,highest count of varying available channels,observable
+1,1/WELL-00002_20140126180030.parquet,smallest paired median shift / normal SD,observable
+2,2/WELL-00009_20170313150804.parquet,highest count of varying available channels,observable
+2,2/WELL-00002_20131104004101.parquet,smallest paired median shift / normal SD,observable
+3,3/WELL-00001_20170320120025.parquet,highest count of varying available channels,left censored
+4,4/WELL-00001_20170316110203.parquet,highest count of varying available channels,left censored
+4,4/WELL-00002_20140122170112.parquet,lowest available abnormal sensor coverage among alternative varying recordings,left censored
+5,5/WELL-00020_20140314144539.parquet,highest count of varying available channels,observable
+5,5/WELL-00020_20140317130658.parquet,smallest paired median shift / normal SD,observable
+6,6/WELL-00004_20171031171509.parquet,highest count of varying available channels,observable
+6,6/WELL-00002_20140212160333.parquet,smallest paired median shift / normal SD,observable
+7,7/WELL-00024_20160708024918.parquet,highest count of varying available channels,observable
+7,7/WELL-00024_20160923141645.parquet,smallest paired median shift / normal SD,observable
+8,8/WELL-00019_20120601165020.parquet,highest count of varying available channels,observable
+8,8/WELL-00019_20210617032654.parquet,smallest paired median shift / normal SD,observable
+9,9/WELL-00020_20131004225400.parquet,highest count of varying available channels,observable
+9,9/WELL-00042_20141218051903.parquet,smallest paired median shift / normal SD,observable
