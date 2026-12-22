@@ -1,0 +1,9 @@
+split,comparison,method,reference,metric,lower,upper,wells,undefined
+train,legacy_primary,floor_max,stage9d,event_recall,-0.0031748559296329998,0.11688657087593256,29,0
+train,legacy_primary,floor_max,stage9d,false_per_hour,-0.13099797117413262,0.031386171089530707,29,0
+train,local_fixed_vs_updated,fixed_normal,local_Naive,event_recall,-0.45207417937451533,-0.038443396226415197,29,0
+train,local_fixed_vs_updated,fixed_normal,local_Naive,false_per_hour,-0.89281302911479732,-0.00041914716806386266,29,0
+validation,legacy_primary,floor_max,stage9d,event_recall,0.095238095238095233,0.99415204678362568,5,0
+validation,legacy_primary,floor_max,stage9d,false_per_hour,0.0015836462134359186,313.99408581820558,5,0
+validation,local_fixed_vs_updated,fixed_normal,local_Naive,event_recall,-0.70588235294117652,0,5,0
+validation,local_fixed_vs_updated,fixed_normal,local_Naive,false_per_hour,-0.018125427961493537,0.16969747758317275,5,0
