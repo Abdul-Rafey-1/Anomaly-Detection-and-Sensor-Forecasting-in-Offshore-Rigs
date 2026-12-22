@@ -1,0 +1,118 @@
+{
+  "finalists": [
+    "base",
+    "local"
+  ],
+  "screen_stride": 61,
+  "designs": {
+    "base": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "trees200": [
+      60,
+      200,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "trees300": [
+      60,
+      300,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "samples512": [
+      60,
+      100,
+      512,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "samples1024": [
+      60,
+      100,
+      1024,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "context120": [
+      120,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "context300": [
+      300,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "s2": [
+      60,
+      100,
+      256,
+      "S2",
+      "all",
+      "global",
+      false
+    ],
+    "dynamics": [
+      60,
+      100,
+      256,
+      "S5",
+      "dynamics",
+      "global",
+      false
+    ],
+    "levels": [
+      60,
+      100,
+      256,
+      "S5",
+      "levels",
+      "global",
+      false
+    ],
+    "indicators": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      true
+    ],
+    "local": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "local",
+      false
+    ]
+  },
+  "seed": 42
+}

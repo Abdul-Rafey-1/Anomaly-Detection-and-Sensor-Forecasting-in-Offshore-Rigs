@@ -1,0 +1,9 @@
+status,check
+PASS,"Feature timing, future perturbation and truncated replay"
+PASS,Training-only preprocessing and held-out wells
+PASS,Frozen threshold reconstruction
+PASS,Native owned exposure and matched populations
+PASS,"Event counts, censored delay and metric calculations"
+PASS,Seeded model reproducibility
+PASS,Reproduced frozen 9D and 9F metrics
+PASS,Six reserved wells sealed

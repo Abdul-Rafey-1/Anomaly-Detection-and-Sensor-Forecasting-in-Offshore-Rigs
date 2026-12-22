@@ -1,0 +1,164 @@
+{
+  "seed": 42,
+  "designs": {
+    "base": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "trees200": [
+      60,
+      200,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "trees300": [
+      60,
+      300,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "samples512": [
+      60,
+      100,
+      512,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "samples1024": [
+      60,
+      100,
+      1024,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "context120": [
+      120,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "context300": [
+      300,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      false
+    ],
+    "s2": [
+      60,
+      100,
+      256,
+      "S2",
+      "all",
+      "global",
+      false
+    ],
+    "dynamics": [
+      60,
+      100,
+      256,
+      "S5",
+      "dynamics",
+      "global",
+      false
+    ],
+    "levels": [
+      60,
+      100,
+      256,
+      "S5",
+      "levels",
+      "global",
+      false
+    ],
+    "indicators": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "global",
+      true
+    ],
+    "local": [
+      60,
+      100,
+      256,
+      "S5",
+      "all",
+      "local",
+      false
+    ]
+  },
+  "models": {
+    "base": "7fe726003263fce57483a92d207d04268689c10ff38c658128b16671c2839a74",
+    "local": "b15dbac2a6ce9fe8f0b01515743fe0fdb7f6cf4164e20fb2080bedb7e2e36642"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.10.0"
+  },
+  "sha256": {
+    "outputs/tables/phase_09/9e/class_performance.csv": "ba6b97c0bad588e6aa7a1e6d01fd89793baa56307c16fabe2c667043faeaffc2",
+    "outputs/tables/phase_09/9e/cluster_intervals.csv": "e35e705d908dd6aa835bda95c1b2d84fd68222fc0e9eb685c871b6c15a632d9c",
+    "outputs/tables/phase_09/9e/event_evaluation.csv": "3261b8362e63c6cd05d2d6aa6c4a07262ee6db4847e9dd551cad75011bc30bec",
+    "outputs/tables/phase_09/9e/fit_cost.csv": "086a3a5c43a42030deb101372c37f416d7b8182e388f9d87762c6b45b6802ded",
+    "outputs/tables/phase_09/9e/performance.csv": "0a8b8d9b9ab4da4124c2d8efa57f9595b4a9474575fe5de9f490160a9650ae1a",
+    "outputs/tables/phase_09/9e/screen.csv": "eceb8f27663248a88e8978cd9594344501c6b84dfdb2ea0c8abb7cf6a1af47b1",
+    "outputs/tables/phase_09/9e/shared_performance.csv": "0d441d302e216e76f46b0920c783cdce5773b7029757e86715c9366e3633fcb1",
+    "outputs/tables/phase_09/9e/threshold_grid.csv": "71b12e2bff1ec8fe7b496072b6e1a0d8809024dff87742a4893d3317f2a29849",
+    "outputs/tables/phase_09/9e/training_class_coverage.csv": "953eac39822792d770524349eaab00bdbcf9be1cf8aec2583f7d5e9642f688ea",
+    "outputs/tables/phase_09/9e/train_inference_cost.csv": "4fc45bbef1d4b5d395e7e3b0b26e8e69c737706f3ae1ef7e142f0b64aaace32f",
+    "outputs/tables/phase_09/9e/validation_inference_cost.csv": "95b67423fa389b28512a06c684537e9c0c99d9e1cb9aa7c54244a6f56dc90ff6",
+    "outputs/tables/phase_09/9e/validation_tradeoff.csv": "66825dea425f716f912c62cf3de6671eb46897aca9d6b13067510f92d6edbcba",
+    "outputs/tables/phase_09/9e/verification.csv": "3802fc9d0b50730857b9832b5bb5eb81a189b50dd5bb230a63dc765469829616",
+    "outputs/tables/phase_09/9e/well_performance.csv": "0034fac69f0f3fd1038143884126b993a3040bb9a321f11fd4d4fc1a4836bb8f",
+    "outputs/figures/phase_09/9e/alarm_tradeoff.png": "f1f1b60796298086604191ab52d0892e7b78a73429635ef7708f74d60dfdf7f1",
+    "outputs/figures/phase_09/9e/class_performance.png": "3a2bd681281b7a05b4cadf568e01e576d99d5cda3d457e0fac4b04ee1a46e540",
+    "outputs/figures/phase_09/9e/confusion_matrix.png": "5bb131047c7dcdbc11f8e38b958e48cdc45fa8c3bae5d506d4c21a07f0742c35",
+    "outputs/figures/phase_09/9e/detected_example.png": "3691496deb2ac8106f1014d2353c42753cf0cd55161d419af072afae9b771581",
+    "outputs/figures/phase_09/9e/feature_configuration_screen.png": "a8dcdf9620d8d6875a1884ce133cace235fcb986382e08b61a4b455f183270b0",
+    "outputs/figures/phase_09/9e/frozen_comparison.png": "b14f7441a1b059434a9abf8578cfe641098b5ca21271c2d8aaed5f54452f8930",
+    "outputs/figures/phase_09/9e/missed_example.png": "c9a30961a553efd715ca5af6eb4cd50879a6319b5bfa7db8825303c93dc6434e",
+    "outputs/figures/phase_09/9e/precision_recall_roc.png": "7ee3226b523d56925ec31fee770704e6123189bda38fa3ff2c68a9926c311f3f",
+    "outputs/figures/phase_09/9e/well_performance.png": "9e86a701613df73c9c5416f38e4ce2fadc3b79d92f51e5a2a2ab1e4622dea049",
+    "src/module_c/isolation_artifacts_09e.py": "7cfc4e3d4a1eeaaa410d0afbae8d09f4c35a50de499d8b3c21785c6369310ff7",
+    "src/module_c/isolation_evaluation_09e.py": "5b3128495c9a817a5f522e245acb297e084b345c3ba78c6c56194a8e934fae5e",
+    "src/module_c/isolation_forest_09e.py": "c2e8789593157e0bff51d915af0416a63a06731e2f7874fbc9dcd739cc291176",
+    "outputs/tables/phase_09/9e/frozen.json": "4ab008590ef98bf3dadbb4a82ad5ade9c3b218aa58df31f829be8ae6ab4c050e",
+    "outputs/tables/phase_09/9e/screen_selection.json": "46949df6b9fb31beeca77b21e375ba116506c888c0768cca03e4892e5cfebe8d",
+    "outputs/tables/phase_09/9e/validation_receipt.json": "1c39b478fff8ba85089d7802103320ebd0d52f48f5daabe123714e59b9daf7ae",
+    "notebooks/09E_isolation_forest.ipynb": "ff148db6229aec4010212f0ccf0b007c4a675779ed6b95cb2af2b66296f043a6",
+    "docs/PHASE_09E_REPORT.md": "af78119c41725548b7b1058dbf14e3ffc8a0bd63ef2d470a2f0eeac848906f5b",
+    "data/interim/phase_09/9b/normal_candidates_60s.parquet": "cd1a9b988ec306a9dbc3d87731e252f76243a79505087ed573de41a93b8aba27",
+    "data/interim/phase_09/9b/normal_candidates_120s.parquet": "c1f3ca743c82bab4dbe357b188da198eed7ddf39a8f64670c73fc6abb8d12043",
+    "data/interim/phase_09/9b/normal_candidates_300s.parquet": "db04994394edd21d69cff28c95daf6b2cfb79a9b15c4286d9b8c97c2b828ddf8",
+    "data/interim/phase_09/9d/forecasters.json": "dc0ba32692d6464ab88687fb090db09a7efb8560e1db522c13fcebc7995658e7",
+    "data/interim/phase_09/9d/selected_detector.json": "cde51e7492c820f7082e548547d8ea7150102673887050f69763164d242f55fa",
+    "data/interim/phase_09/9f/frozen.json": "6f24a818f806c0e8a728e719a28aa6434e6393693df70149ecc69cdeca5b5218",
+    "outputs/tables/phase_09/normal_reference_instances.csv": "e3e5e639141e17d7a7e92dcd0101cda62cab4d8752c44ff2f302944e0f50b655",
+    "outputs/tables/phase_09/9c/frozen_detector.json": "96243e350e9b1ec6df369307179d5a9c5bf4c3c3ca4ca8d52578d7121ab5ea34"
+  }
+}

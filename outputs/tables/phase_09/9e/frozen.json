@@ -1,0 +1,28 @@
+{
+  "primary": "local",
+  "settings": {
+    "local": {
+      "threshold": 0.6923617124557495,
+      "quantile": 0.999,
+      "k": 3,
+      "n": 5
+    },
+    "base": {
+      "threshold": 0.6704988479614258,
+      "quantile": 0.999,
+      "k": 1,
+      "n": 1
+    },
+    "missingness": {
+      "threshold": 3.0,
+      "quantile": 0.99,
+      "k": 1,
+      "n": 1
+    }
+  },
+  "selection": "Training budget, then well-macro coverage-adjusted event recall, abnormal observation recall and detection delay.",
+  "models": {
+    "base": "7fe726003263fce57483a92d207d04268689c10ff38c658128b16671c2839a74",
+    "local": "b15dbac2a6ce9fe8f0b01515743fe0fdb7f6cf4164e20fb2080bedb7e2e36642"
+  }
+}

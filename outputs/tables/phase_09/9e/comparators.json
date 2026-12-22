@@ -1,0 +1,12 @@
+{
+  "available": [
+    "9D",
+    "9F",
+    "9C_robust_z",
+    "9C_rolling_z",
+    "9C_rolling_sd",
+    "9C_fixed_local",
+    "9C_P-MON-CKP"
+  ],
+  "stage9c_available": true
+}
