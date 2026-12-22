@@ -1,0 +1,421 @@
+method,well,calibration_status,origins,events,hits,event_recall,coverage_adjusted_recall,wells,ap,prevalence,ap_lift,precision,recall,f1,false_episodes,normal_hours,false_per_hour,normal_flag_fraction,median_lead_s,eligible_events,monitored_events,warned_events,missed_events,uncovered_events,normal_origins_flagged_percent,budget_compliant
+CUSUM,WELL-00001,ok,13998,1,1,1,1,1,0.00241340955145,0.00214316330904,1.12609689671,0.00217548948513,0.1,0.00425833924769,147,231.840833333,0.634055691944,0.098510882016,1096,1,1,1,0,0,9.8510882016,False
+CUSUM,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+CUSUM,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+CUSUM,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,65,67.7125,0.959940926712,0.340648622287,,0,0,0,0,0,34.0648622287,False
+CUSUM,WELL-00006,ok,16439,1,0,0,0,1,0.0015724008524,0.00182492852363,0.861623253755,0,0,0,112,272.160833333,0.411521373698,0.0408312511427,,2,1,0,1,1,4.08312511427,False
+CUSUM,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+CUSUM,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+CUSUM,WELL-00019,ok,5430,4,0,0,0,1,0.0183184044324,0.0220994475138,0.828907800567,0,0,0,12,88.4597222222,0.135654959099,0.163653483992,,4,4,0,4,0,16.3653483992,False
+CUSUM,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+CUSUM,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+CUSUM,WELL-00023,ok,2195,4,0,0,0,1,0.0301219769824,0.0473804100228,0.635747494966,0,0,0,8,34.83,0.229687051392,0.0521281683405,,4,4,0,4,0,5.21281683405,False
+CUSUM,WELL-00024,ok,3086,8,0,0,0,1,0.0576353720494,0.0761503564485,0.756862800614,0,0,0,1,47.4572222222,0.021071608349,0.000701508242722,,19,8,0,8,11,0.0701508242722,True
+CUSUM,WELL-00025,ok,919,1,1,1,1,1,0.419692475765,0.0326441784548,12.8565795076,0.458333333333,0.366666666667,0.407407407407,3,14.8158333333,0.202486079082,0.0146231721035,657,1,1,1,0,0,1.46231721035,False
+CUSUM,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+CUSUM,WELL-00027,ok,307,1,0,0,0,1,0.125548797343,0.0977198697068,1.28478269281,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+CUSUM,WELL-00029,ok,312,1,0,0,0,1,0.0804743166502,0.0961538461538,0.836932893162,0,0,0,5,4.68777777778,1.06660346054,0.156028368794,,1,1,0,1,0,15.6028368794,False
+CUSUM,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+CUSUM,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+CUSUM,WELL-00032,ok,93,1,0,0,0,1,0.204819287666,0.322580645161,0.634939791765,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+CUSUM,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+CUSUM,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+CUSUM,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+CUSUM,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+Constant,WELL-00001,ok,19514,1,0,0,0,1,0.0015373577944,0.0015373577944,1,0,0,0,0,323.774166667,0,0,,1,1,0,1,0,0,True
+Constant,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Constant,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Constant,WELL-00005,ok,8650,0,0,,,1,,0,,0,0,0,0,143.488333333,0,0,,0,0,0,0,0,0,True
+Constant,WELL-00006,ok,23137,2,0,0,0,1,0.00259324890867,0.00259324890867,1,0,0,0,0,383.277777778,0,0,,2,2,0,2,0,0,True
+Constant,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Constant,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Constant,WELL-00019,ok,5670,4,0,0,0,1,0.021164021164,0.021164021164,1,0,0,0,0,92.4597222222,0,0,,4,4,0,4,0,0,True
+Constant,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Constant,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Constant,WELL-00023,ok,2375,4,0,0,0,1,0.0437894736842,0.0437894736842,1,0,0,0,0,37.83,0,0,,4,4,0,4,0,0,True
+Constant,WELL-00024,ok,3869,15,0,0,0,1,0.108813646937,0.108813646937,1,0,0,0,0,57.3638888889,0,0,,19,15,0,15,4,0,True
+Constant,WELL-00025,ok,919,1,0,0,0,1,0.0326441784548,0.0326441784548,1,0,0,0,0,14.8158333333,0,0,,1,1,0,1,0,0,True
+Constant,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Constant,WELL-00027,ok,307,1,0,0,0,1,0.0977198697068,0.0977198697068,1,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+Constant,WELL-00029,ok,372,1,0,0,0,1,0.0806451612903,0.0806451612903,1,0,0,0,0,5.68777777778,0,0,,1,1,0,1,0,0,True
+Constant,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+Constant,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Constant,WELL-00032,ok,93,1,0,0,0,1,0.322580645161,0.322580645161,1,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+Constant,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Constant,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Constant,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Constant,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+EWMA,WELL-00001,ok,13998,1,0,0,0,1,0.00256432177053,0.00214316330904,1.19651253813,0,0,0,43,231.840833333,0.185472073154,0.0211197021764,,1,1,0,1,0,2.11197021764,False
+EWMA,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+EWMA,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+EWMA,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,65,67.7125,0.959940926712,0.319190441356,,0,0,0,0,0,31.9190441356,False
+EWMA,WELL-00006,ok,16439,1,1,1,0.5,1,0.0014617976837,0.00182492852363,0.801016404081,0.00242130750605,0.0333333333333,0.00451467268623,179,272.160833333,0.65769933832,0.0251081723444,1048,2,1,1,0,1,2.51081723444,False
+EWMA,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+EWMA,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+EWMA,WELL-00019,ok,5430,4,0,0,0,1,0.0185777201742,0.0220994475138,0.840641837883,0,0,0,13,88.4597222222,0.146959539024,0.174764595104,,4,4,0,4,0,17.4764595104,False
+EWMA,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+EWMA,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+EWMA,WELL-00023,ok,2195,4,0,0,0,1,0.0280401609377,0.0473804100228,0.591809165945,0,0,0,8,34.83,0.229687051392,0.0626494500239,,4,4,0,4,0,6.26494500239,False
+EWMA,WELL-00024,ok,3086,8,0,0,0,1,0.0599361204138,0.0761503564485,0.787076032328,0,0,0,2,47.4572222222,0.0421432166981,0.00280603297089,,19,8,0,8,11,0.280603297089,True
+EWMA,WELL-00025,ok,919,1,1,1,1,1,0.579932427995,0.0326441784548,17.7652633776,0.182926829268,0.5,0.267857142857,13,14.8158333333,0.877439676022,0.0753655793026,897,1,1,1,0,0,7.53655793026,False
+EWMA,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+EWMA,WELL-00027,ok,307,1,0,0,0,1,0.0990079586441,0.0977198697068,1.01318144346,0,0,0,1,4.61333333333,0.21676300578,0.0252707581227,,1,1,0,1,0,2.52707581227,False
+EWMA,WELL-00029,ok,312,1,0,0,0,1,0.082406811616,0.0961538461538,0.857030840806,0,0,0,0,4.68777777778,0,0,,1,1,0,1,0,0,True
+EWMA,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+EWMA,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+EWMA,WELL-00032,ok,93,1,0,0,0,1,0.203723967863,0.322580645161,0.631544300377,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+EWMA,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+EWMA,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+EWMA,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+EWMA,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+Missingness,WELL-00001,ok,19514,1,0,0,0,1,0.0015373577944,0.0015373577944,1,0,0,0,0,323.774166667,0,0,,1,1,0,1,0,0,True
+Missingness,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Missingness,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Missingness,WELL-00005,ok,8650,0,0,,,1,,0,,0,0,0,1,143.488333333,0.00696920771724,0.000809248554913,,0,0,0,0,0,0.0809248554913,True
+Missingness,WELL-00006,ok,23137,2,0,0,0,1,0.00259324890867,0.00259324890867,1,0,0,0,0,383.277777778,0,0,,2,2,0,2,0,0,True
+Missingness,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Missingness,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Missingness,WELL-00019,ok,5670,4,0,0,0,1,0.021164021164,0.021164021164,1,0,0,0,0,92.4597222222,0,0,,4,4,0,4,0,0,True
+Missingness,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Missingness,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Missingness,WELL-00023,ok,2375,4,0,0,0,1,0.0437894736842,0.0437894736842,1,0,0,0,0,37.83,0,0,,4,4,0,4,0,0,True
+Missingness,WELL-00024,ok,3869,15,0,0,0,1,0.108813646937,0.108813646937,1,0,0,0,1,57.3638888889,0.0174325698513,0.000290023201856,,19,15,0,15,4,0.0290023201856,True
+Missingness,WELL-00025,ok,919,1,0,0,0,1,0.0326441784548,0.0326441784548,1,0,0,0,0,14.8158333333,0,0,,1,1,0,1,0,0,True
+Missingness,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Missingness,WELL-00027,ok,307,1,0,0,0,1,0.0977198697068,0.0977198697068,1,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+Missingness,WELL-00029,ok,372,1,0,0,0,1,0.0806451612903,0.0806451612903,1,0,0,0,0,5.68777777778,0,0,,1,1,0,1,0,0,True
+Missingness,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+Missingness,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Missingness,WELL-00032,ok,93,1,0,0,0,1,0.322580645161,0.322580645161,1,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+Missingness,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Missingness,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Missingness,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Missingness,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+NoAlert,WELL-00001,ok,19514,1,0,0,0,1,0.0015373577944,0.0015373577944,1,0,0,0,0,323.774166667,0,0,,1,1,0,1,0,0,True
+NoAlert,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+NoAlert,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+NoAlert,WELL-00005,ok,8650,0,0,,,1,,0,,0,0,0,0,143.488333333,0,0,,0,0,0,0,0,0,True
+NoAlert,WELL-00006,ok,23137,2,0,0,0,1,0.00259324890867,0.00259324890867,1,0,0,0,0,383.277777778,0,0,,2,2,0,2,0,0,True
+NoAlert,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+NoAlert,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+NoAlert,WELL-00019,ok,5670,4,0,0,0,1,0.021164021164,0.021164021164,1,0,0,0,0,92.4597222222,0,0,,4,4,0,4,0,0,True
+NoAlert,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+NoAlert,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+NoAlert,WELL-00023,ok,2375,4,0,0,0,1,0.0437894736842,0.0437894736842,1,0,0,0,0,37.83,0,0,,4,4,0,4,0,0,True
+NoAlert,WELL-00024,ok,3869,15,0,0,0,1,0.108813646937,0.108813646937,1,0,0,0,0,57.3638888889,0,0,,19,15,0,15,4,0,True
+NoAlert,WELL-00025,ok,919,1,0,0,0,1,0.0326441784548,0.0326441784548,1,0,0,0,0,14.8158333333,0,0,,1,1,0,1,0,0,True
+NoAlert,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+NoAlert,WELL-00027,ok,307,1,0,0,0,1,0.0977198697068,0.0977198697068,1,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+NoAlert,WELL-00029,ok,372,1,0,0,0,1,0.0806451612903,0.0806451612903,1,0,0,0,0,5.68777777778,0,0,,1,1,0,1,0,0,True
+NoAlert,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+NoAlert,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+NoAlert,WELL-00032,ok,93,1,0,0,0,1,0.322580645161,0.322580645161,1,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+NoAlert,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+NoAlert,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+NoAlert,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+NoAlert,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+RF-A,WELL-00001,ok,16758,1,0,0,0,1,0.00235202522724,0.00179018976011,1.31384129194,0,0,0,4,277.840833333,0.0143967319418,0.000538020086083,,1,1,0,1,0,0.0538020086083,True
+RF-A,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-A,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-A,WELL-00005,ok,6291,0,0,,,1,,0,,0,0,0,39,104.2125,0.374235336452,0.0185979971388,,0,0,0,0,0,1.85979971388,False
+RF-A,WELL-00006,ok,19752,2,0,0,0,1,0.000879816681606,0.00156946132037,0.560585132099,0,0,0,145,327.360833333,0.442936311359,0.032351300644,,2,2,0,2,0,3.2351300644,False
+RF-A,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-A,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-A,WELL-00019,ok,5550,4,1,0.25,0.25,1,0.022003327357,0.0216216216216,1.01765389026,0.00851788756388,0.0416666666667,0.01414427157,114,90.4597222222,1.26022938386,0.107182320442,1420,4,4,1,3,0,10.7182320442,False
+RF-A,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-A,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-A,WELL-00023,ok,2285,4,0,0,0,1,0.03409320584,0.0455142231947,0.749067070619,0,0,0,10,36.33,0.275254610515,0.0137551581843,,4,4,0,4,0,1.37551581843,False
+RF-A,WELL-00024,ok,3448,14,2,0.142857142857,0.105263157895,1,0.107313215488,0.104988399072,1.02214355526,0.127737226277,0.0966850828729,0.110062893082,42,51.3711111111,0.817580135831,0.0774465327285,724,19,14,2,12,5,7.74465327285,False
+RF-A,WELL-00025,ok,919,1,0,0,0,1,0.0391228050535,0.0326441784548,1.19846192814,0,0,0,13,14.8158333333,0.877439676022,0.0337457817773,,1,1,0,1,0,3.37457817773,False
+RF-A,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-A,WELL-00027,ok,307,1,0,0,0,1,0.267669207095,0.0977198697068,2.73914821927,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+RF-A,WELL-00029,ok,342,1,0,0,0,1,0.0751554234896,0.0877192982456,0.856771827782,0,0,0,0,5.18777777778,0,0,,1,1,0,1,0,0,True
+RF-A,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+RF-A,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-A,WELL-00032,ok,93,1,0,0,0,1,0.308684863524,0.322580645161,0.956923076923,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+RF-A,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-A,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-A,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-A,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+RF-B,WELL-00001,ok,13916,1,0,0,0,1,0.00166847533451,0.00215579189422,0.773950091834,0,0,0,23,230.476388889,0.0997933025195,0.0321906956647,,1,1,0,1,0,3.21906956647,False
+RF-B,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-B,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-B,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,26,67.7125,0.383976370685,0.0382833455255,,0,0,0,0,0,3.82833455255,False
+RF-B,WELL-00006,ok,16164,1,0,0,0,1,0.00109550031263,0.0018559762435,0.590255568444,0,0,0,87,267.608055556,0.325102321077,0.024730383042,,2,1,0,1,1,2.4730383042,False
+RF-B,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-B,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-B,WELL-00019,ok,5430,4,3,0.75,0.75,1,0.0191752147887,0.0220994475138,0.867678469189,0.0183134582624,0.358333333333,0.0348460291734,115,88.4597222222,1.30002669137,0.434086629002,520,4,4,3,1,0,43.4086629002,False
+RF-B,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-B,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-B,WELL-00023,ok,2195,4,2,0.5,0.5,1,0.0799025493219,0.0473804100228,1.68640476694,0.101449275362,0.0673076923077,0.0809248554913,23,34.83,0.660350272753,0.0296508847441,430,4,4,2,2,0,2.96508847441,False
+RF-B,WELL-00024,ok,3086,8,0,0,0,1,0.0667399416485,0.0761503564485,0.876423233733,0,0,0,4,47.4572222222,0.0842864333962,0.00491055769905,,19,8,0,8,11,0.491055769905,True
+RF-B,WELL-00025,ok,919,1,0,0,0,1,0.0286554690097,0.0326441784548,0.877812533998,0,0,0,0,14.8158333333,0,0,,1,1,0,1,0,0,True
+RF-B,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-B,WELL-00027,ok,307,1,0,0,0,1,0.0644783205179,0.0977198697068,0.659828146633,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+RF-B,WELL-00029,ok,312,1,0,0,0,1,0.100502117715,0.0961538461538,1.04522202424,0,0,0,2,4.68777777778,0.426641384214,0.0212765957447,,1,1,0,1,0,2.12765957447,False
+RF-B,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+RF-B,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-B,WELL-00032,ok,93,1,0,0,0,1,0.248462856395,0.322580645161,0.770234854823,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+RF-B,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-B,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-B,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-B,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+RF-C,WELL-00001,ok,13916,1,0,0,0,1,0.00140682946338,0.00215579189422,0.652581293746,0,0,0,37,230.476388889,0.160537051879,0.0352153247876,,1,1,0,1,0,3.52153247876,False
+RF-C,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-C,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-C,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,37,67.7125,0.546427912128,0.0519385515728,,0,0,0,0,0,5.19385515728,False
+RF-C,WELL-00006,ok,16164,1,0,0,0,1,0.00103856931007,0.0018559762435,0.559581144266,0,0,0,97,267.608055556,0.362470403959,0.0438824841949,,2,1,0,1,1,4.38824841949,False
+RF-C,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+RF-C,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-C,WELL-00019,ok,5430,4,1,0.25,0.25,1,0.0176812054214,0.0220994475138,0.800074545318,0.0212459488657,0.491666666667,0.0407317915085,107,88.4597222222,1.20959005197,0.51186440678,596,4,4,1,3,0,51.186440678,False
+RF-C,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-C,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-C,WELL-00023,ok,2195,4,0,0,0,1,0.0504215902064,0.0473804100228,1.06418644714,0,0,0,0,34.83,0,0,,4,4,0,4,0,0,True
+RF-C,WELL-00024,ok,3086,8,0,0,0,1,0.0637218408775,0.0761503564485,0.836789791268,0,0,0,4,47.4572222222,0.0842864333962,0.00210452472817,,19,8,0,8,11,0.210452472817,True
+RF-C,WELL-00025,ok,919,1,0,0,0,1,0.0376537299882,0.0326441784548,1.15345926197,0,0,0,0,14.8158333333,0,0,,1,1,0,1,0,0,True
+RF-C,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+RF-C,WELL-00027,ok,307,1,0,0,0,1,0.0574352775927,0.0977198697068,0.587754340699,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+RF-C,WELL-00029,ok,312,1,0,0,0,1,0.165804996002,0.0961538461538,1.72437195842,0,0,0,3,4.68777777778,0.639962076321,0.0496453900709,,1,1,0,1,0,4.96453900709,False
+RF-C,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+RF-C,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-C,WELL-00032,ok,93,1,0,0,0,1,0.227152943492,0.322580645161,0.704174124827,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+RF-C,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+RF-C,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-C,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+RF-C,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+ResidualAR110,WELL-00001,ok,13998,1,0,0,0,1,0.0185087446977,0.00214316330904,8.63618027593,0,0,0,9,231.840833333,0.0388197362415,0.0393757159221,,1,1,0,1,0,3.93757159221,False
+ResidualAR110,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualAR110,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualAR110,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,40,67.7125,0.590732877977,0.272616435016,,0,0,0,0,0,27.2616435016,False
+ResidualAR110,WELL-00006,ok,16302,1,0,0,0,1,0.00165606319466,0.00184026499816,0.899904739979,0.000916758342501,0.166666666667,0.0018234865062,92,269.893888889,0.340874705903,0.334869714848,,2,1,0,1,1,33.4869714848,False
+ResidualAR110,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualAR110,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualAR110,WELL-00019,ok,5430,4,1,0.25,0.25,1,0.0145485997788,0.0220994475138,0.658324139991,0.0145655449523,0.241666666667,0.02747513027,13,88.4597222222,0.146959539024,0.369491525424,1111,4,4,1,3,0,36.9491525424,False
+ResidualAR110,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualAR110,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualAR110,WELL-00023,ok,2195,4,0,0,0,1,0.0578039922302,0.0473804100228,1.21999772063,0.0354191263282,0.288461538462,0.0630914826498,11,34.83,0.315819695665,0.390722142516,,4,4,0,4,0,39.0722142516,False
+ResidualAR110,WELL-00024,ok,3086,8,0,0,0,1,0.068732739119,0.0761503564485,0.902592480516,0,0,0,0,47.4572222222,0,0,,19,8,0,8,11,0,True
+ResidualAR110,WELL-00025,ok,919,1,0,0,0,1,0.48049080987,0.0326441784548,14.7190351424,0.0342465753425,1,0.0662251655629,8,14.8158333333,0.539962877552,0.951631046119,,1,1,0,1,0,95.1631046119,False
+ResidualAR110,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualAR110,WELL-00027,ok,307,1,0,0,0,1,0.467341822133,0.0977198697068,4.78246464649,0.163043478261,1,0.280373831776,8,4.61333333333,1.73410404624,0.5559566787,,1,1,0,1,0,55.59566787,False
+ResidualAR110,WELL-00029,ok,312,1,0,0,0,1,0.0840194703462,0.0961538461538,0.873802491601,0,0,0,2,4.68777777778,0.426641384214,0.0106382978723,,1,1,0,1,0,1.06382978723,False
+ResidualAR110,WELL-00030,ok,12,1,1,1,1,1,1,1,1,1,1,1,0,0,,,697,1,1,1,0,0,,False
+ResidualAR110,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualAR110,WELL-00032,ok,93,1,0,0,0,1,0.188359463827,0.322580645161,0.583914337865,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+ResidualAR110,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualAR110,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualAR110,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualAR110,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+ResidualHolt,WELL-00001,ok,13998,1,0,0,0,1,0.0154922957766,0.00214316330904,7.22870520935,0,0,0,10,231.840833333,0.0431330402683,0.0500429553265,,1,1,0,1,0,5.00429553265,False
+ResidualHolt,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualHolt,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualHolt,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,9,67.7125,0.132914897545,0.0960741282614,,0,0,0,0,0,9.60741282614,False
+ResidualHolt,WELL-00006,ok,16302,1,0,0,0,1,0.00144888991551,0.00184026499816,0.787326780089,0.000773874013311,0.166666666667,0.00154059466954,100,269.893888889,0.370515984677,0.396755162242,,2,1,0,1,1,39.6755162242,False
+ResidualHolt,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualHolt,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualHolt,WELL-00019,ok,5430,4,0,0,0,1,0.0149177267697,0.0220994475138,0.675027136327,0.0139470013947,0.25,0.0264200792602,9,88.4597222222,0.101741219325,0.399435028249,,4,4,0,4,0,39.9435028249,False
+ResidualHolt,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualHolt,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualHolt,WELL-00023,ok,2195,4,0,0,0,1,0.0799352983403,0.0473804100228,1.68709596016,0.0707547169811,0.288461538462,0.113636363636,9,34.83,0.258397932817,0.188426590148,,4,4,0,4,0,18.8426590148,False
+ResidualHolt,WELL-00024,ok,3086,8,0,0,0,1,0.058877122974,0.0761503564485,0.773169368075,0,0,0,1,47.4572222222,0.021071608349,0.021396001403,,19,8,0,8,11,2.1396001403,False
+ResidualHolt,WELL-00025,ok,919,1,0,0,0,1,0.520691518309,0.0326441784548,15.9505168442,0.0696055684455,1,0.130151843818,25,14.8158333333,1.68738399235,0.451068616423,,1,1,0,1,0,45.1068616423,False
+ResidualHolt,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualHolt,WELL-00027,ok,307,1,0,0,0,1,0.410925856948,0.0977198697068,4.20514126943,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+ResidualHolt,WELL-00029,ok,312,1,0,0,0,1,0.0872364617617,0.0961538461538,0.907259202322,0,0,0,2,4.68777777778,0.426641384214,0.0177304964539,,1,1,0,1,0,1.77304964539,False
+ResidualHolt,WELL-00030,ok,12,1,1,1,1,1,1,1,1,1,1,1,0,0,,,697,1,1,1,0,0,,False
+ResidualHolt,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualHolt,WELL-00032,ok,93,1,0,0,0,1,0.188359463827,0.322580645161,0.583914337865,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+ResidualHolt,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualHolt,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualHolt,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualHolt,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+ResidualNaive,WELL-00001,ok,13998,1,0,0,0,1,0.00612861024708,0.00214316330904,2.85960954129,0,0,0,24,231.840833333,0.103519296644,0.160008591065,,1,1,0,1,0,16.0008591065,False
+ResidualNaive,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualNaive,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualNaive,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,40,67.7125,0.590732877977,0.305291392343,,0,0,0,0,0,30.5291392343,False
+ResidualNaive,WELL-00006,ok,16302,1,0,0,0,1,0.0770869644753,0.00184026499816,41.8890564959,0.00410733844469,1,0.00818107444778,71,269.893888889,0.263066349121,0.447025565388,,2,1,0,1,1,44.7025565388,False
+ResidualNaive,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualNaive,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00019,ok,5430,4,0,0,0,1,0.0152651386191,0.0220994475138,0.690747522514,0.0149253731343,0.25,0.0281690140845,9,88.4597222222,0.101741219325,0.372881355932,,4,4,0,4,0,37.2881355932,False
+ResidualNaive,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualNaive,WELL-00023,ok,2195,4,0,0,0,1,0.0534988200929,0.0473804100228,1.129133751,0.0557620817844,0.288461538462,0.0934579439252,8,34.83,0.229687051392,0.242945958871,,4,4,0,4,0,24.2945958871,False
+ResidualNaive,WELL-00024,ok,3086,8,0,0,0,1,0.0680508959849,0.0761503564485,0.893638574508,0,0,0,0,47.4572222222,0,0,,19,8,0,8,11,0,True
+ResidualNaive,WELL-00025,ok,919,1,0,0,0,1,0.44106108998,0.0326441784548,13.5111713897,0.0570342205323,1,0.107913669065,19,14.8158333333,1.28241183419,0.557930258718,,1,1,0,1,0,55.7930258718,False
+ResidualNaive,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualNaive,WELL-00027,ok,307,1,0,0,0,1,0.412992702045,0.0977198697068,4.22629198426,0.174418604651,1,0.29702970297,2,4.61333333333,0.433526011561,0.512635379061,,1,1,0,1,0,51.2635379061,False
+ResidualNaive,WELL-00029,ok,312,1,0,0,0,1,0.0610087035352,0.0961538461538,0.634490516766,0,0,0,0,4.68777777778,0,0,,1,1,0,1,0,0,True
+ResidualNaive,WELL-00030,ok,12,1,1,1,1,1,1,1,1,1,0.666666666667,0.8,0,0,,,457,1,1,1,0,0,,False
+ResidualNaive,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00032,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualNaive,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualNaive,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+ResidualSelected,WELL-00001,ok,13998,1,0,0,0,1,0.00651741401619,0.00214316330904,3.04102537996,0,0,0,27,231.840833333,0.116459208724,0.14740836197,,1,1,0,1,0,14.740836197,False
+ResidualSelected,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualSelected,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualSelected,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,46,67.7125,0.679342809673,0.296269202634,,0,0,0,0,0,29.6269202634,False
+ResidualSelected,WELL-00006,ok,16302,1,0,0,0,1,0.0770869644753,0.00184026499816,41.8890564959,0.0050701368937,1,0.010089120565,97,269.893888889,0.359400505137,0.361787118977,,2,1,0,1,1,36.1787118977,False
+ResidualSelected,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+ResidualSelected,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualSelected,WELL-00019,ok,5430,4,1,0.25,0.25,1,0.0145485997788,0.0220994475138,0.658324139991,0.0145655449523,0.241666666667,0.02747513027,13,88.4597222222,0.146959539024,0.369491525424,1111,4,4,1,3,0,36.9491525424,False
+ResidualSelected,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualSelected,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualSelected,WELL-00023,ok,2195,4,0,0,0,1,0.0533933821839,0.0473804100228,1.12690840282,0.048,0.288461538462,0.082304526749,8,34.83,0.229687051392,0.284552845528,,4,4,0,4,0,28.4552845528,False
+ResidualSelected,WELL-00024,ok,3086,8,0,0,0,1,0.0743442979722,0.0761503564485,0.976282993797,0,0,0,0,47.4572222222,0,0,,19,8,0,8,11,0,True
+ResidualSelected,WELL-00025,ok,919,1,0,0,0,1,0.48049080987,0.0326441784548,14.7190351424,0.0342465753425,1,0.0662251655629,8,14.8158333333,0.539962877552,0.951631046119,,1,1,0,1,0,95.1631046119,False
+ResidualSelected,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+ResidualSelected,WELL-00027,ok,307,1,0,0,0,1,0.550566699608,0.0977198697068,5.63413255932,0.20979020979,1,0.346820809249,4,4.61333333333,0.867052023121,0.407942238267,,1,1,0,1,0,40.7942238267,False
+ResidualSelected,WELL-00029,ok,312,1,0,0,0,1,0.0784487700642,0.0961538461538,0.815867208668,0,0,0,1,4.68777777778,0.213320692107,0.0248226950355,,1,1,0,1,0,2.48226950355,False
+ResidualSelected,WELL-00030,ok,12,1,1,1,1,1,1,1,1,1,1,1,0,0,,,697,1,1,1,0,0,,False
+ResidualSelected,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualSelected,WELL-00032,ok,93,1,0,0,0,1,0.210585663141,0.322580645161,0.652815555737,0.322580645161,1,0.487804878049,1,1.03444444444,0.966702470462,1,,1,1,0,1,0,100,False
+ResidualSelected,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+ResidualSelected,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualSelected,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+ResidualSelected,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+Zabsolute,WELL-00001,ok,13998,1,0,0,0,1,0.00254960696349,0.00214316330904,1.18964660917,0,0,0,12,231.840833333,0.0517596483219,0.00085910652921,,1,1,0,1,0,0.085910652921,True
+Zabsolute,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zabsolute,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zabsolute,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,143,67.7125,2.11187003877,0.33601560595,,0,0,0,0,0,33.601560595,False
+Zabsolute,WELL-00006,ok,16439,1,1,1,0.5,1,0.00159790032024,0.00182492852363,0.875596112148,0.00186567164179,0.0333333333333,0.00353356890459,183,272.160833333,0.672396530238,0.0326040587482,1048,2,1,1,0,1,3.26040587482,False
+Zabsolute,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zabsolute,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zabsolute,WELL-00019,ok,5430,4,0,0,0,1,0.0182713056691,0.0220994475138,0.826776581527,0,0,0,25,88.4597222222,0.282614498124,0.15988700565,,4,4,0,4,0,15.988700565,False
+Zabsolute,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zabsolute,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zabsolute,WELL-00023,ok,2195,4,0,0,0,1,0.0277117496127,0.0473804100228,0.584877792306,0,0,0,9,34.83,0.258397932817,0.0650406504065,,4,4,0,4,0,6.50406504065,False
+Zabsolute,WELL-00024,ok,3086,8,0,0,0,1,0.0593622852588,0.0761503564485,0.779540477909,0,0,0,1,47.4572222222,0.021071608349,0.000350754121361,,19,8,0,8,11,0.0350754121361,True
+Zabsolute,WELL-00025,ok,919,1,1,1,1,1,0.600953444418,0.0326441784548,18.4092071807,0.592592592593,0.533333333333,0.561403508772,8,14.8158333333,0.539962877552,0.0123734533183,957,1,1,1,0,0,1.23734533183,False
+Zabsolute,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zabsolute,WELL-00027,ok,307,1,0,0,0,1,0.105409473005,0.0977198697068,1.07869027376,0,0,0,1,4.61333333333,0.21676300578,0.00361010830325,,1,1,0,1,0,0.361010830325,True
+Zabsolute,WELL-00029,ok,312,1,0,0,0,1,0.118160773896,0.0961538461538,1.22887204852,0,0,0,0,4.68777777778,0,0,,1,1,0,1,0,0,True
+Zabsolute,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+Zabsolute,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zabsolute,WELL-00032,ok,93,1,0,0,0,1,0.20936322359,0.322580645161,0.649025993129,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+Zabsolute,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zabsolute,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zabsolute,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zabsolute,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+Zdown,WELL-00001,ok,13998,1,1,1,1,1,0.00619815252508,0.00214316330904,2.8920579682,0.00365764447696,0.166666666667,0.00715819613457,104,231.840833333,0.44858361879,0.0975085910653,1096,1,1,1,0,0,9.75085910653,False
+Zdown,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zdown,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zdown,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,263,67.7125,3.8840686727,0.490368202877,,0,0,0,0,0,49.0368202877,False
+Zdown,WELL-00006,ok,16439,1,0,0,0,1,0.00167203053983,0.00182492852363,0.916217001476,0,0,0,146,272.160833333,0.536447504999,0.417880431471,,2,1,0,1,1,41.7880431471,False
+Zdown,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zdown,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zdown,WELL-00019,ok,5430,4,0,0,0,1,0.0231488906702,0.0220994475138,1.04748730283,0,0,0,11,88.4597222222,0.124350379174,0.0787193973635,,4,4,0,4,0,7.87193973635,False
+Zdown,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zdown,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zdown,WELL-00023,ok,2195,4,0,0,0,1,0.060331520244,0.0473804100228,1.27334314361,0,0,0,3,34.83,0.0861326442722,0.024868483979,,4,4,0,4,0,2.4868483979,False
+Zdown,WELL-00024,ok,3086,8,0,0,0,1,0.0703933318115,0.0761503564485,0.924399242427,0,0,0,1,47.4572222222,0.021071608349,0.00105226236408,,19,8,0,8,11,0.105226236408,True
+Zdown,WELL-00025,ok,919,1,1,1,1,1,0.156376539983,0.0326441784548,4.7903346748,0.0967741935484,0.1,0.0983606557377,9,14.8158333333,0.607458237246,0.0314960629921,177,1,1,1,0,0,3.14960629921,False
+Zdown,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zdown,WELL-00027,ok,307,1,0,0,0,1,0.0802757530573,0.0977198697068,0.82148853962,0,0,0,2,4.61333333333,0.433526011561,0.014440433213,,1,1,0,1,0,1.4440433213,False
+Zdown,WELL-00029,ok,312,1,0,0,0,1,0.272084532342,0.0961538461538,2.82967913635,0,0,0,0,4.68777777778,0,0,,1,1,0,1,0,0,True
+Zdown,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+Zdown,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zdown,WELL-00032,ok,93,1,0,0,0,1,0.668291613973,0.322580645161,2.07170400332,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+Zdown,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zdown,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zdown,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zdown,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,
+Zup,WELL-00001,ok,13998,1,0,0,0,1,0.00137336833922,0.00214316330904,0.640813667079,0,0,0,17,231.840833333,0.0733261684561,0.00408075601375,,1,1,0,1,0,0.408075601375,True
+Zup,WELL-00002,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zup,WELL-00004,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zup,WELL-00005,ok,4101,0,0,,,1,,0,,0,0,0,35,67.7125,0.51689126823,0.0863204096562,,0,0,0,0,0,8.63204096562,False
+Zup,WELL-00006,ok,16439,1,0,0,0,1,0.00360403424046,0.00182492852363,1.9748906293,0,0,0,142,272.160833333,0.521750313081,0.112925833384,,2,1,0,1,1,11.2925833384,False
+Zup,WELL-00007,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00009,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00010,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00011,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00012,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00013,no origins,,,,,,,,,,,,,,,,,,0,0,,,0,,
+Zup,WELL-00016,no origins,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zup,WELL-00019,ok,5430,4,0,0,0,1,0.0179968782727,0.0220994475138,0.814358741838,0,0,0,31,88.4597222222,0.350441977673,0.11450094162,,4,4,0,4,0,11.450094162,False
+Zup,WELL-00020,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zup,WELL-00021,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zup,WELL-00023,ok,2195,4,1,0.25,0.25,1,0.0341627155642,0.0473804100228,0.721030390995,0.0554046713743,0.980769230769,0.104884318766,14,34.83,0.401952339937,0.831659493066,720,4,4,1,3,0,83.1659493066,False
+Zup,WELL-00024,ok,3086,8,1,0.125,0.0526315789474,1,0.0696866387618,0.0761503564485,0.915119009442,0.0462962962963,0.063829787234,0.0536672629696,32,47.4572222222,0.674291467169,0.108383023501,1578,19,8,1,7,11,10.8383023501,False
+Zup,WELL-00025,ok,919,1,1,1,1,1,0.39558257247,0.0326441784548,12.1180128033,0.52380952381,0.366666666667,0.43137254902,6,14.8158333333,0.404972158164,0.0112485939258,957,1,1,1,0,0,1.12485939258,False
+Zup,WELL-00026,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,3,0,,,3,,
+Zup,WELL-00027,ok,307,1,0,0,0,1,0.235230583337,0.0977198697068,2.40719296948,0,0,0,0,4.61333333333,0,0,,1,1,0,1,0,0,True
+Zup,WELL-00029,ok,312,1,0,0,0,1,0.0713877476228,0.0961538461538,0.742432575277,0,0,0,5,4.68777777778,1.06660346054,0.0673758865248,,1,1,0,1,0,6.73758865248,False
+Zup,WELL-00030,ok,12,1,0,0,0,1,1,1,1,0,0,0,0,0,,,,1,1,0,1,0,,False
+Zup,WELL-00031,ok,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zup,WELL-00032,ok,93,1,0,0,0,1,0.20936322359,0.322580645161,0.649025993129,0,0,0,0,1.03444444444,0,0,,1,1,0,1,0,0,True
+Zup,WELL-00037,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,2,0,,,2,,
+Zup,WELL-00040,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zup,WELL-00041,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,1,0,,,1,,
+Zup,WELL-00042,first four monitored hours not certified normal,,,,,,,,,,,,,,,,,,5,0,,,5,,

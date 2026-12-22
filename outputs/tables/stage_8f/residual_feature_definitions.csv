@@ -1,0 +1,36 @@
+feature,sensor,description,retained
+P-TPT_bias,P-TPT,mean standardized error,True
+P-TPT_sd,P-TPT,sample SD of standardized errors,True
+P-TPT_positive,P-TPT,peak upward CUSUM,True
+P-TPT_negative,P-TPT,peak downward CUSUM magnitude,True
+P-TPT_absolute,P-TPT,mean absolute standardized error,False
+P-TPT_slope,P-TPT,OLS slope per minute,False
+P-TPT_sum,P-TPT,sum of standardized errors,False
+T-TPT_bias,T-TPT,mean standardized error,True
+T-TPT_sd,T-TPT,sample SD of standardized errors,True
+T-TPT_positive,T-TPT,peak upward CUSUM,True
+T-TPT_negative,T-TPT,peak downward CUSUM magnitude,True
+T-TPT_absolute,T-TPT,mean absolute standardized error,False
+T-TPT_slope,T-TPT,OLS slope per minute,False
+T-TPT_sum,T-TPT,sum of standardized errors,False
+P-ANULAR_bias,P-ANULAR,mean standardized error,True
+P-ANULAR_sd,P-ANULAR,sample SD of standardized errors,True
+P-ANULAR_positive,P-ANULAR,peak upward CUSUM,True
+P-ANULAR_negative,P-ANULAR,peak downward CUSUM magnitude,True
+P-ANULAR_absolute,P-ANULAR,mean absolute standardized error,False
+P-ANULAR_slope,P-ANULAR,OLS slope per minute,False
+P-ANULAR_sum,P-ANULAR,sum of standardized errors,False
+P-MON-CKP_bias,P-MON-CKP,mean standardized error,True
+P-MON-CKP_sd,P-MON-CKP,sample SD of standardized errors,True
+P-MON-CKP_positive,P-MON-CKP,peak upward CUSUM,True
+P-MON-CKP_negative,P-MON-CKP,peak downward CUSUM magnitude,True
+P-MON-CKP_absolute,P-MON-CKP,mean absolute standardized error,False
+P-MON-CKP_slope,P-MON-CKP,OLS slope per minute,False
+P-MON-CKP_sum,P-MON-CKP,sum of standardized errors,False
+P-JUS-CKGL_bias,P-JUS-CKGL,mean standardized error,True
+P-JUS-CKGL_sd,P-JUS-CKGL,sample SD of standardized errors,True
+P-JUS-CKGL_positive,P-JUS-CKGL,peak upward CUSUM,True
+P-JUS-CKGL_negative,P-JUS-CKGL,peak downward CUSUM magnitude,True
+P-JUS-CKGL_absolute,P-JUS-CKGL,mean absolute standardized error,False
+P-JUS-CKGL_slope,P-JUS-CKGL,OLS slope per minute,False
+P-JUS-CKGL_sum,P-JUS-CKGL,sum of standardized errors,False

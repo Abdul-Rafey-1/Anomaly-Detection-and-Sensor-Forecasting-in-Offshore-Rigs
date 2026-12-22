@@ -1,0 +1,29 @@
+well,status,calibration_start,calibration_end,restart,evaluation_start,calibration_hours,available_origins
+WELL-00001,ok,2017-02-01 03:33:00,2017-02-01 09:19:00,2017-02-01 09:35:00,2017-02-01 11:05:00,4.00027777778,
+WELL-00002,first four monitored hours not certified normal,,,,,,260
+WELL-00004,first four monitored hours not certified normal,,,,,,171
+WELL-00005,ok,2017-03-31 07:31:00,2017-03-31 13:17:00,2017-03-31 13:33:00,2017-03-31 15:03:00,4.01333333333,
+WELL-00006,ok,2017-02-06 23:31:00,2017-02-07 10:27:00,2017-02-07 10:43:00,2017-02-07 12:13:00,4.00027777778,
+WELL-00007,first four monitored hours not certified normal,,,,,,30
+WELL-00009,no origins,,,,,,
+WELL-00010,no origins,,,,,,
+WELL-00011,no origins,,,,,,
+WELL-00012,no origins,,,,,,
+WELL-00013,no origins,,,,,,
+WELL-00016,no origins,,,,,,
+WELL-00019,ok,2012-06-01 19:21:00,2012-06-01 23:20:00,2012-06-01 23:36:00,2012-06-02 01:06:00,4,
+WELL-00020,first four monitored hours not certified normal,,,,,,0
+WELL-00021,first four monitored hours not certified normal,,,,,,256
+WELL-00023,ok,2018-08-26 23:57:00,2018-08-27 03:56:00,2018-08-27 04:12:00,2018-08-27 05:42:00,4,
+WELL-00024,ok,2016-07-12 15:01:00,2016-07-12 19:00:00,2016-07-12 19:16:00,2016-07-21 00:37:00,4,
+WELL-00025,ok,2020-06-29 22:12:00,2020-06-30 02:11:00,2020-06-30 02:27:00,2020-06-30 03:57:00,4,
+WELL-00026,ok,2016-06-01 15:30:00,2016-06-01 19:29:00,2016-06-01 19:45:00,2017-02-08 00:30:00,4,
+WELL-00027,ok,2023-09-18 19:32:00,2023-09-18 23:31:00,2023-09-18 23:47:00,2023-09-19 01:17:00,4,
+WELL-00029,ok,2020-10-21 01:48:00,2020-10-21 05:47:00,2020-10-21 06:03:00,2020-10-21 07:33:00,4,
+WELL-00030,ok,2014-11-08 03:57:00,2014-11-08 07:56:00,2014-11-08 08:12:00,2014-11-08 09:42:00,4,
+WELL-00031,ok,2014-04-03 19:35:00,2014-04-03 23:34:00,2014-04-03 23:50:00,,4,
+WELL-00032,ok,2011-08-31 02:24:00,2011-08-31 06:23:00,2011-08-31 06:39:00,2011-08-31 08:09:00,4,
+WELL-00037,first four monitored hours not certified normal,,,,,,256
+WELL-00040,first four monitored hours not certified normal,,,,,,207
+WELL-00041,first four monitored hours not certified normal,,,,,,209
+WELL-00042,first four monitored hours not certified normal,,,,,,272

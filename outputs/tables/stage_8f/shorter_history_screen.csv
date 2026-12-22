@@ -1,0 +1,7 @@
+configuration,window_min,horizon_min,stride_min,folder,recordings,previous,previous_wells,full_duration,exact_native,exact_grid,native_within,label_grid,events,event_wells,lost,loss_fraction,all_five_events,all_five_wells,all_five_positives,positives,shared_input_pct,median_max_lead_s
+screen,10,15,1,6,6,6,2,5,5,0,6,6,6,2,0,0,0,0,0,88,90,885
+screen,10,15,5,6,6,6,2,5,5,0,6,6,6,2,0,0,0,0,0,18,50,778
+screen,15,15,1,6,6,6,2,4,4,0,6,6,6,2,0,0,0,0,0,79,93.3333333333,871
+screen,15,15,5,6,6,6,2,4,4,0,6,6,6,2,0,0,0,0,0,16,66.6666666667,691
+screen,20,15,1,6,6,6,2,4,4,0,6,6,6,2,0,0,0,0,0,69,95,871
+screen,20,15,5,6,6,6,2,4,4,0,6,6,6,2,0,0,0,0,0,14,75,691

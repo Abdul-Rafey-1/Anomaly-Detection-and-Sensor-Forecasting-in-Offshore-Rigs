@@ -1,0 +1,37 @@
+feature,group,definition
+P-TPT_mean,core,30-minute mean
+P-TPT_sd,core,sample standard deviation
+P-TPT_slope,core,OLS slope per minute
+P-TPT_recent,core,last 5-minute mean minus 30-minute mean
+T-TPT_mean,core,30-minute mean
+T-TPT_sd,core,sample standard deviation
+T-TPT_slope,core,OLS slope per minute
+T-TPT_recent,core,last 5-minute mean minus 30-minute mean
+P-ANULAR_mean,core,30-minute mean
+P-ANULAR_sd,core,sample standard deviation
+P-ANULAR_slope,core,OLS slope per minute
+P-ANULAR_recent,core,last 5-minute mean minus 30-minute mean
+P-MON-CKP_mean,core,30-minute mean
+P-MON-CKP_sd,core,sample standard deviation
+P-MON-CKP_slope,core,OLS slope per minute
+P-MON-CKP_recent,core,last 5-minute mean minus 30-minute mean
+P-JUS-CKGL_mean,core,30-minute mean
+P-JUS-CKGL_sd,core,sample standard deviation
+P-JUS-CKGL_slope,core,OLS slope per minute
+P-JUS-CKGL_recent,core,last 5-minute mean minus 30-minute mean
+pressure_drop,cross,P-TPT minus P-MON-CKP mean pressure difference. For z use change from reference difference divided by root sum of reference variances
+pressure_corr,cross,Pearson correlation of P-TPT and P-MON-CKP
+pt_corr,cross,Pearson correlation of P-TPT and T-TPT
+P-TPT_missing_fraction,optional,fraction missing over 1800 native readings
+P-TPT_incomplete,optional,any missing native reading
+T-TPT_missing_fraction,optional,fraction missing over 1800 native readings
+T-TPT_incomplete,optional,any missing native reading
+P-ANULAR_missing_fraction,optional,fraction missing over 1800 native readings
+P-ANULAR_incomplete,optional,any missing native reading
+P-MON-CKP_missing_fraction,optional,fraction missing over 1800 native readings
+P-MON-CKP_incomplete,optional,any missing native reading
+P-JUS-CKGL_missing_fraction,optional,fraction missing over 1800 native readings
+P-JUS-CKGL_incomplete,optional,any missing native reading
+raw_available,optional,complete channels with usable scale if normalized
+fixed_available,optional,complete channels with usable scale if normalized
+trailing_available,optional,complete channels with usable scale if normalized

@@ -1,0 +1,570 @@
+instance,well,folder,split,onset,onset_label,history_s,configuration,window_min,horizon_min,stride_min,full_duration,exact_native,exact_time,exact_complete_sensors,exact_grid,exact_all_five,native_within,scheduled_label,eligible,all_five,positives,negatives,all_five_positives,all_five_negatives,all_five_seconds,first_origin,last_origin,max_lead_s,min_lead_s,normal_seconds,reason,exact_reason
+0/WELL-00001_20170201010207.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170201060114.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00001_20170201110124.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00001_20170201160311.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00001_20170201210228.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170202020343.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00001_20170202070239.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170218000146.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00001_20170218050218.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170218100218.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170218150135.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00001_20170219010042.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170219060031.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170219110021.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170219160053.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170219210332.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+7/WELL-00001_20170226130146.parquet,WELL-00001,7,train,2017-02-26 23:24:16,107,33750,secondary,60,30,1,True,True,2017-02-26 22:54:16,5,False,True,True,True,True,True,30,473,30,473,28336,2017-02-26 22:55:00,2017-02-26 23:24:00,1756,16,28336,eligible,off grid
+0/WELL-00001_20170421090251.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,263,0,263,15750,,,,,15750,normal reference,normal reference
+0/WELL-00001_20170422030000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,268,0,268,16058,,,,,16058,normal reference,normal reference
+0/WELL-00001_20170424170042.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170424220156.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00001_20170425030207.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170425080343.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00001_20170425130042.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00001_20170520180000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170520230000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00001_20170521040000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12472,,,,,12472,normal reference,normal reference
+0/WELL-00001_20170521090000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12472,,,,,12472,normal reference,normal reference
+0/WELL-00001_20170521140000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12498,,,,,12498,normal reference,normal reference
+0/WELL-00001_20170521190000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12408,,,,,12408,normal reference,normal reference
+0/WELL-00001_20170522000000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00001_20170522050000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00001_20170522100000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00001_20170522150000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170522200000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12524,,,,,12524,normal reference,normal reference
+0/WELL-00001_20170523010012.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12451,,,,,12451,normal reference,normal reference
+0/WELL-00001_20170523060000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12434,,,,,12434,normal reference,normal reference
+0/WELL-00001_20170523110000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12434,,,,,12434,normal reference,normal reference
+0/WELL-00001_20170523160000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,205,12242,,,,,12242,normal reference,normal reference
+0/WELL-00001_20170523210000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00001_20170524020000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12485,,,,,12485,normal reference,normal reference
+0/WELL-00001_20170524070000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00001_20170524120000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00001_20170524170000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00001_20170524220000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12498,,,,,12498,normal reference,normal reference
+0/WELL-00001_20170525030000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170525080000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12524,,,,,12524,normal reference,normal reference
+0/WELL-00001_20170525130000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00001_20170525180000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12498,,,,,12498,normal reference,normal reference
+0/WELL-00001_20170525230000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00001_20170526040000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12447,,,,,12447,normal reference,normal reference
+0/WELL-00001_20170526090000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12472,,,,,12472,normal reference,normal reference
+0/WELL-00001_20170526140000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12434,,,,,12434,normal reference,normal reference
+0/WELL-00001_20170526190000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12524,,,,,12524,normal reference,normal reference
+0/WELL-00001_20170527000000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12524,,,,,12524,normal reference,normal reference
+0/WELL-00001_20170527050000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00001_20170527100000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170527150000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170527200000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12524,,,,,12524,normal reference,normal reference
+0/WELL-00001_20170528010000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170528060000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170528110000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00001_20170528160000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00001_20170528210000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00001_20170626090246.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,204,0,204,12230,,,,,12230,normal reference,normal reference
+0/WELL-00001_20170626140123.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,204,0,204,12195,,,,,12195,normal reference,normal reference
+0/WELL-00001_20170626190135.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12385,,,,,12385,normal reference,normal reference
+0/WELL-00001_20170627000333.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,203,0,203,12147,,,,,12147,normal reference,normal reference
+0/WELL-00001_20170823040000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12446,,,,,12446,normal reference,normal reference
+0/WELL-00001_20170823092146.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,126,0,126,7519,,,,,7519,normal reference,normal reference
+0/WELL-00001_20170823140000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,211,0,211,12601,,,,,12601,normal reference,normal reference
+0/WELL-00001_20170823190000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12475,,,,,12475,normal reference,normal reference
+0/WELL-00001_20170824000000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12496,,,,,12496,normal reference,normal reference
+0/WELL-00001_20170824050000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12548,,,,,12548,normal reference,normal reference
+0/WELL-00001_20170824100000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12535,,,,,12535,normal reference,normal reference
+0/WELL-00001_20170824150000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12561,,,,,12561,normal reference,normal reference
+0/WELL-00001_20170824200000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12574,,,,,12574,normal reference,normal reference
+0/WELL-00001_20170825010000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12483,,,,,12483,normal reference,normal reference
+0/WELL-00001_20170825060000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12470,,,,,12470,normal reference,normal reference
+0/WELL-00001_20170825110000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12378,,,,,12378,normal reference,normal reference
+0/WELL-00001_20170825160000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12483,,,,,12483,normal reference,normal reference
+0/WELL-00001_20170825210000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12509,,,,,12509,normal reference,normal reference
+0/WELL-00001_20170826020000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12522,,,,,12522,normal reference,normal reference
+0/WELL-00001_20170826070000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12522,,,,,12522,normal reference,normal reference
+0/WELL-00001_20170826120000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12535,,,,,12535,normal reference,normal reference
+0/WELL-00001_20170826170000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12548,,,,,12548,normal reference,normal reference
+0/WELL-00001_20170826220000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12522,,,,,12522,normal reference,normal reference
+0/WELL-00001_20170827030000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12483,,,,,12483,normal reference,normal reference
+0/WELL-00001_20170827080000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12574,,,,,12574,normal reference,normal reference
+0/WELL-00001_20170827130000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12496,,,,,12496,normal reference,normal reference
+0/WELL-00001_20170827180000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12444,,,,,12444,normal reference,normal reference
+0/WELL-00001_20170827230000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,206,12326,,,,,12326,normal reference,normal reference
+0/WELL-00001_20170828040000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12444,,,,,12444,normal reference,normal reference
+0/WELL-00001_20170828090000.parquet,WELL-00001,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12378,,,,,12378,normal reference,normal reference
+0/WELL-00002_20131211220015.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00002_20131212000148.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00002_20131212020000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1694,normal reference,normal reference
+0/WELL-00002_20131212040000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1775,normal reference,normal reference
+0/WELL-00002_20131212060005.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1699,normal reference,normal reference
+0/WELL-00002_20131214150127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00002_20131214170036.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00002_20131214190030.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+6/WELL-00002_20140212160333.parquet,WELL-00002,6,train,2014-02-12 21:13:50,106,15017,secondary,60,30,1,True,True,2014-02-12 20:43:50,3,False,False,True,True,True,False,30,160,0,0,0,2014-02-12 20:44:00,2014-02-12 21:13:00,1790,50,9590,eligible,off grid
+6/WELL-00002_20140301141700.parquet,WELL-00002,6,train,2014-03-01 18:01:22,106,9862,secondary,60,30,1,True,True,2014-03-01 17:31:22,3,False,False,True,True,True,False,30,75,0,0,0,2014-03-01 17:32:00,2014-03-01 18:01:00,1762,22,4462,eligible,off grid
+6/WELL-00002_20140325160304.parquet,WELL-00002,6,train,2014-03-25 18:36:40,106,5616,secondary,60,30,1,True,True,2014-03-25 18:06:40,3,False,False,True,True,True,False,30,3,0,0,0,2014-03-25 18:07:00,2014-03-25 18:36:00,1780,40,160,eligible,off grid
+0/WELL-00002_20170209110022.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170209160152.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170209210033.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170210020033.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170210070407.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12301,normal reference,normal reference
+0/WELL-00002_20170210120152.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170210170033.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170210220203.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170211030225.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170211080129.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170211130152.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170211180129.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170211230141.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170212040225.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170212090203.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170212140407.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12301,normal reference,normal reference
+0/WELL-00002_20170212190429.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12301,normal reference,normal reference
+0/WELL-00002_20170213000322.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170213050225.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170213100344.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170213150107.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170213200214.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170214010118.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170214060141.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170214110056.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170214160044.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170214210322.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170215020259.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170215070056.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170215120214.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170215170118.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170215220129.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170216030141.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170216080118.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170216130152.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170216180214.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170216230107.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170217040451.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12301,normal reference,normal reference
+0/WELL-00002_20170217090355.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170217140248.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170217190225.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170218000237.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170218050225.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170218100022.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170218150214.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170219010033.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170219060129.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170219110152.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170219160203.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170219210214.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170307190031.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170308000103.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170308050042.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170308100124.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170308150353.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170308200218.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170309010218.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170309060218.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170309110156.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170309160218.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170309210207.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170310020146.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170310070518.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,0,0,,,,,12241,normal reference,normal reference
+0/WELL-00002_20170310120321.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170310170103.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170310220042.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170404020000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12555,normal reference,normal reference
+0/WELL-00002_20170404070045.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170404120000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12461,normal reference,normal reference
+0/WELL-00002_20170404170000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12532,normal reference,normal reference
+0/WELL-00002_20170404220000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12463,normal reference,normal reference
+0/WELL-00002_20170405030000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12566,normal reference,normal reference
+0/WELL-00002_20170405080000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12555,normal reference,normal reference
+0/WELL-00002_20170405130000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12372,normal reference,normal reference
+0/WELL-00002_20170405180000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12566,normal reference,normal reference
+0/WELL-00002_20170405230000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12372,normal reference,normal reference
+0/WELL-00002_20170406040000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12315,normal reference,normal reference
+0/WELL-00002_20170406090000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,204,0,0,0,,,,,12235,normal reference,normal reference
+0/WELL-00002_20170406140000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12566,normal reference,normal reference
+0/WELL-00002_20170406190000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12578,normal reference,normal reference
+0/WELL-00002_20170610230108.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12389,normal reference,normal reference
+0/WELL-00002_20170611040011.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12426,normal reference,normal reference
+0/WELL-00002_20170611090000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12486,normal reference,normal reference
+0/WELL-00002_20170611140000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12475,normal reference,normal reference
+0/WELL-00002_20170611190000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12566,normal reference,normal reference
+0/WELL-00002_20170612000000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12543,normal reference,normal reference
+0/WELL-00002_20170612050057.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12438,normal reference,normal reference
+0/WELL-00002_20170612100022.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12483,normal reference,normal reference
+0/WELL-00002_20170612150022.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170612200000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12472,normal reference,normal reference
+0/WELL-00002_20170613010022.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12483,normal reference,normal reference
+0/WELL-00002_20170613060011.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12392,normal reference,normal reference
+0/WELL-00002_20170613110000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12532,normal reference,normal reference
+0/WELL-00002_20170613160000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12532,normal reference,normal reference
+0/WELL-00002_20170613210000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12429,normal reference,normal reference
+0/WELL-00002_20170614020000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12530,normal reference,normal reference
+0/WELL-00002_20170614070057.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12529,normal reference,normal reference
+0/WELL-00002_20170614120000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,144,0,0,0,,,,,8562,normal reference,normal reference
+0/WELL-00002_20170614170000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12486,normal reference,normal reference
+0/WELL-00002_20170614220200.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170615030032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170615080400.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170615130021.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170615180127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170615230149.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170616040043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170616090516.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,0,0,,,,,12241,normal reference,normal reference
+0/WELL-00002_20170616140211.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170616190349.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170617000127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170617050043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170617100221.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170617150149.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170617210127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,149,0,0,0,,,,,8881,normal reference,normal reference
+0/WELL-00002_20170618010105.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170618060105.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170618110600.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,0,0,,,,,12241,normal reference,normal reference
+0/WELL-00002_20170618160211.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170618210043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170619020032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170619070054.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170619120021.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170619170149.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170619220043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170620030505.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,0,0,,,,,12241,normal reference,normal reference
+0/WELL-00002_20170620080254.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170620130116.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170620180211.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,148,0,0,0,,,,,8821,normal reference,normal reference
+0/WELL-00002_20170620220109.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,149,0,0,0,,,,,8881,normal reference,normal reference
+0/WELL-00002_20170621020054.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170621070422.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12301,normal reference,normal reference
+0/WELL-00002_20170621120116.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170621170032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170621220054.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170622030105.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170622080043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170622130127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170622180316.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170622230305.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170623040021.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170623090032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170623140127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170623190211.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170624000032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170624050127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170624100021.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170624150054.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170624200211.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170625010200.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170625060243.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170625110032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170625160232.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12421,normal reference,normal reference
+0/WELL-00002_20170625210127.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170626020043.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170626070149.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170626120032.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170626170138.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12481,normal reference,normal reference
+0/WELL-00002_20170626220316.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12361,normal reference,normal reference
+0/WELL-00002_20170804200000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12506,normal reference,normal reference
+0/WELL-00002_20170805010000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170805060000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12344,normal reference,normal reference
+0/WELL-00002_20170805110000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,0,0,,,,,12344,normal reference,normal reference
+0/WELL-00002_20170805160000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170805210000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170806020000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12479,normal reference,normal reference
+0/WELL-00002_20170806070000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12560,normal reference,normal reference
+0/WELL-00002_20170806120000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12466,normal reference,normal reference
+0/WELL-00002_20170806170000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12493,normal reference,normal reference
+0/WELL-00002_20170806220000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12547,normal reference,normal reference
+0/WELL-00002_20170807030000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12425,normal reference,normal reference
+0/WELL-00002_20170807080000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,202,0,0,0,,,,,12088,normal reference,normal reference
+0/WELL-00002_20170807130000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12574,normal reference,normal reference
+0/WELL-00002_20170807180000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12560,normal reference,normal reference
+0/WELL-00002_20170807230000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12506,normal reference,normal reference
+0/WELL-00002_20170808040000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12560,normal reference,normal reference
+0/WELL-00002_20170808090000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12452,normal reference,normal reference
+0/WELL-00002_20170808140000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12574,normal reference,normal reference
+0/WELL-00002_20170808190026.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170809000000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12487,normal reference,normal reference
+0/WELL-00002_20170809050000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170809100000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170809150026.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12541,normal reference,normal reference
+0/WELL-00002_20170809200000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12433,normal reference,normal reference
+0/WELL-00002_20170810010026.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12514,normal reference,normal reference
+0/WELL-00002_20170810060000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12533,normal reference,normal reference
+0/WELL-00002_20170810110000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,191,0,0,0,,,,,11418,normal reference,normal reference
+0/WELL-00002_20170810160000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12547,normal reference,normal reference
+0/WELL-00002_20170810210000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,0,0,,,,,12412,normal reference,normal reference
+0/WELL-00002_20170811020000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12520,normal reference,normal reference
+0/WELL-00002_20170811070000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12466,normal reference,normal reference
+0/WELL-00002_20170811120000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,202,0,0,0,,,,,12075,normal reference,normal reference
+0/WELL-00002_20170811170000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12547,normal reference,normal reference
+0/WELL-00002_20170811220000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12506,normal reference,normal reference
+0/WELL-00002_20170812030000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12560,normal reference,normal reference
+0/WELL-00002_20170812080000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12520,normal reference,normal reference
+0/WELL-00002_20170812130000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,203,0,0,0,,,,,12142,normal reference,normal reference
+0/WELL-00002_20170812180000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,0,0,,,,,12439,normal reference,normal reference
+0/WELL-00002_20170812230000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12506,normal reference,normal reference
+0/WELL-00002_20170813040000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,0,0,,,,,12560,normal reference,normal reference
+0/WELL-00002_20170813090000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12520,normal reference,normal reference
+0/WELL-00002_20170813140000.parquet,WELL-00002,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,0,0,,,,,12528,normal reference,normal reference
+0/WELL-00004_20140806210033.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00004_20140806230129.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807010107.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807030137.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807050141.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807070055.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00004_20140807090112.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807110112.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,0,0,,,,,1681,normal reference,normal reference
+0/WELL-00004_20140807130038.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00004_20140807150311.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,27,0,0,0,,,,,1561,normal reference,normal reference
+0/WELL-00004_20140807170050.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+0/WELL-00004_20140807190042.parquet,WELL-00004,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1741,normal reference,normal reference
+6/WELL-00004_20171031171509.parquet,WELL-00004,6,train,2017-10-31 18:58:58,106,2629,secondary,60,30,1,False,False,2017-10-31 18:28:58,,False,False,False,False,False,False,0,0,0,0,0,,,,,0,too little history for any lead,short of W + H
+6/WELL-00004_20171031181500.parquet,WELL-00004,6,train,2017-10-31 19:37:06,106,1326,secondary,60,30,1,False,False,2017-10-31 19:07:06,,False,False,False,False,False,False,0,0,0,0,0,,,,,0,too little history for any lead,short of W + H
+6/WELL-00004_20171031184839.parquet,WELL-00004,6,train,2017-10-31 20:14:52,106,1573,secondary,60,30,1,False,False,2017-10-31 19:44:52,,False,False,False,False,False,False,0,0,0,0,0,,,,,0,too little history for any lead,short of W + H
+0/WELL-00005_20170331050014.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12468,,,,,12468,normal reference,normal reference
+0/WELL-00005_20170331100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12455,,,,,12455,normal reference,normal reference
+0/WELL-00005_20170331150000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12513,,,,,12513,normal reference,normal reference
+0/WELL-00005_20170331200112.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00005_20170401010000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12439,,,,,12439,normal reference,normal reference
+0/WELL-00005_20170401060000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12542,,,,,12542,normal reference,normal reference
+0/WELL-00005_20170401110141.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12451,,,,,12451,normal reference,normal reference
+0/WELL-00005_20170401160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12557,,,,,12557,normal reference,normal reference
+0/WELL-00005_20170401210156.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12451,,,,,12451,normal reference,normal reference
+0/WELL-00005_20170402020029.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12439,,,,,12439,normal reference,normal reference
+0/WELL-00005_20170402070043.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12482,,,,,12482,normal reference,normal reference
+0/WELL-00005_20170402120029.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12395,,,,,12395,normal reference,normal reference
+0/WELL-00005_20170402170043.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12453,,,,,12453,normal reference,normal reference
+0/WELL-00005_20170402220127.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12408,,,,,12408,normal reference,normal reference
+0/WELL-00005_20170403030000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12484,,,,,12484,normal reference,normal reference
+0/WELL-00005_20170403080000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12528,,,,,12528,normal reference,normal reference
+0/WELL-00005_20170403130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12513,,,,,12513,normal reference,normal reference
+0/WELL-00005_20170403180000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12484,,,,,12484,normal reference,normal reference
+0/WELL-00005_20170403230043.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00005_20170516040046.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5255,,,,,5255,normal reference,normal reference
+0/WELL-00005_20170516070038.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5341,,,,,5341,normal reference,normal reference
+0/WELL-00005_20170516100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5224,,,,,5224,normal reference,normal reference
+0/WELL-00005_20170516130007.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5247,,,,,5247,normal reference,normal reference
+0/WELL-00005_20170516160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5330,,,,,5330,normal reference,normal reference
+0/WELL-00005_20170516190038.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5278,,,,,5278,normal reference,normal reference
+0/WELL-00005_20170516220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5354,,,,,5354,normal reference,normal reference
+0/WELL-00005_20170812100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,86,0,86,5133,,,,,5133,normal reference,normal reference
+0/WELL-00005_20170812130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,85,0,85,5079,,,,,5079,normal reference,normal reference
+0/WELL-00005_20170812160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,83,0,83,4964,,,,,4964,normal reference,normal reference
+0/WELL-00005_20170812190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,86,0,86,5133,,,,,5133,normal reference,normal reference
+0/WELL-00005_20170812220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5365,,,,,5365,normal reference,normal reference
+0/WELL-00005_20170813010000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,87,0,87,5178,,,,,5178,normal reference,normal reference
+0/WELL-00005_20170813040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,86,0,86,5124,,,,,5124,normal reference,normal reference
+0/WELL-00005_20170813070000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5374,,,,,5374,normal reference,normal reference
+0/WELL-00005_20170813100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5258,,,,,5258,normal reference,normal reference
+0/WELL-00005_20170813130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5347,,,,,5347,normal reference,normal reference
+0/WELL-00005_20170813160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5293,,,,,5293,normal reference,normal reference
+0/WELL-00005_20170813190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5293,,,,,5293,normal reference,normal reference
+0/WELL-00005_20170813220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5356,,,,,5356,normal reference,normal reference
+0/WELL-00005_20170814010000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,87,0,87,5195,,,,,5195,normal reference,normal reference
+0/WELL-00005_20170814040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5285,,,,,5285,normal reference,normal reference
+0/WELL-00005_20170814070000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5320,,,,,5320,normal reference,normal reference
+0/WELL-00005_20170814100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,83,0,83,4946,,,,,4946,normal reference,normal reference
+0/WELL-00005_20170814130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5374,,,,,5374,normal reference,normal reference
+0/WELL-00005_20170814160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,85,0,85,5062,,,,,5062,normal reference,normal reference
+0/WELL-00005_20170814190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5347,,,,,5347,normal reference,normal reference
+0/WELL-00005_20170814220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,84,0,84,5017,,,,,5017,normal reference,normal reference
+0/WELL-00005_20170815040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5266,,,,,5266,normal reference,normal reference
+0/WELL-00005_20170815070000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5231,,,,,5231,normal reference,normal reference
+0/WELL-00005_20170815100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,86,0,86,5106,,,,,5106,normal reference,normal reference
+0/WELL-00005_20170815130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5267,,,,,5267,normal reference,normal reference
+0/WELL-00005_20170815160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5258,,,,,5258,normal reference,normal reference
+0/WELL-00005_20170815190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5302,,,,,5302,normal reference,normal reference
+0/WELL-00005_20170815220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5276,,,,,5276,normal reference,normal reference
+0/WELL-00005_20170816010000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5249,,,,,5249,normal reference,normal reference
+0/WELL-00005_20170816040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5383,,,,,5383,normal reference,normal reference
+0/WELL-00005_20170816070000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5311,,,,,5311,normal reference,normal reference
+0/WELL-00005_20170816100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5338,,,,,5338,normal reference,normal reference
+0/WELL-00005_20170816130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,85,0,85,5097,,,,,5097,normal reference,normal reference
+0/WELL-00005_20170816160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,87,0,87,5204,,,,,5204,normal reference,normal reference
+0/WELL-00005_20170816190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5347,,,,,5347,normal reference,normal reference
+0/WELL-00005_20170816220000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5383,,,,,5383,normal reference,normal reference
+0/WELL-00005_20170817010000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5347,,,,,5347,normal reference,normal reference
+0/WELL-00005_20170817040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,87,0,87,5213,,,,,5213,normal reference,normal reference
+0/WELL-00005_20170817070000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5374,,,,,5374,normal reference,normal reference
+0/WELL-00005_20170817100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5276,,,,,5276,normal reference,normal reference
+0/WELL-00005_20170817130000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5293,,,,,5293,normal reference,normal reference
+0/WELL-00005_20170817160000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,86,0,86,5160,,,,,5160,normal reference,normal reference
+0/WELL-00005_20170817190000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5249,,,,,5249,normal reference,normal reference
+0/WELL-00005_20170830050000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5377,,,,,5377,normal reference,normal reference
+0/WELL-00005_20170830080000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5282,,,,,5282,normal reference,normal reference
+0/WELL-00005_20170830110000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5274,,,,,5274,normal reference,normal reference
+0/WELL-00005_20170830140000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,90,0,90,5377,,,,,5377,normal reference,normal reference
+0/WELL-00005_20170830170000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,88,0,88,5266,,,,,5266,normal reference,normal reference
+0/WELL-00005_20170830200000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,89,0,89,5306,,,,,5306,normal reference,normal reference
+0/WELL-00005_20170910020004.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,29,1716,,,,,1716,normal reference,normal reference
+0/WELL-00005_20170910040000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,29,1732,,,,,1732,normal reference,normal reference
+0/WELL-00005_20170910060000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,30,1742,,,,,1742,normal reference,normal reference
+0/WELL-00005_20170910080000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,22,1316,,,,,1708,normal reference,normal reference
+0/WELL-00005_20170910100000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,29,0,29,1727,,,,,1727,normal reference,normal reference
+0/WELL-00005_20170910120000.parquet,WELL-00005,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,28,0,28,1668,,,,,1668,normal reference,normal reference
+0/WELL-00006_20170206210031.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170207020135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170207070124.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170207120228.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170207170042.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170207220207.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170208030124.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170208080053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170208130146.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170208180207.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170208230114.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170209040042.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170209090207.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170209140146.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170209190114.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170210000135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170221230000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170222040000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170222090000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12484,,,,,12484,normal reference,normal reference
+0/WELL-00006_20170222140000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00006_20170222190000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00006_20170223000000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12523,,,,,12523,normal reference,normal reference
+0/WELL-00006_20170223050000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170223100000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170223150000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00006_20170223200000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12497,,,,,12497,normal reference,normal reference
+0/WELL-00006_20170224010000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12433,,,,,12433,normal reference,normal reference
+0/WELL-00006_20170224060000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12471,,,,,12471,normal reference,normal reference
+0/WELL-00006_20170224110025.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170224160000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12502,,,,,12502,normal reference,normal reference
+0/WELL-00006_20170505200021.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170506010103.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170506060114.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170506110042.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170506160053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170506210103.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170507020249.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170507070124.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170507120135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170507170103.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170507220053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170508030021.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170508080031.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170508130053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170508180053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170508230053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170509040031.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170509090135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170509140042.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170509190135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170815050000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00006_20170815100000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12510,,,,,12510,normal reference,normal reference
+0/WELL-00006_20170815150000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12510,,,,,12510,normal reference,normal reference
+0/WELL-00006_20170815200000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170816010000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12368,,,,,12368,normal reference,normal reference
+0/WELL-00006_20170816060000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12394,,,,,12394,normal reference,normal reference
+0/WELL-00006_20170816110000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,204,0,204,12239,,,,,12239,normal reference,normal reference
+0/WELL-00006_20170816160000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170816210000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,205,12265,,,,,12265,normal reference,normal reference
+0/WELL-00006_20170817020000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170817070000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,204,0,204,12226,,,,,12226,normal reference,normal reference
+0/WELL-00006_20170817120000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00006_20170817170000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170817220000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12459,,,,,12459,normal reference,normal reference
+0/WELL-00006_20170818030000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12446,,,,,12446,normal reference,normal reference
+0/WELL-00006_20170818080000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170818130000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170818180000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,206,12330,,,,,12330,normal reference,normal reference
+0/WELL-00006_20170818230000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,205,0,205,12278,,,,,12278,normal reference,normal reference
+0/WELL-00006_20170819040000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,206,12330,,,,,12330,normal reference,normal reference
+0/WELL-00006_20170819090000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00006_20170819140000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12368,,,,,12368,normal reference,normal reference
+0/WELL-00006_20170819190000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12471,,,,,12471,normal reference,normal reference
+0/WELL-00006_20170820000000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,206,0,206,12355,,,,,12355,normal reference,normal reference
+0/WELL-00006_20170820050000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12562,,,,,12562,normal reference,normal reference
+0/WELL-00006_20170820100000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170820150000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12484,,,,,12484,normal reference,normal reference
+0/WELL-00006_20170820200000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12446,,,,,12446,normal reference,normal reference
+0/WELL-00006_20170821010000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170821060000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170821110000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12420,,,,,12420,normal reference,normal reference
+0/WELL-00006_20170821160000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12497,,,,,12497,normal reference,normal reference
+0/WELL-00006_20170821210000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12433,,,,,12433,normal reference,normal reference
+0/WELL-00006_20170822020000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12523,,,,,12523,normal reference,normal reference
+0/WELL-00006_20170822170000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170822220000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12484,,,,,12484,normal reference,normal reference
+0/WELL-00006_20170823030000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12575,,,,,12575,normal reference,normal reference
+0/WELL-00006_20170823080000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170823130000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12381,,,,,12381,normal reference,normal reference
+0/WELL-00006_20170823180000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170823230000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12536,,,,,12536,normal reference,normal reference
+0/WELL-00006_20170824040000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12433,,,,,12433,normal reference,normal reference
+0/WELL-00006_20170824090000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12549,,,,,12549,normal reference,normal reference
+0/WELL-00006_20170824140000.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12471,,,,,12471,normal reference,normal reference
+0/WELL-00006_20170824190135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170825000042.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170825050135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170825100249.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170825150135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170825200053.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+0/WELL-00006_20170826010207.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170826060135.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170826110103.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170826160103.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170826210114.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170827020218.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170827070114.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170827120321.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00006_20170827170146.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,209,0,209,12481,,,,,12481,normal reference,normal reference
+0/WELL-00006_20170827220218.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,208,0,208,12421,,,,,12421,normal reference,normal reference
+0/WELL-00006_20170828030343.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00006_20170828080311.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,207,0,207,12361,,,,,12361,normal reference,normal reference
+0/WELL-00006_20170828130031.parquet,WELL-00006,0,validation,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,210,0,210,12541,,,,,12541,normal reference,normal reference
+7/WELL-00006_20180618103000.parquet,WELL-00006,7,validation,2018-06-18 13:00:01,107,5401,secondary,60,30,1,True,True,2018-06-18 12:30:01,5,False,True,True,True,True,True,30,1,30,1,1,2018-06-18 12:31:00,2018-06-18 13:00:00,1741,1,1,eligible,off grid
+7/WELL-00006_20180620152903.parquet,WELL-00006,7,validation,2018-06-20 19:57:28,107,12505,secondary,60,30,1,True,True,2018-06-20 19:27:28,5,False,True,True,True,True,True,30,118,30,118,7048,2018-06-20 19:28:00,2018-06-20 19:57:00,1768,28,7048,eligible,off grid
+0/WELL-00007_20170801170000.parquet,WELL-00007,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1785,normal reference,normal reference
+0/WELL-00007_20170801190000.parquet,WELL-00007,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,30,0,0,0,,,,,1785,normal reference,normal reference
+9/WELL-00016_20150418132043.parquet,WELL-00016,9,validation,2015-04-18 14:29:56,109,553,secondary,60,30,1,False,False,2015-04-18 13:59:56,,False,False,False,False,False,False,0,0,0,0,0,,,,,0,too little history for any lead,short of W + H
+8/WELL-00019_20120601165020.parquet,WELL-00019,8,train,2012-06-02 22:23:31,108,102791,secondary,60,30,1,True,True,2012-06-02 21:53:31,4,False,False,True,True,True,False,30,1623,0,0,0,2012-06-02 21:54:00,2012-06-02 22:23:00,1771,31,97351,eligible,off grid
+8/WELL-00019_20141117190526.parquet,WELL-00019,8,train,2014-11-18 07:27:40,108,40934,secondary,60,30,1,True,True,2014-11-18 06:57:40,4,False,False,True,True,True,False,30,592,0,0,0,2014-11-18 06:58:00,2014-11-18 07:27:00,1780,40,35500,eligible,off grid
+8/WELL-00019_20150614025713.parquet,WELL-00019,8,train,2015-06-14 18:33:14,108,52561,secondary,60,30,1,True,True,2015-06-14 18:03:14,4,False,False,True,True,True,False,30,786,0,0,0,2015-06-14 18:04:00,2015-06-14 18:33:00,1754,14,47114,eligible,off grid
+0/WELL-00019_20170307235203.parquet,WELL-00019,0,train,,,,secondary,60,30,1,False,False,,,False,False,False,False,False,False,0,2237,0,0,0,,,,,134174,normal reference,normal reference
+8/WELL-00019_20210617032654.parquet,WELL-00019,8,train,2021-06-17 18:38:56,108,51122,secondary,60,30,1,True,True,2021-06-17 18:08:56,4,False,False,True,True,True,False,30,762,0,0,0,2021-06-17 18:09:00,2021-06-17 18:38:00,1796,56,45716,eligible,off grid
+9/WELL-00020_20131004225400.parquet,WELL-00020,9,train,2013-10-05 00:54:42,109,3642,secondary,60,30,1,False,False,2013-10-05 00:24:42,,False,False,True,True,True,True,1,0,1,0,0,2013-10-05 00:54:00,2013-10-05 00:54:00,42,42,0,eligible,short of W + H
+7/WELL-00021_20180611011218.parquet,WELL-00021,7,train,2018-06-11 07:04:06,107,17508,secondary,60,30,1,True,True,2018-06-11 06:34:06,5,False,True,True,True,True,True,30,202,30,202,12066,2018-06-11 06:35:00,2018-06-11 07:04:00,1746,6,12066,eligible,off grid
+7/WELL-00021_20190403013307.parquet,WELL-00021,7,train,2019-04-03 09:59:05,107,26758,secondary,60,30,1,True,True,2019-04-03 09:29:05,5,False,True,True,True,True,True,30,356,30,356,21305,2019-04-03 09:30:00,2019-04-03 09:59:00,1745,5,21305,eligible,off grid
+7/WELL-00023_20180826212652.parquet,WELL-00023,7,train,2018-08-27 07:11:00,107,31448,secondary,60,30,1,True,True,2018-08-27 06:41:00,2,True,False,True,True,True,False,30,434,0,0,0,2018-08-27 06:41:00,2018-08-27 07:10:00,1800,60,26040,eligible,eligible
+7/WELL-00023_20181014121654.parquet,WELL-00023,7,train,2018-10-15 07:26:20,107,65366,secondary,60,30,1,True,True,2018-10-15 06:56:20,3,False,False,True,True,True,False,30,1000,0,0,0,2018-10-15 06:57:00,2018-10-15 07:26:00,1760,20,59960,eligible,off grid
+7/WELL-00023_20181019115124.parquet,WELL-00023,7,train,2018-10-20 06:56:44,107,65120,secondary,60,30,1,True,True,2018-10-20 06:26:44,3,False,False,True,True,True,False,30,995,0,0,0,2018-10-20 06:27:00,2018-10-20 06:56:00,1784,44,59684,eligible,off grid
+7/WELL-00023_20181030045054.parquet,WELL-00023,7,train,2018-10-30 11:56:44,107,21950,secondary,60,30,1,True,True,2018-10-30 11:26:44,3,False,False,True,True,True,False,30,276,0,0,0,2018-10-30 11:27:00,2018-10-30 11:56:00,1784,44,16544,eligible,off grid
+7/WELL-00024_20160704180000.parquet,WELL-00024,7,train,2016-07-04 20:01:30,107,3690,secondary,60,30,1,False,False,2016-07-04 19:31:30,,False,False,True,True,True,False,2,0,0,0,0,2016-07-04 20:00:00,2016-07-04 20:01:00,90,30,0,eligible,short of W + H
+7/WELL-00024_20160708024918.parquet,WELL-00024,7,train,2016-07-08 04:57:23,107,4085,secondary,60,30,1,False,False,2016-07-08 04:27:23,,False,False,True,True,True,True,8,0,8,0,0,2016-07-08 04:50:00,2016-07-08 04:57:00,443,23,0,eligible,short of W + H
+7/WELL-00024_20160712123044.parquet,WELL-00024,7,train,2016-07-12 20:38:47,107,25683,secondary,60,30,1,True,True,2016-07-12 20:08:47,5,False,True,True,True,True,True,30,338,30,338,20267,2016-07-12 20:09:00,2016-07-12 20:38:00,1787,47,20267,eligible,off grid
+7/WELL-00024_20160720230624.parquet,WELL-00024,7,train,2016-07-21 11:44:18,107,41874,secondary,60,30,1,True,True,2016-07-21 11:14:18,5,False,True,True,True,True,True,30,608,30,608,36438,2016-07-21 11:15:00,2016-07-21 11:44:00,1758,18,36438,eligible,off grid
+7/WELL-00024_20160722105543.parquet,WELL-00024,7,train,2016-07-22 20:56:59,107,32476,secondary,60,30,1,True,True,2016-07-22 20:26:59,5,False,True,True,True,True,True,30,451,30,451,27059,2016-07-22 20:27:00,2016-07-22 20:56:00,1799,59,27059,eligible,off grid
+7/WELL-00024_20160729172014.parquet,WELL-00024,7,train,2016-07-29 23:01:27,107,16873,secondary,60,30,1,True,True,2016-07-29 22:31:27,5,False,True,True,True,True,True,30,191,30,191,11427,2016-07-29 22:32:00,2016-07-29 23:01:00,1767,27,11427,eligible,off grid
+7/WELL-00024_20160802001614.parquet,WELL-00024,7,train,2016-08-02 03:09:57,107,6823,secondary,60,30,1,True,True,2016-08-02 02:39:57,5,False,True,True,True,True,True,30,23,30,23,1377,2016-08-02 02:40:00,2016-08-02 03:09:00,1797,57,1377,eligible,off grid
+7/WELL-00024_20160810123500.parquet,WELL-00024,7,train,2016-08-10 14:35:34,107,3634,secondary,60,30,1,False,False,2016-08-10 14:05:34,,False,False,True,True,True,True,1,0,1,0,0,2016-08-10 14:35:00,2016-08-10 14:35:00,34,34,0,eligible,short of W + H
+7/WELL-00024_20160825100303.parquet,WELL-00024,7,train,2016-08-25 21:02:59,107,35996,secondary,60,30,1,True,True,2016-08-25 20:32:59,5,False,True,True,True,True,True,30,509,30,509,30539,2016-08-25 20:33:00,2016-08-25 21:02:00,1799,59,30539,eligible,off grid
+7/WELL-00024_20160828150330.parquet,WELL-00024,7,train,2016-08-28 18:01:31,107,7081,secondary,60,30,1,True,True,2016-08-28 17:31:31,5,False,True,True,True,True,True,30,28,30,28,1651,2016-08-28 17:32:00,2016-08-28 18:01:00,1771,31,1651,eligible,off grid
+7/WELL-00024_20160830190958.parquet,WELL-00024,7,train,2016-08-30 22:04:05,107,6847,secondary,60,30,1,True,True,2016-08-30 21:34:05,5,False,True,True,True,True,True,30,25,30,25,1445,2016-08-30 21:35:00,2016-08-30 22:04:00,1745,5,1445,eligible,off grid
+7/WELL-00024_20160906211412.parquet,WELL-00024,7,train,2016-09-07 00:00:50,107,6398,secondary,60,30,1,True,True,2016-09-06 23:30:50,5,False,True,True,True,True,True,30,16,30,16,950,2016-09-06 23:31:00,2016-09-07 00:00:00,1790,50,950,eligible,off grid
+7/WELL-00024_20160909220000.parquet,WELL-00024,7,train,2016-09-10 17:59:22,107,68362,secondary,60,30,1,True,True,2016-09-10 17:29:22,5,False,True,True,True,True,True,30,1050,30,1050,62962,2016-09-10 17:30:00,2016-09-10 17:59:00,1762,22,62962,eligible,off grid
+7/WELL-00024_20160911063934.parquet,WELL-00024,7,train,2016-09-11 08:10:55,107,1881,secondary,60,30,1,False,False,2016-09-11 07:40:55,,False,False,False,False,False,False,0,0,0,0,0,,,,,0,too little history for any lead,short of W + H
+7/WELL-00024_20160920153331.parquet,WELL-00024,7,train,2016-09-20 18:20:35,107,6424,secondary,60,30,1,True,True,2016-09-20 17:50:35,5,False,True,True,True,True,True,30,17,30,17,995,2016-09-20 17:51:00,2016-09-20 18:20:00,1775,35,995,eligible,off grid
+7/WELL-00024_20160923141645.parquet,WELL-00024,7,train,2016-09-23 16:59:36,107,6171,secondary,60,30,1,True,True,2016-09-23 16:29:36,5,False,True,True,True,True,True,30,13,30,13,756,2016-09-23 16:30:00,2016-09-23 16:59:00,1776,36,756,eligible,off grid
+7/WELL-00024_20160926072123.parquet,WELL-00024,7,train,2016-09-26 10:46:50,107,8727,secondary,60,30,1,True,True,2016-09-26 10:16:50,5,False,True,True,True,True,True,30,55,30,55,3290,2016-09-26 10:17:00,2016-09-26 10:46:00,1790,50,3290,eligible,off grid
+7/WELL-00024_20161001112049.parquet,WELL-00024,7,train,2016-10-01 17:31:12,107,18623,secondary,60,30,1,True,True,2016-10-01 17:01:12,5,False,True,True,True,True,True,30,221,30,221,13212,2016-10-01 17:02:00,2016-10-01 17:31:00,1752,12,13212,eligible,off grid
+7/WELL-00024_20161026065657.parquet,WELL-00024,7,train,2016-10-26 14:17:09,107,22812,secondary,60,30,1,True,True,2016-10-26 13:47:09,5,False,True,True,True,True,True,30,241,30,240,14349,2016-10-26 13:48:00,2016-10-26 14:17:00,1749,9,14409,eligible,off grid
+8/WELL-00025_20200629194141.parquet,WELL-00025,8,train,2020-06-30 20:30:57,108,85756,secondary,60,30,1,True,True,2020-06-30 20:00:57,3,False,False,True,True,True,False,30,1339,0,0,0,2020-06-30 20:01:00,2020-06-30 20:30:00,1797,57,80337,eligible,off grid
+8/WELL-00026_20160601130000.parquet,WELL-00026,8,train,2016-06-01 19:58:20,108,21500,secondary,60,30,1,True,True,2016-06-01 19:28:20,3,False,False,True,True,True,False,30,269,0,0,0,2016-06-01 19:29:00,2016-06-01 19:58:00,1760,20,16100,eligible,off grid
+8/WELL-00026_20170207230000.parquet,WELL-00026,8,train,2017-02-09 12:05:35,108,129935,secondary,60,30,1,True,True,2017-02-09 11:35:35,3,False,False,True,True,True,False,30,2076,0,0,0,2017-02-09 11:36:00,2017-02-09 12:05:00,1775,35,124535,eligible,off grid
+8/WELL-00026_20170608230000.parquet,WELL-00026,8,train,2017-06-11 17:05:03,108,234303,secondary,60,30,1,True,True,2017-06-11 16:35:03,3,False,False,True,True,True,False,30,3816,0,0,0,2017-06-11 16:36:00,2017-06-11 17:05:00,1743,3,228903,eligible,off grid
+8/WELL-00027_20230918170106.parquet,WELL-00027,8,train,2023-09-19 07:38:48,108,49062,secondary,60,30,1,True,True,2023-09-19 07:08:48,4,False,False,True,True,True,False,30,727,0,0,0,2023-09-19 07:09:00,2023-09-19 07:38:00,1788,48,43608,eligible,off grid
+8/WELL-00029_20201020231724.parquet,WELL-00029,8,train,2020-10-21 16:10:48,108,57204,secondary,60,30,1,True,True,2020-10-21 15:40:48,5,False,True,True,True,True,True,30,792,30,792,47476,2020-10-21 15:41:00,2020-10-21 16:10:00,1788,48,47476,eligible,off grid
+8/WELL-00030_20141108012623.parquet,WELL-00030,8,validation,2014-11-08 11:08:37,108,31334,secondary,60,30,1,True,True,2014-11-08 10:38:37,5,False,True,True,True,True,True,30,432,30,432,25897,2014-11-08 10:39:00,2014-11-08 11:08:00,1777,37,25897,eligible,off grid
+8/WELL-00031_20140403170404.parquet,WELL-00031,8,train,2014-04-04 01:16:46,108,25962,secondary,60,30,1,True,True,2014-04-04 00:46:46,3,False,False,True,True,True,False,30,342,0,0,0,2014-04-04 00:47:00,2014-04-04 01:16:00,1786,46,20506,eligible,off grid
+8/WELL-00032_20110830235321.parquet,WELL-00032,8,validation,2011-08-31 10:56:04,108,36163,secondary,60,30,1,True,True,2011-08-31 10:26:04,4,False,False,True,True,True,False,30,513,0,0,0,2011-08-31 10:27:00,2011-08-31 10:56:00,1744,4,30724,eligible,off grid
+9/WELL-00037_20181011071238.parquet,WELL-00037,9,train,2018-10-11 13:01:30,109,17332,secondary,60,30,1,True,True,2018-10-11 12:31:30,4,False,False,True,True,True,False,30,199,0,0,0,2018-10-11 12:32:00,2018-10-11 13:01:00,1770,30,11910,eligible,off grid
+9/WELL-00037_20181013022427.parquet,WELL-00037,9,train,2018-10-13 07:19:40,109,14113,secondary,60,30,1,True,True,2018-10-13 06:49:40,4,False,False,True,True,True,False,30,145,0,0,0,2018-10-13 06:50:00,2018-10-13 07:19:00,1780,40,8680,eligible,off grid
+9/WELL-00040_20181013160242.parquet,WELL-00040,9,train,2018-10-13 21:59:27,109,17805,secondary,60,30,1,True,True,2018-10-13 21:29:27,5,False,True,True,True,True,True,30,207,30,207,12387,2018-10-13 21:30:00,2018-10-13 21:59:00,1767,27,12387,eligible,off grid
+9/WELL-00041_20181013160201.parquet,WELL-00041,9,train,2018-10-13 22:00:28,109,17907,secondary,60,30,1,True,True,2018-10-13 21:30:28,5,False,True,True,True,True,True,30,208,30,208,12448,2018-10-13 21:31:00,2018-10-13 22:00:00,1768,28,12448,eligible,off grid
+9/WELL-00042_20141217142745.parquet,WELL-00042,9,train,2014-12-17 20:29:17,109,18092,secondary,60,30,1,True,True,2014-12-17 19:59:17,5,False,True,True,True,True,True,30,212,30,212,12677,2014-12-17 20:00:00,2014-12-17 20:29:00,1757,17,12677,eligible,off grid
+9/WELL-00042_20141218004109.parquet,WELL-00042,9,train,2014-12-18 02:57:29,109,4580,secondary,60,30,1,False,False,2014-12-18 02:27:29,,False,False,True,True,True,True,16,0,16,0,0,2014-12-18 02:42:00,2014-12-18 02:57:00,929,29,0,eligible,short of W + H
+9/WELL-00042_20141218051903.parquet,WELL-00042,9,train,2014-12-18 08:06:28,109,6445,secondary,60,30,1,True,True,2014-12-18 07:36:28,5,False,True,True,True,True,True,30,17,30,17,988,2014-12-18 07:37:00,2014-12-18 08:06:00,1768,28,988,eligible,off grid
+9/WELL-00042_20141221190219.parquet,WELL-00042,9,train,2014-12-22 00:02:32,109,14413,secondary,60,30,1,True,True,2014-12-21 23:32:32,5,False,True,True,True,True,True,30,150,30,150,8972,2014-12-21 23:33:00,2014-12-22 00:02:00,1772,32,8972,eligible,off grid
+9/WELL-00042_20141222024535.parquet,WELL-00042,9,train,2014-12-22 05:25:36,109,6001,secondary,60,30,1,True,True,2014-12-22 04:55:36,5,False,True,True,True,True,True,30,10,30,10,576,2014-12-22 04:56:00,2014-12-22 05:25:00,1776,36,576,eligible,off grid

@@ -1,0 +1,28 @@
+configuration,window_min,horizon_min,stride_min,folder,reason,events
+main,30,15,1,6,eligible,4
+main,30,15,1,6,too little history for any lead,2
+main,30,15,1,7,eligible,28
+main,30,15,1,8,eligible,13
+main,30,15,1,9,eligible,10
+main,30,15,1,9,too little history for any lead,1
+main,30,15,5,6,eligible,4
+main,30,15,5,6,too little history for any lead,2
+main,30,15,5,7,eligible,28
+main,30,15,5,8,eligible,13
+main,30,15,5,9,eligible,10
+main,30,15,5,9,too little history for any lead,1
+secondary,60,30,1,6,eligible,3
+secondary,60,30,1,6,too little history for any lead,3
+secondary,60,30,1,7,eligible,27
+secondary,60,30,1,7,too little history for any lead,1
+secondary,60,30,1,8,eligible,13
+secondary,60,30,1,9,eligible,10
+secondary,60,30,1,9,too little history for any lead,1
+secondary,60,30,5,6,eligible,3
+secondary,60,30,5,6,too little history for any lead,3
+secondary,60,30,5,7,eligible,27
+secondary,60,30,5,7,too little history for any lead,1
+secondary,60,30,5,8,eligible,13
+secondary,60,30,5,9,eligible,9
+secondary,60,30,5,9,no scheduled time with enough history,1
+secondary,60,30,5,9,too little history for any lead,1

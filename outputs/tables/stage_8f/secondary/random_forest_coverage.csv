@@ -1,0 +1,85 @@
+well,method,calibration_origins,calibration_hours,evaluation_origins,monitored_events,normal_hours,status
+WELL-00001,RF-A,241,4.00027777778,16758,1,277.840833333,ok
+WELL-00001,RF-B,241,4.00027777778,13916,1,230.476388889,ok
+WELL-00001,RF-C,241,4.00027777778,13916,1,230.476388889,ok
+WELL-00002,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00002,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00002,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00004,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00004,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00004,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00005,RF-A,241,4.01333333333,6291,0,104.2125,ok
+WELL-00005,RF-B,241,4.01333333333,4101,0,67.7125,ok
+WELL-00005,RF-C,241,4.01333333333,4101,0,67.7125,ok
+WELL-00006,RF-A,240,4,19752,2,327.360833333,ok
+WELL-00006,RF-B,240,4,16164,1,267.608055556,ok
+WELL-00006,RF-C,240,4,16164,1,267.608055556,ok
+WELL-00007,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00007,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00007,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00009,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00009,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00009,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00010,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00010,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00010,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00011,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00011,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00011,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00012,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00012,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00012,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00013,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00013,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00013,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00016,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00016,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00016,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00019,RF-A,240,4,5550,4,90.4597222222,ok
+WELL-00019,RF-B,240,4,5430,4,88.4597222222,ok
+WELL-00019,RF-C,240,4,5430,4,88.4597222222,ok
+WELL-00020,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00020,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00020,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00021,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00021,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00021,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00023,RF-A,240,4,2285,4,36.33,ok
+WELL-00023,RF-B,240,4,2195,4,34.83,ok
+WELL-00023,RF-C,240,4,2195,4,34.83,ok
+WELL-00024,RF-A,240,4,3448,14,51.3711111111,ok
+WELL-00024,RF-B,240,4,3086,8,47.4572222222,ok
+WELL-00024,RF-C,240,4,3086,8,47.4572222222,ok
+WELL-00025,RF-A,240,4,919,1,14.8158333333,ok
+WELL-00025,RF-B,240,4,919,1,14.8158333333,ok
+WELL-00025,RF-C,240,4,919,1,14.8158333333,ok
+WELL-00026,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00026,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00026,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00027,RF-A,240,4,307,1,4.61333333333,ok
+WELL-00027,RF-B,240,4,307,1,4.61333333333,ok
+WELL-00027,RF-C,240,4,307,1,4.61333333333,ok
+WELL-00029,RF-A,240,4,342,1,5.18777777778,ok
+WELL-00029,RF-B,240,4,312,1,4.68777777778,ok
+WELL-00029,RF-C,240,4,312,1,4.68777777778,ok
+WELL-00030,RF-A,240,4,12,1,0,ok
+WELL-00030,RF-B,240,4,12,1,0,ok
+WELL-00030,RF-C,240,4,12,1,0,ok
+WELL-00031,RF-A,240,4,0,0,0,insufficient feature-complete calibration or evaluation
+WELL-00031,RF-B,240,4,0,0,0,insufficient feature-complete calibration or evaluation
+WELL-00031,RF-C,240,4,0,0,0,insufficient feature-complete calibration or evaluation
+WELL-00032,RF-A,240,4,93,1,1.03444444444,ok
+WELL-00032,RF-B,240,4,93,1,1.03444444444,ok
+WELL-00032,RF-C,240,4,93,1,1.03444444444,ok
+WELL-00037,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00037,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00037,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00040,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00040,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00040,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00041,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00041,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00041,RF-C,,,,,,no approved Stage 8F-D calibration period
+WELL-00042,RF-A,,,,,,no approved Stage 8F-D calibration period
+WELL-00042,RF-B,,,,,,no approved Stage 8F-D calibration period
+WELL-00042,RF-C,,,,,,no approved Stage 8F-D calibration period

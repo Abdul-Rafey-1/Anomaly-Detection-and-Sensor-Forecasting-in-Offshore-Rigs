@@ -1,0 +1,15 @@
+method,metric,direction,lower95,upper95,defined_replicates,undefined_replicates
+RF-B,ap,secondary minus main; target changes,0.000223103722929,0.0288831536271,2000,0
+RF-B,ap_lift,secondary minus main; target changes,-0.924938318451,0.572653886885,2000,0
+RF-B,event_recall,secondary minus main; target changes,-0.259444444444,0.434850543478,2000,0
+RF-B,coverage_adjusted_recall,secondary minus main; target changes,-0.0784442724458,0.217411067194,2000,0
+RF-B,false_per_hour,secondary minus main; target changes,-0.950111517265,-0.000989107552253,2000,0
+RF-B,normal_flag_fraction,secondary minus main; target changes,-0.144143665595,0.161823424679,2000,0
+RF-B,median_lead_s,secondary minus main; target changes,-114,12,1508,492
+Zup,ap,secondary minus main; target changes,0.000491314460309,0.0162430687416,2000,0
+Zup,ap_lift,secondary minus main; target changes,-1.06731706346,0.217871339211,2000,0
+Zup,event_recall,secondary minus main; target changes,-0.277777777778,0.125,2000,0
+Zup,coverage_adjusted_recall,secondary minus main; target changes,-0.111111111111,0.0400416666667,2000,0
+Zup,false_per_hour,secondary minus main; target changes,-0.392115543837,0.0319012874894,2000,0
+Zup,normal_flag_fraction,secondary minus main; target changes,-0.00711372470436,0.072670292483,2000,0
+Zup,median_lead_s,secondary minus main; target changes,392,1250,1851,149

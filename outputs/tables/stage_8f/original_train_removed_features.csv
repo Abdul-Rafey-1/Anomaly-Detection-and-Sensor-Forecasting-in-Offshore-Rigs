@@ -1,0 +1,76 @@
+method,candidate,retained,rho,n,wells,near_duplicate,reason
+raw,P-TPT_latest,P-TPT_mean,0.997252449884,3542,17,True,Single endpoint sensitive to noise
+raw,P-TPT_ewma,P-TPT_mean,0.99918003369,3542,17,True,Second level summary with smoothing choice
+raw,P-TPT_net,P-TPT_slope,0.937071823079,3542,17,False,Endpoint change uses only two values
+raw,P-TPT_range,P-TPT_sd,0.983817022828,3542,17,True,Extreme-sensitive spread
+raw,P-TPT_recent10,P-TPT_recent,0.934908211078,3542,17,False,Keep one recent contrast for a shorter response time
+raw,T-TPT_latest,T-TPT_mean,0.99341307297,3610,17,True,Single endpoint sensitive to noise
+raw,T-TPT_ewma,T-TPT_mean,0.997721911352,3610,17,True,Second level summary with smoothing choice
+raw,T-TPT_net,T-TPT_slope,0.914745062937,3610,17,False,Endpoint change uses only two values
+raw,T-TPT_range,T-TPT_sd,0.989119260519,3610,17,True,Extreme-sensitive spread
+raw,T-TPT_recent10,T-TPT_recent,0.901393826291,3610,17,False,Keep one recent contrast for a shorter response time
+raw,P-ANULAR_latest,P-ANULAR_mean,0.999300675503,3485,13,True,Single endpoint sensitive to noise
+raw,P-ANULAR_ewma,P-ANULAR_mean,0.999750085343,3485,13,True,Second level summary with smoothing choice
+raw,P-ANULAR_net,P-ANULAR_slope,0.955134213981,3485,13,True,Endpoint change uses only two values
+raw,P-ANULAR_range,P-ANULAR_sd,0.977410584947,3485,13,True,Extreme-sensitive spread
+raw,P-ANULAR_recent10,P-ANULAR_recent,0.960269958987,3485,13,True,Keep one recent contrast for a shorter response time
+raw,P-MON-CKP_latest,P-MON-CKP_mean,0.992050210364,2160,18,True,Single endpoint sensitive to noise
+raw,P-MON-CKP_ewma,P-MON-CKP_mean,0.998314590593,2160,18,True,Second level summary with smoothing choice
+raw,P-MON-CKP_net,P-MON-CKP_slope,0.511118664777,2160,18,False,Endpoint change uses only two values
+raw,P-MON-CKP_range,P-MON-CKP_sd,0.992090147182,2160,18,True,Extreme-sensitive spread
+raw,P-MON-CKP_recent10,P-MON-CKP_recent,0.625612193037,2160,18,False,Keep one recent contrast for a shorter response time
+raw,P-JUS-CKGL_latest,P-JUS-CKGL_mean,0.998781416118,2091,16,True,Single endpoint sensitive to noise
+raw,P-JUS-CKGL_ewma,P-JUS-CKGL_mean,0.99943531112,2091,16,True,Second level summary with smoothing choice
+raw,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.75619904041,2091,16,False,Endpoint change uses only two values
+raw,P-JUS-CKGL_range,P-JUS-CKGL_sd,0.996927527417,2091,16,True,Extreme-sensitive spread
+raw,P-JUS-CKGL_recent10,P-JUS-CKGL_recent,0.841137391997,2091,16,False,Keep one recent contrast for a shorter response time
+fixed,P-TPT_latest,P-TPT_mean,0.997202212711,3321,11,True,Single endpoint sensitive to noise
+fixed,P-TPT_ewma,P-TPT_mean,0.999000159486,3321,11,True,Second level summary with smoothing choice
+fixed,P-TPT_net,P-TPT_slope,0.946050440428,3321,11,False,Endpoint change uses only two values
+fixed,P-TPT_range,P-TPT_sd,0.979064412761,3321,11,True,Extreme-sensitive spread
+fixed,P-TPT_recent10,P-TPT_recent,0.952516402948,3321,11,True,Keep one recent contrast for a shorter response time
+fixed,T-TPT_latest,T-TPT_mean,0.988120295209,3475,12,True,Single endpoint sensitive to noise
+fixed,T-TPT_ewma,T-TPT_mean,0.996159021298,3475,12,True,Second level summary with smoothing choice
+fixed,T-TPT_net,T-TPT_slope,0.911407279337,3475,12,False,Endpoint change uses only two values
+fixed,T-TPT_range,T-TPT_sd,0.987552350092,3475,12,True,Extreme-sensitive spread
+fixed,T-TPT_recent10,T-TPT_recent,0.913389248577,3475,12,False,Keep one recent contrast for a shorter response time
+fixed,P-ANULAR_latest,P-ANULAR_mean,0.999515623574,3472,12,True,Single endpoint sensitive to noise
+fixed,P-ANULAR_ewma,P-ANULAR_mean,0.999821590684,3472,12,True,Second level summary with smoothing choice
+fixed,P-ANULAR_net,P-ANULAR_slope,0.957221662337,3472,12,True,Endpoint change uses only two values
+fixed,P-ANULAR_range,P-ANULAR_sd,0.963774077466,3472,12,True,Extreme-sensitive spread
+fixed,P-ANULAR_recent10,P-ANULAR_recent,0.963441351347,3472,12,True,Keep one recent contrast for a shorter response time
+fixed,P-MON-CKP_latest,P-MON-CKP_mean,0.969490566271,2142,17,True,Single endpoint sensitive to noise
+fixed,P-MON-CKP_ewma,P-MON-CKP_mean,0.995488895954,2142,17,True,Second level summary with smoothing choice
+fixed,P-MON-CKP_net,P-MON-CKP_slope,0.569296983071,2142,17,False,Endpoint change uses only two values
+fixed,P-MON-CKP_range,P-MON-CKP_sd,0.986558271723,2142,17,True,Extreme-sensitive spread
+fixed,P-MON-CKP_recent10,P-MON-CKP_recent,0.725108689457,2142,17,False,Keep one recent contrast for a shorter response time
+fixed,P-JUS-CKGL_latest,P-JUS-CKGL_mean,0.998248097538,2075,15,True,Single endpoint sensitive to noise
+fixed,P-JUS-CKGL_ewma,P-JUS-CKGL_mean,0.999568882226,2075,15,True,Second level summary with smoothing choice
+fixed,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.906451492404,2075,15,False,Endpoint change uses only two values
+fixed,P-JUS-CKGL_range,P-JUS-CKGL_sd,0.989470322123,2075,15,True,Extreme-sensitive spread
+fixed,P-JUS-CKGL_recent10,P-JUS-CKGL_recent,0.939668450988,2075,15,False,Keep one recent contrast for a shorter response time
+trailing,P-TPT_latest,P-TPT_mean,0.868513371592,3028,12,False,Single endpoint sensitive to noise
+trailing,P-TPT_ewma,P-TPT_mean,0.957821242812,3028,12,True,Second level summary with smoothing choice
+trailing,P-TPT_net,P-TPT_slope,0.924044159732,3028,12,False,Endpoint change uses only two values
+trailing,P-TPT_range,P-TPT_sd,0.943934602305,3028,12,False,Extreme-sensitive spread
+trailing,P-TPT_recent10,P-TPT_recent,0.937944609098,3028,12,False,Keep one recent contrast for a shorter response time
+trailing,T-TPT_latest,T-TPT_mean,0.864278592886,2957,12,False,Single endpoint sensitive to noise
+trailing,T-TPT_ewma,T-TPT_mean,0.958613801177,2957,12,True,Second level summary with smoothing choice
+trailing,T-TPT_net,T-TPT_slope,0.916440645422,2957,12,False,Endpoint change uses only two values
+trailing,T-TPT_range,T-TPT_sd,0.962102140964,2957,12,True,Extreme-sensitive spread
+trailing,T-TPT_recent10,T-TPT_recent,0.931024211461,2957,12,False,Keep one recent contrast for a shorter response time
+trailing,P-ANULAR_latest,P-ANULAR_mean,0.940190461852,2852,12,False,Single endpoint sensitive to noise
+trailing,P-ANULAR_ewma,P-ANULAR_mean,0.982150515939,2852,12,True,Second level summary with smoothing choice
+trailing,P-ANULAR_net,P-ANULAR_slope,0.944130463617,2852,12,False,Endpoint change uses only two values
+trailing,P-ANULAR_range,P-ANULAR_sd,0.943794665178,2852,12,False,Extreme-sensitive spread
+trailing,P-ANULAR_recent10,P-ANULAR_recent,0.952092241524,2852,12,True,Keep one recent contrast for a shorter response time
+trailing,P-MON-CKP_latest,P-MON-CKP_mean,0.520642246882,1926,17,False,Single endpoint sensitive to noise
+trailing,P-MON-CKP_ewma,P-MON-CKP_mean,0.876408732634,1926,17,False,Second level summary with smoothing choice
+trailing,P-MON-CKP_net,P-MON-CKP_slope,0.604277642214,1926,17,False,Endpoint change uses only two values
+trailing,P-MON-CKP_range,P-MON-CKP_sd,0.909720302637,1926,17,False,Extreme-sensitive spread
+trailing,P-MON-CKP_recent10,P-MON-CKP_recent,0.737614358314,1926,17,False,Keep one recent contrast for a shorter response time
+trailing,P-JUS-CKGL_latest,P-JUS-CKGL_mean,0.945547017835,1750,15,False,Single endpoint sensitive to noise
+trailing,P-JUS-CKGL_ewma,P-JUS-CKGL_mean,0.981362785658,1750,15,True,Second level summary with smoothing choice
+trailing,P-JUS-CKGL_net,P-JUS-CKGL_slope,0.935523726008,1750,15,False,Endpoint change uses only two values
+trailing,P-JUS-CKGL_range,P-JUS-CKGL_sd,0.865710556323,1750,15,False,Extreme-sensitive spread
+trailing,P-JUS-CKGL_recent10,P-JUS-CKGL_recent,0.952817316146,1750,15,True,Keep one recent contrast for a shorter response time

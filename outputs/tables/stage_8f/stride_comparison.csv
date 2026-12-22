@@ -1,0 +1,5 @@
+configuration,window_min,horizon_min,stride_min,folder,recordings,previous,previous_wells,full_duration,exact_native,exact_grid,native_within,label_grid,events,event_wells,lost,loss_fraction,all_five_events,all_five_wells,all_five_positives,all_five_negatives,all_five_hours,positives,negatives,origins,negative_per_positive,normal_hours,monitored_wells,shared_input_pct,median_max_lead_s
+main,30,15,1,all,569,58,21,53,53,1,55,55,55,20,3,0.051724137931,33,10,481,73342,1219.06194444,809,145053,145862,179.299134734,2411.0275,22,96.6666666667,871
+main,30,15,5,all,569,58,21,53,53,0,55,55,55,20,3,0.051724137931,33,10,97,14720,1212.69527778,162,29102,29264,179.641975309,2396.06083333,22,83.3333333333,719
+secondary,60,30,1,all,569,58,21,48,48,1,53,53,53,19,5,0.0862068965517,32,10,866,59046,980.830555556,1468,119730,121198,81.5599455041,1989.01916667,21,98.3333333333,1770
+secondary,60,30,5,all,569,58,21,48,48,0,53,52,52,18,6,0.103448275862,31,9,174,11860,974.580555556,295,24036,24331,81.4779661017,1974.16916667,21,91.6666666667,1608

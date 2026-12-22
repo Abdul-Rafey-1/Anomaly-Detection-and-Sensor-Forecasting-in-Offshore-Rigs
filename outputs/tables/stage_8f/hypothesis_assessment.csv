@@ -1,0 +1,7 @@
+hypothesis,claim,assessment,reason
+1,Longer histories capture more useful gradual precursors,inconclusive,No isolated controlled history-length comparison at 15 minutes; some slower variation exists but warnings remain weak
+2,Restricting mechanisms improves precursor consistency,inconclusive,"Scope, sampling, lead and calibration all changed; class-8 variability replicated descriptively but several classes lack evaluated coverage"
+3,Per-well normalization reduces operating-level differences,supported,Matched normal rank separation decreased for all S5 sensors in 8F-B; does not establish predictive benefit
+4,Per-well calibration improves alarm transfer,unsupported,All physical methods and forests violated at least one subsequent evaluation limit; no controlled global-vs-local superiority established
+5,Statistical baselines are competitive,partially supported,Zup warns on more shared events than any RF but fails alarm limits; no method establishes reliable deployment
+6,Forecast residuals add predictive information,unsupported,RF-B AP rises slightly but recall declines and false-alarm burden rises on controlled common training and evaluation
