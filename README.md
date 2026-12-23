@@ -10,6 +10,17 @@ The report distinguishes the earlier supplementary test results from repeatedly 
 
 A university time-series project using Petrobras 3W. Phase 1 inventories the local recordings, examines signal quality and measures how much labelled normal history precedes each fault. See [the Phase 1 report](docs/PHASE_01_REPORT.md), [status](docs/PROJECT_STATUS.md) and [project plan](docs/PROJECT_PLAN.md).
 
+## Launch the presentation dashboard
+
+From the repository root in PowerShell, using the project environment:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
+```
+
+Open http://localhost:8501. The dashboard reads the saved tables, reports and figures. It can run without the Petrobras dataset or fitted models.
+
 ## Run Phase 1
 
 From the repository root in PowerShell, with Python 3.14 and the original dataset under `dataset/<class>/*.parquet`:
@@ -32,7 +43,7 @@ to inspect the results.
 
 - `src/` contains the selective loader, audit and chart code.
 - `outputs/tables/` holds the recording inventory, schema, sensor and label counts and forecasting eligibility. `outputs/figures/` holds presentation PNGs.
-- `data/processed/` contains the individual Phase 2 recordings. `models/` and `dashboard/` are reserved for later phases.
+- `data/processed/` contains individual Phase 2 recordings. `models/` holds local model artifacts and `dashboard/` contains the Streamlit presentation.
 - `docs/` contains findings, decisions and status.
 
 Data attribution: Petrobras 3W Dataset, distributed under CC BY 4.0. Keep the original dataset and its licence locally. [Petrobras 3W](https://github.com/petrobras/3W)
