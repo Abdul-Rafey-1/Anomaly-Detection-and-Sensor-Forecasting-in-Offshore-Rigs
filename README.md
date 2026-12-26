@@ -1,5 +1,18 @@
 # Fault Forecasting and Anomaly Detection in Offshore Oil Wells
 
+## Interactive results dashboard
+
+From the repository root in PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
+```
+
+Open the local URL printed by Streamlit. The overview and six module pages use
+saved reports, result tables and figures from `docs/` and `outputs/`.
+The raw Petrobras dataset is not needed to browse the dashboard.
+
 ## Final project documents
 
 - [Detailed final project report](docs/FINAL_PROJECT_REPORT.pdf) ([Word](docs/FINAL_PROJECT_REPORT.docx), [Markdown source](docs/FINAL_PROJECT_REPORT.md)). The report includes the Air University title page, separate relevant plots, methods, results and limitations.
@@ -9,17 +22,6 @@
 The report distinguishes the earlier supplementary test results from repeatedly examined validation results. Module C's six reserved test wells were not evaluated.
 
 A university time-series project using Petrobras 3W. Phase 1 inventories the local recordings, examines signal quality and measures how much labelled normal history precedes each fault. See [the Phase 1 report](docs/PHASE_01_REPORT.md), [status](docs/PROJECT_STATUS.md) and [project plan](docs/PROJECT_PLAN.md).
-
-## Launch the presentation dashboard
-
-From the repository root in PowerShell, using the project environment:
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
-```
-
-Open http://localhost:8501. The dashboard reads the saved tables, reports and figures. It can run without the Petrobras dataset or fitted models.
 
 ## Run Phase 1
 
@@ -43,7 +45,7 @@ to inspect the results.
 
 - `src/` contains the selective loader, audit and chart code.
 - `outputs/tables/` holds the recording inventory, schema, sensor and label counts and forecasting eligibility. `outputs/figures/` holds presentation PNGs.
-- `data/processed/` contains individual Phase 2 recordings. `models/` holds local model artifacts and `dashboard/` contains the Streamlit presentation.
+- `data/processed/` contains the individual Phase 2 recordings. `models/` holds local model artifacts and `dashboard/` contains the Streamlit presentation.
 - `docs/` contains findings, decisions and status.
 
 Data attribution: Petrobras 3W Dataset, distributed under CC BY 4.0. Keep the original dataset and its licence locally. [Petrobras 3W](https://github.com/petrobras/3W)

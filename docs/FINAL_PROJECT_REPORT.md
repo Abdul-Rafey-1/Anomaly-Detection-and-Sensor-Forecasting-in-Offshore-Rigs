@@ -5,7 +5,7 @@
 **Cover title:** Early Warning and Anomaly Detection for Offshore Oil and Gas Assets  
 **Members:** Abdul Rafey Arfan (242851), M. Abdur Rahman Khan (242855), Muhammad Ahmed Junaid (242843), Muhammad Imran Anwari (249548)
 
-The [Word report](FINAL_PROJECT_REPORT.docx) and [PDF report](FINAL_PROJECT_REPORT.pdf) reproduce the original proposal's Air University cover layout and logo. Its assignment line is updated to **Final Project Report**. The body documents only completed Petrobras 3W work.
+The [Word report](FINAL_PROJECT_REPORT.docx) and [PDF report](FINAL_PROJECT_REPORT.pdf) reproduce the original proposal's Air University cover layout and logo. The cover reads **Final Project Report**. The body documents only completed Petrobras 3W work.
 
 ## Abstract
 
